@@ -11,3 +11,18 @@ This repository supports a project to identify, source, organize, and report Uni
 - Build a structured data inventory for SDG-related datasets
 - Create an automated pipeline for processing and reporting metrics
 - Generate SDG-branded data cards showing metric values, sources, and notes
+
+## Automated refresh
+
+`python3 scripts/refresh_all.py` runs the seven existing U.S. source-family
+pipelines, refreshes the reviewed UNSD comparison layer, and rebuilds the data
+cards. A failure in one external source is recorded in
+`output/data_cards/refresh-status.json`; its last-known-good standardized files
+are restored and the remaining sources continue.
+
+The weekly `refresh-and-deploy.yml` GitHub Actions workflow performs this refresh
+in a fresh checkout and deploys `output/data_cards/` without committing generated
+data. The pipelines and workflow require no secrets or third-party Python
+packages. `CENSUS_API_KEY` is optional: when configured it lets the SDG 4.2.2
+pipeline prefer the Census Microdata API, while the existing public Census
+fallback remains available when it is absent.

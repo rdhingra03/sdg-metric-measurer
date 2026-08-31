@@ -64,6 +64,14 @@ class DataCardComparisonTests(unittest.TestCase):
                 [metric.comparison.component for metric in by_indicator[indicator_id].metrics],
             )
 
+    def test_page_header_can_report_automated_refresh_timestamp(self):
+        rendered = cards.render_page(
+            self.build_all_cards(), "2026-08-31T12:00:00Z"
+        )
+        self.assertIn(
+            "Last automated refresh: 2026-08-31T12:00:00Z", rendered
+        )
+
     def test_reviewed_2024_finance_rows_are_used_instead_of_flagged_2025(self):
         by_indicator = {card.indicator_id: card for card in self.build_all_cards()}
 

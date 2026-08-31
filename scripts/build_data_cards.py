@@ -26,6 +26,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 STANDARDIZED_DIR = PROJECT_ROOT / "data_processed" / "standardized"
 COMPARISON_DIR = PROJECT_ROOT / "data_processed" / "comparison"
 OUTPUT_PATH = PROJECT_ROOT / "output" / "data_cards" / "index.html"
+REFRESH_STATUS_PATH = OUTPUT_PATH.parent / "refresh-status.json"
 
 INDICATOR_ORDER = (
     "3.1.2",
@@ -833,8 +834,13 @@ def render_card(card: Card) -> str:
       </article>"""
 
 
-def render_page(cards: Sequence[Card]) -> str:
+def render_page(cards: Sequence[Card], refresh_timestamp: str | None = None) -> str:
     cards_html = "\n".join(render_card(card) for card in cards)
+    refresh_html = (
+        f'<p class="refresh-status">Last automated refresh: {escape(refresh_timestamp)}</p>'
+        if refresh_timestamp
+        else ""
+    )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1234,6 +1240,7 @@ def render_page(cards: Sequence[Card]) -> str:
         <p class="intro">U.S. estimates calculated from publicly accessible data,
           with official UN comparisons where available. This preview shows reviewed
           comparison measures alongside the latest automated U.S. observations.</p>
+        {refresh_html}
       </div>
       <div class="header-count" aria-label="{len(cards)} automated indicators shown">
         <strong>{len(cards)}</strong>
@@ -1280,6 +1287,17 @@ def write_atomically(content: str) -> None:
             temporary_path.unlink()
 
 
+def read_refresh_timestamp(path: Path = REFRESH_STATUS_PATH) -> str | None:
+    """Read the short public refresh timestamp, tolerating a baseline build."""
+
+    try:
+        status = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    value = status.get("overall_refresh_timestamp") if isinstance(status, dict) else None
+    return value if isinstance(value, str) and value else None
+
+
 def print_summary(cards: Sequence[Card]) -> None:
     print(f"Wrote {OUTPUT_PATH}")
     print(f"Indicator cards: {len(cards)}")
@@ -1310,7 +1328,7 @@ def main() -> None:
             indicator_id, COMPARISON_FILES[indicator_id]
         )
         cards.append(build_card(indicator_id, observations, comparisons))
-    write_atomically(render_page(cards))
+    write_atomically(render_page(cards, read_refresh_timestamp()))
     print_summary(cards)
 
 
