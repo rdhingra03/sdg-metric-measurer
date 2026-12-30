@@ -35,7 +35,8 @@ If a download fails, the last saved copy is used and the failure is recorded in
 
 | File | Content |
 |---|---|
-| `metadata/source_catalog.csv` | primary and alternative source of every indicator |
+| `metadata/source_catalog.csv` | documented U.S. source, dataset, method and connectors of every indicator |
+| `metadata/method_review.json` | dataset, collection type and notes, written from the U.S. metadata |
 | `metadata/connectors.json` | sources that are downloaded automatically |
 | `metadata/update_status.csv` | which source each indicator uses, and why |
 | `metadata/link_check.csv` | whether recorded source addresses answer (`python scripts/check_links.py`) |
@@ -50,4 +51,9 @@ not been downloaded or checked.
 - `BEA_API_KEY` is not used yet.
 - The GitHub workflow `refresh-and-deploy.yml` is manual and covers only the
   original pipelines and data cards, not this full update.
-- `open_sdg/` has not been built with `sdg-build`.
+- `open_sdg/` follows the Open SDG layout but has not been checked or built with
+  `sdg-build`. To do so: `pip install -r open_sdg/requirements.txt`, then in
+  `open_sdg/` run `python scripts/check_data.py` and `python scripts/build_data.py`.
+
+After changing `method_review.json` or the connectors, rebuild the catalog with
+`python scripts/build_source_catalog.py`.

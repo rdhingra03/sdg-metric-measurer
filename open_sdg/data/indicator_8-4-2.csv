@@ -1,4 +1,30 @@
 Year,Series,Units,Type of product,Value
+2000,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,8687.0
+2001,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,8855.0
+2002,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,9025.0
+2003,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,9368.0
+2004,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,9896.0
+2005,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,10416.0
+2006,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,10842.0
+2007,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,11160.0
+2008,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,11044.0
+2009,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,10350.0
+2010,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,10708.0
+2011,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,11265.0
+2012,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,11558.0
+2013,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,11801.0
+2014,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,12161.0
+2015,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,12279.0
+2016,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,12424.0
+2017,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,12887.0
+2018,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,13425.0
+2019,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,13715.0
+2020,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,14189.0
+2021,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,16540.0
+2022,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,17763.0
+2023,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,18154.0
+2024,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,18417.0
+2025,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures on goods per capita",current dollars per person,,18977.0
 2000,"Former sdg.data.gov: Personal Consumption Expenditure, Goods",Current Dollars,,8687
 2001,"Former sdg.data.gov: Personal Consumption Expenditure, Goods",Current Dollars,,8854.8
 2002,"Former sdg.data.gov: Personal Consumption Expenditure, Goods",Current Dollars,,9025
@@ -23,32 +49,6 @@ Year,Series,Units,Type of product,Value
 2021,"Former sdg.data.gov: Personal Consumption Expenditure, Goods",Current Dollars,,16567.8
 2022,"Former sdg.data.gov: Personal Consumption Expenditure, Goods",Current Dollars,,17978.3
 2023,"Former sdg.data.gov: Personal Consumption Expenditure, Goods",Current Dollars,,18470.6
-2000,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,6767.179
-2001,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,7073.801
-2002,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,7348.941
-2003,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,7740.749
-2004,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,8231.96
-2005,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,8769.066
-2006,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,9277.236
-2007,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,9746.594
-2008,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,10050.083
-2009,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,9891.218
-2010,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,10260.256
-2011,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,10698.857
-2012,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,11047.363
-2013,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,11388.233
-2014,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,11874.45
-2015,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,12297.438
-2016,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,12726.849
-2017,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,13290.626
-2018,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,13934.442
-2019,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,14437.543
-2020,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,14231.353
-2021,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,16114.831
-2022,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,17670.764
-2023,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,18772.629
-2024,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,19822.499
-2025,"U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",billions of current dollars,,20870.15
 2000,"UN SDG database: Domestic material consumption per capita, by type of raw material (tonnes)",Tonnes,Biomass,6.27026
 2001,"UN SDG database: Domestic material consumption per capita, by type of raw material (tonnes)",Tonnes,Biomass,6.04233
 2002,"UN SDG database: Domestic material consumption per capita, by type of raw material (tonnes)",Tonnes,Biomass,5.80934

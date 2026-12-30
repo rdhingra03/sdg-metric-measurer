@@ -1,0 +1,20 @@
+{
+ "data_non_statistical": true,
+ "goal_meta_link": "http://unstats.un.org/sdgs/files/metadata-compilation/Metadata-Goal-2.pdf",
+ "graph_title": "global_indicators.2-3-1-title",
+ "has_metadata": true,
+ "indicator": "2.3.1",
+ "indicator_definition": "The indicator refers to the value of production per labour unit operated by small scale producers in the farming, pastoral and forestry sectors. Data will be produced by classes of enterprise size.",
+ "indicator_name": "Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size",
+ "indicator_sort_order": "02-03-01",
+ "national_geographical_coverage": "United States",
+ "published": true,
+ "reporting_status": "notstarted",
+ "sdg_goal": "2",
+ "target": "By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets and opportunities for value addition and nonfarm employment.",
+ "target_id": "2.3",
+ "title": "Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size",
+ "un_custodial_agency": "FAO",
+ "un_designated_tier": "3",
+ "indicator_number": "2.3.1"
+}

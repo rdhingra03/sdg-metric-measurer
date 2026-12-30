@@ -1,5 +1,6 @@
 """Checks for the registry parser and the Open SDG build helpers."""
 
+import csv
 import sys
 import unittest
 from collections import Counter
@@ -30,6 +31,12 @@ class BuildHelperTests(unittest.TestCase):
         sources, skipped = [], Counter()
         self.assertEqual([], build.archive_rows("1.1.1", sources, skipped))
         self.assertEqual([], sources)
+
+    def test_not_available_code_is_not_published_as_a_value(self):
+        skipped = Counter()
+        rows = build.archive_rows("1.5.1", [], skipped)
+        self.assertEqual({"1"}, {r["Value"] for r in rows})
+        self.assertTrue(skipped["marked not available (archive)"])
 
     def test_conflicting_duplicates_are_withheld(self):
         skipped = Counter()
@@ -62,6 +69,21 @@ class SourceChoiceTests(unittest.TestCase):
         rows, results = build.connector_rows("9.9.9", [spec], [])
         self.assertEqual([], rows)
         self.assertFalse(results[build.FEDERAL]["usable"])
+
+
+class OpenSdgOutputTests(unittest.TestCase):
+    """The committed open_sdg/ folder follows the Open SDG file layout."""
+
+    def test_every_indicator_has_metadata_and_configuration(self):
+        for record in read_framework(ROOT / "source_data" / "un_framework" / "framework.xlsx"):
+            stem = record["indicator_id"].replace(".", "-")
+            for folder in ("meta", "indicator-config"):
+                self.assertTrue((ROOT / "open_sdg" / folder / f"{stem}.yml").exists(), (folder, stem))
+
+    def test_data_files_start_with_year_and_end_with_value(self):
+        for path in (ROOT / "open_sdg" / "data").glob("indicator_*.csv"):
+            header = next(csv.reader(path.read_text(encoding="utf-8").splitlines()))
+            self.assertEqual(("Year", "Value"), (header[0], header[-1]), path.name)
 
 
 if __name__ == "__main__":

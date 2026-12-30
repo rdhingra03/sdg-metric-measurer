@@ -20,10 +20,13 @@ from collections import Counter, defaultdict
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from sdg_pipeline import connectors  # noqa: E402
+from sdg_pipeline.metadata import load_us_metadata  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 BASELINE = ROOT / "baseline" / "sdg-data-usa"
@@ -143,6 +146,8 @@ def archive_rows(indicator_id: str, sources: list, skipped: Counter) -> list:
     values = {(r.get("Value") or "").strip() for r in records}
     if text.split() == ["Year,Value", "2015,0"] or values == {"-1"}:
         return []
+    # In the yes/no indicators -1 is the former site's code for "not available".
+    not_available = "-1" if values <= {"-1", "0", "1"} else None
     config_path = BASELINE / "indicator-config" / f"{stem}.yml"
     config = config_path.read_text(encoding="utf-8-sig") if config_path.exists() else ""
     title = (
@@ -152,6 +157,9 @@ def archive_rows(indicator_id: str, sources: list, skipped: Counter) -> list:
     )
     rows = []
     for record in records:
+        if not_available and (record.get("Value") or "").strip() == not_available:
+            skipped["marked not available (archive)"] += 1
+            continue
         value = number((record.get("Value") or "").replace(",", ""))
         year = (record.get("Year") or "").strip()
         if value is None or not re.fullmatch(r"\d{4}", year):
@@ -298,13 +306,78 @@ def write_json(path: Path, content: dict) -> None:
     path.write_text(json.dumps(content, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
+def source_fields(rows: list, sources: list, selected: str) -> dict:
+    """Return Open SDG source_* fields, listing the first-choice source first."""
+
+    published = {r["Series"] for r in rows}
+    entries = {}
+    order = sorted(set(sources), key=lambda s: (s[0].split(":")[0] != selected,
+                                                KINDS.index(s[0].split(":")[0]), s))
+    for series, organisation, url in order:
+        if series not in published:
+            continue
+        kind = series.split(":")[0]
+        if kind == UN:  # one entry, not one per UN series and reporting agency
+            organisation = "United Nations SDG database (reference)"
+        entries.setdefault((kind, organisation, url), kind)
+    fields = {}
+    for index, ((kind, organisation, url), _) in enumerate(entries.items(), start=1):
+        fields.update({
+            f"source_active_{index}": True,
+            f"source_organisation_{index}": organisation,
+            f"source_url_{index}": url,
+            f"source_url_text_{index}": url,
+            f"source_title_{index}": kind,
+        })
+    return fields
+
+
+def write_metadata(output: Path, record: dict, rows: list, sources: list,
+                   warnings: set, selected: str) -> None:
+    """Write one Open SDG metadata file and one indicator-config file."""
+
+    indicator_id = record["indicator_id"]
+    stem = indicator_id.replace(".", "-")
+    upstream = load_us_metadata(BASELINE, indicator_id)
+    config_path = BASELINE / "indicator-config" / f"{stem}.yml"
+    config = yaml.safe_load(config_path.read_text(encoding="utf-8-sig")) if config_path.exists() else {}
+    status = "complete" if rows else "notstarted"
+    common = {"indicator_number": indicator_id, "indicator_name": record["name"],
+              "reporting_status": status}
+
+    meta = {k: v for k, v in upstream.items() if not k.startswith("source_")}
+    meta.update(common)
+    meta.update({"sdg_goal": str(record["goal"]), "target_id": str(record["target"]),
+                 "published": True})
+    meta.update(source_fields(rows, sources, selected))
+    write_json(output / "meta" / f"{stem}.yml", meta)
+
+    config = dict(config or {})
+    config.update(common)
+    config.update({
+        "graph_title": config.get("indicator_available") or record["name"],
+        "graph_type": config.get("graph_type") or "line",
+        "data_non_statistical": False,
+        "data_footnote": " ".join(sorted(warnings)),
+    })
+    write_json(output / "indicator-config" / f"{stem}.yml", config)
+
+
+def copy_site_config(output: Path) -> None:
+    """Copy the files sdg-build needs beside data/ and meta/."""
+
+    shutil.copytree(BASELINE / "site-config", output, dirs_exist_ok=True)
+    shutil.copyfile(BASELINE / "LICENSE", output / "LICENSE")
+
+
 def build(output: Path) -> list:
     framework = read_framework(ROOT / "source_data" / "un_framework" / "framework.xlsx")
     # Clear files but keep folders: synced drives can refuse to remove them.
-    for name in ("data", "meta", "indicator-config", "meta-sources"):
+    for name in ("data", "meta", "indicator-config"):
         (output / name).mkdir(parents=True, exist_ok=True)
         for stale in (output / name).iterdir():
             stale.unlink()
+    copy_site_config(output)
     coverage, skipped, statuses = [], Counter(), []
     specs = json.loads((ROOT / "metadata" / "connectors.json").read_text(encoding="utf-8"))
     for record in framework:
@@ -339,26 +412,7 @@ def build(output: Path) -> list:
                 "needs_review": "yes" if any(not r["usable"] for r in results.values()) else "",
             }
         )
-        for folder, suffixes in (("meta", (".md", ".yml")), ("indicator-config", (".yml",))):
-            for suffix in suffixes:
-                source = BASELINE / folder / f"{stem}{suffix}"
-                if source.exists():
-                    shutil.copyfile(source, output / folder / source.name)
-        published = {r["Series"] for r in rows}
-        write_json(
-            output / "meta-sources" / f"{stem}.yml",
-            {
-                "indicator_number": indicator_id,
-                "indicator_name": record["name"],
-                "reporting_status": "complete" if rows else "notstarted",
-                "data_sources": [
-                    {"series": s, "organisation": o, "url": u}
-                    for s, o, u in sorted(set(sources))
-                    if s in published
-                ],
-                "data_footnote": " ".join(sorted(warnings)),
-            },
-        )
+        write_metadata(output, record, rows, sources, warnings, selected)
         coverage.append(
             {
                 **{k: record[k] for k in ("indicator_id", "goal", "target", "name", "unsd_code", "same_as")},

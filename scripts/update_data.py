@@ -18,6 +18,7 @@ STEPS = (
     ("Connected sources", ["scripts/fetch_sources.py"]),
     ("UN reference data", ["scripts/fetch_unsd_all.py"]),
     ("Open SDG files", ["scripts/build_open_sdg.py"]),
+    ("Source catalog", ["scripts/build_source_catalog.py"]),
 )
 
 
@@ -28,7 +29,7 @@ def main() -> None:
     )
     offline = parser.parse_args().offline
     failed = []
-    for name, command in STEPS[-1:] if offline else STEPS:
+    for name, command in STEPS[-2:] if offline else STEPS:
         print(f"== {name}", flush=True)
         if subprocess.run([sys.executable, *command], cwd=ROOT).returncode:
             failed.append(name)

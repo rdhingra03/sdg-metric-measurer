@@ -1,7 +1,7 @@
 {
  "nipa_annual_extract.csv": {
   "retrieved": "2026-12-30",
-  "sha256": "9d1dd6d62df7d60df41ad314ee652558015003e35901014a9c9c0de0179a49ff",
+  "sha256": "782052f5752a207d01342ab4255d8b9eb4bd3fec82d27beef725b04ccb417fce",
   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
  }
 }

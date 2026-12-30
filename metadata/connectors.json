@@ -45,12 +45,12 @@
   "role": "primary",
   "kind": "bea",
   "codes": [
-   "DPCERC"
+   "AGDSRC"
   ],
   "calc": "value",
-  "scale": 0.001,
-  "label": "Bureau of Economic Analysis, personal consumption expenditures, current dollars",
-  "unit": "billions of current dollars",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, personal consumption expenditures on goods per capita",
+  "unit": "current dollars per person",
   "history": {
    "Units": "Current Dollars"
   }
@@ -60,12 +60,12 @@
   "role": "primary",
   "kind": "bea",
   "codes": [
-   "DPCERC"
+   "AGDSRC"
   ],
   "calc": "value",
-  "scale": 0.001,
-  "label": "Bureau of Economic Analysis, personal consumption expenditures, current dollars",
-  "unit": "billions of current dollars",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, personal consumption expenditures on goods per capita",
+  "unit": "current dollars per person",
   "history": {
    "Units": "Current Dollars"
   }
@@ -110,21 +110,6 @@
   "calc": "value",
   "scale": 1,
   "label": "Bureau of Labor Statistics, business sector labor productivity, annual change",
-  "unit": "percent",
-  "history": {},
-  "start_year": 2000
- },
- {
-  "indicator": "9.2.2",
-  "role": "primary",
-  "kind": "bls",
-  "codes": [
-   "CES3000000001",
-   "CES0000000001"
-  ],
-  "calc": "ratio_pct",
-  "scale": 1,
-  "label": "Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",
   "unit": "percent",
   "history": {},
   "start_year": 2000

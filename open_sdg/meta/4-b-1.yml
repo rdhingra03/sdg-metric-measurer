@@ -1,39 +1,46 @@
-﻿SDG_INDICATOR: >-
-  Volume of official development assistance flows for scholarships by sector and type of study
-CONTACT_ORGANISATION: USAID
-STAT_CONC_DEF: ''
-UNIT_MEASURE: 'U.S. Dollars, millions (current price base)'
-SOURCE_TYPE: OECD/DAC Creditor Reporting System
-DATA_SOURCE: 'Elise Egan, Carlyn Mann'
-REC_USE_LIM: ''
-DATA_COMP: >-
-  Data are extracted from the OECD's Creditor Reporting System (CRS) where the modality is scholarships. Data are categorized by purpose code in lieu of more detailed information about the 'type of study'.
-  Note: Data (2006 onwards) are on gross disbursements basis.  
-actual_indicator_available_description: >-
-  Volume of official development assistance flows for scholarships by sector and type of study
-date_of_national_source_publication: ''
-periodicity: Annual
-scheduled_update_by_national_source: September 2024
-date_metadata_updated: 08-26-2024
-disaggregation_geography: >-
-  Total presented for all ODA-eligible countries 
-  http://www.oecd.org/dac/stats/daclist.htm
-disaggregation_categories: n/a
-international_and_national_references: ''
-time_period: 2006-2022
-scheduled_update_by_SDG_team: ''
-source_organisation_1: USAID
-source_agency_staff_name_1: Elise Egan; Carlyn Mann
-source_agency_survey_dataset_1: ''
-source_notes_1: ''
-source_title_1: ''
-source_url_1: >-
-  https://data-explorer.oecd.org/vis?fs[0]=Topic%2C0%7CDevelopment%23DEV%23&pg=0&fc=Topic&bp=true&snb=39&df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&df[vs]=1.1&dq=DAC..1000.100._T._T.D.Q._T..&lom=LASTNPERIODS&lo=5&to[TIME_PERIOD]=false
-source_url_text_1: ''
-source_organisation_2: ''
-source_agency_staff_name_2: ''
-source_agency_survey_dataset_2: ''
-source_notes_2: ''
-source_title_2: ''
-source_url_2: ''
-source_url_text_2: ''
+{
+ "CONTACT_ORGANISATION": "USAID",
+ "DATA_COMP": "Data are extracted from the OECD's Creditor Reporting System (CRS) where the modality is scholarships. Data are categorized by purpose code in lieu of more detailed information about the 'type of study'. Note: Data (2006 onwards) are on gross disbursements basis.  ",
+ "DATA_SOURCE": "Elise Egan, Carlyn Mann",
+ "SDG_INDICATOR": "Volume of official development assistance flows for scholarships by sector and type of study",
+ "SOURCE_TYPE": "OECD/DAC Creditor Reporting System",
+ "UNIT_MEASURE": "U.S. Dollars, millions (current price base)",
+ "actual_indicator_available": "USAID assistance for education development assistance",
+ "actual_indicator_available_description": "Volume of official development assistance flows for scholarships by sector and type of study",
+ "data_non_statistical": false,
+ "date_metadata_updated": "08-26-2024",
+ "date_of_national_source_publication": "March 2016",
+ "disaggregation_categories": "n/a",
+ "disaggregation_geography": "Total presented for all ODA-eligible countries  http://www.oecd.org/dac/stats/daclist.htm",
+ "goal_meta_link": "http://unstats.un.org/sdgs/files/metadata-compilation/Metadata-Goal-4.pdf",
+ "graph_title": "global_indicators.4-b-1-title",
+ "graph_type": "bar",
+ "has_metadata": true,
+ "indicator": "4.b.1",
+ "indicator_definition": "Total net official development assistance (ODA",
+ "indicator_name": "Volume of official development assistance flows for scholarships",
+ "indicator_sort_order": "04-0b-01",
+ "indicator_variable": "i4_b_1_total",
+ "international_and_national_references": "https://www.usaid.gov/results-and-data/budget-spending/congressional-budget-justification",
+ "method_of_computation": "http://www.oecd.org/dac/dac-glossary.htm#ODA) for scholarships and student costs in donor countries (types of aid",
+ "national_geographical_coverage": "United States",
+ "periodicity": "Annual",
+ "published": true,
+ "rationale_interpretation": "http://www.oecd.org/investment/stats/44479737.pdf",
+ "reporting_status": "complete",
+ "scheduled_update_by_national_source": "September 2024",
+ "sdg_goal": "4",
+ "target": "By 2020, substantially expand globally the number of scholarships available to developing countries, in particular least developed countries, small island developing States and African countries, for enrolment in higher education, including vocational training and information and communications technology, technical, engineering and scientific programmes, in developed countries and other developing countries.",
+ "target_id": "4.b",
+ "time_period": "2006-2022",
+ "title": "Volume of official development assistance flows for scholarships by sector and type of study",
+ "un_custodial_agency": "OECD (Partnering Agencies: UNESCO-UIS)",
+ "un_designated_tier": "1",
+ "us_method_of_computation": "Data available from budget documents.",
+ "indicator_number": "4.b.1",
+ "source_active_1": true,
+ "source_organisation_1": "Former sdg.data.gov",
+ "source_url_1": "",
+ "source_url_text_1": "",
+ "source_title_1": "Former sdg.data.gov"
+}

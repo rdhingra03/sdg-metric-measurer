@@ -1,36 +1,35 @@
-﻿SDG_INDICATOR: Volume of remittances (in United States dollars) as a proportion of total GDP
-CONTACT_ORGANISATION: Bureau of Economic Analysis
-STAT_CONC_DEF: ''
-UNIT_MEASURE: Percentage
-SOURCE_TYPE: Table 5.1. U.S. International Transactions in Secondary Income
-DATA_SOURCE: Andrew Craig
-REC_USE_LIM: ''
-DATA_COMP: 'Personal transfers divided by GDP, expressed as a percentage'
-actual_indicator_available_description: >-
-  Personal transfers (sometimes called remittances) from U.S. resident
-  immigrants to foreign residents
-date_of_national_source_publication: 7/20/2024
-periodicity: Annual
-scheduled_update_by_national_source: 9/19/2024
-date_metadata_updated: 8/1/2024
-disaggregation_geography: ''
-disaggregation_categories: ''
-international_and_national_references: ''
-time_period: 2000-2023
-scheduled_update_by_SDG_team: ''
-source_organisation_1: U.S. International Transactions in Secondary Income
-source_agency_staff_name_1: Andrew Craig
-source_agency_survey_dataset_1: U.S. International Transactions in Secondary Income
-source_notes_1: ''
-source_title_1: ''
-source_url_1: >-
-  http://www.bea.gov/iTable/iTableHtml.cfm?reqid=62&step=6&isuri=1&6210=1&6200=62
-source_url_text_1: >-
-  http://www.bea.gov/iTable/iTableHtml.cfm?reqid=62&step=6&isuri=1&6210=1&6200=62
-source_organisation_2: ''
-source_agency_staff_name_2: ''
-source_agency_survey_dataset_2: ''
-source_notes_2: ''
-source_title_2: ''
-source_url_2: ''
-source_url_text_2: ''
+{
+ "SDG_INDICATOR": "Volume of remittances (in United States dollars) as a proportion of total GDP",
+ "CONTACT_ORGANISATION": "Bureau of Economic Analysis",
+ "UNIT_MEASURE": "Percentage",
+ "SOURCE_TYPE": "Table 5.1. U.S. International Transactions in Secondary Income",
+ "DATA_SOURCE": "Andrew Craig",
+ "DATA_COMP": "Personal transfers divided by GDP, expressed as a percentage",
+ "actual_indicator_available_description": "Personal transfers (sometimes called remittances) from U.S. resident immigrants to foreign residents",
+ "date_of_national_source_publication": "7/20/2024",
+ "periodicity": "Annual",
+ "scheduled_update_by_national_source": "9/19/2024",
+ "date_metadata_updated": "8/1/2024",
+ "time_period": "2000-2023",
+ "indicator_number": "17.3.2",
+ "indicator_name": "Volume of remittances (in United States dollars) as a proportion of total GDP",
+ "reporting_status": "complete",
+ "sdg_goal": "17",
+ "target_id": "17.3",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "Former sdg.data.gov",
+ "source_url_1": "",
+ "source_url_text_1": "",
+ "source_title_1": "Former sdg.data.gov",
+ "source_active_2": true,
+ "source_organisation_2": "personal remittances received, share of GDP",
+ "source_url_2": "https://api.worldbank.org/v2/country/USA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=200",
+ "source_url_text_2": "https://api.worldbank.org/v2/country/USA/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=200",
+ "source_title_2": "Alternative (World Bank)",
+ "source_active_3": true,
+ "source_organisation_3": "United Nations SDG database (reference)",
+ "source_url_3": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_3": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_3": "UN SDG database"
+}

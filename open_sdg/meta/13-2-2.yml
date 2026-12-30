@@ -1,0 +1,13 @@
+{
+ "indicator_number": "13.2.2",
+ "indicator_name": "Total greenhouse gas emissions per year",
+ "reporting_status": "complete",
+ "sdg_goal": "13",
+ "target_id": "13.2",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "United Nations SDG database (reference)",
+ "source_url_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_1": "UN SDG database"
+}
