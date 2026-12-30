@@ -38,8 +38,7 @@ from sdg_pipeline.sources import bls
 from sdg_pipeline.standardized import write_standardized_csv
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
-CANONICAL_ZIP_MEMBER = indicator.CANONICAL_ZIP_MEMBER
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 CANONICAL_DATA_PATH = indicator.CANONICAL_DATA_PATH
 OUTPUT_PATH = PROJECT_ROOT / "data_processed" / "sdg_8_6_1.csv"
 STANDARDIZED_OUTPUT_PATH = (
@@ -158,7 +157,7 @@ def decimal_text(value: Decimal) -> str:
 def read_archived_values() -> Dict[int, Decimal]:
     """Compatibility wrapper for indicator-specific archive interpretation."""
 
-    return indicator.read_archived_values(ARCHIVE_PATH)
+    return indicator.read_archived_values(BASELINE_DIR)
 
 
 def validate_against_archive(

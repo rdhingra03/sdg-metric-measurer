@@ -22,7 +22,8 @@ are restored and the remaining sources continue.
 
 The weekly `refresh-and-deploy.yml` GitHub Actions workflow performs this refresh
 in a fresh checkout and deploys `output/data_cards/` without committing generated
-data. The pipelines and workflow require no secrets or third-party Python
-packages. `CENSUS_API_KEY` is optional: when configured it lets the SDG 4.2.2
-pipeline prefer the Census Microdata API, while the existing public Census
-fallback remains available when it is absent.
+data. The pipelines require no third-party Python packages. Two repository
+secrets are optional: `CENSUS_API_KEY` lets the SDG 4.2.2 pipeline prefer the
+Census Microdata API, and `BLS_API_KEY` raises the BLS request limit. The public
+fallbacks remain available when they are absent. The workflow run is marked
+failed, after deployment, when any source did not refresh.

@@ -16,6 +16,7 @@ import sys
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
+from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Mapping, Sequence
@@ -34,7 +35,7 @@ from sdg_pipeline.sources import oecd
 from sdg_pipeline.standardized import STANDARDIZED_COLUMNS, observation_to_row
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 STANDARDIZED_PATHS = {
     "8.a.1": PROJECT_ROOT / "data_processed/standardized/sdg_8_a_1.csv",
     "10.b.1": PROJECT_ROOT / "data_processed/standardized/sdg_10_b_1.csv",
@@ -48,7 +49,7 @@ AUDIT_PATHS = {
 
 OECD_AGENCY = "OECD.DCD.FSD"
 OECD_CRS_FLOW = "DSD_CRS@DF_CRS"
-OECD_CRS_VERSION = "1.6"
+OECD_CRS_VERSION = "1.8"
 OECD_DAC1_FLOW = "DSD_DAC1@DF_DAC1"
 OECD_DAC1_VERSION = "1.7"
 OECD_DAC2A_FLOW = "DSD_DAC2@DF_DAC2A"
@@ -56,7 +57,10 @@ OECD_DAC2A_VERSION = "1.6"
 OECD_PUBLIC_DATA_ENDPOINT = "https://sdmx.oecd.org/public/rest/data"
 
 FIRST_YEAR = 2000
+# Years through LAST_YEAR must be present. Later years are requested too and
+# used once OECD has every input for them.
 LAST_YEAR = 2024
+REQUEST_END_YEAR = date.today().year - 1
 COMMON_YEARS = tuple(range(FIRST_YEAR, LAST_YEAR + 1))
 AID_FOR_TRADE_YEARS_BY_FLOW = {
     "C": tuple(range(2006, LAST_YEAR + 1)),
@@ -169,6 +173,23 @@ class UnComparison:
     difference: Decimal
 
 
+def extend_years(
+    required: Sequence[int], *available: set[int]
+) -> tuple[int, ...]:
+    """Append each following year that every one of the inputs covers."""
+
+    years = list(required)
+    while years and all(years[-1] + 1 in source for source in available):
+        years.append(years[-1] + 1)
+    return tuple(years)
+
+
+def years_for(observations, dimension: str, code: str) -> set[int]:
+    """Return the years observed for one dimension code."""
+
+    return {item.year for item in observations if item.dimension(dimension) == code}
+
+
 def build_aid_for_trade_query() -> oecd.SdmxQuery:
     """Describe the exact current 8.a.1 CRS slice."""
 
@@ -179,7 +200,7 @@ def build_aid_for_trade_query() -> oecd.SdmxQuery:
         version=OECD_CRS_VERSION,
         key=f"USA.DPGC.{sectors}.100._T._T.C+D.Q._T..USD",
         start_year=2002,
-        end_year=LAST_YEAR,
+        end_year=REQUEST_END_YEAR,
         source_dataset=AID_FOR_TRADE_DATASET,
         dimension_columns=AID_FOR_TRADE_DIMENSIONS,
         expected_dimensions={
@@ -210,7 +231,7 @@ def build_dac1_query() -> oecd.SdmxQuery:
         version=OECD_DAC1_VERSION,
         key="USA._Z.1+5+1010..1140.USD.V",
         start_year=FIRST_YEAR,
-        end_year=LAST_YEAR,
+        end_year=REQUEST_END_YEAR,
         source_dataset=DAC1_DATASET,
         dimension_columns=DAC1_DIMENSIONS,
         expected_dimensions={
@@ -237,7 +258,7 @@ def build_dac2a_query() -> oecd.SdmxQuery:
         version=OECD_DAC2A_VERSION,
         key="USA.LDC.106+206.USD.V",
         start_year=FIRST_YEAR,
-        end_year=LAST_YEAR,
+        end_year=REQUEST_END_YEAR,
         source_dataset=DAC2A_DATASET,
         dimension_columns=DAC2A_DIMENSIONS,
         expected_dimensions={
@@ -263,7 +284,7 @@ def build_grant_equivalent_query() -> oecd.SdmxQuery:
         version=OECD_DAC1_VERSION,
         key="USA._Z.11010..1160.USD.V",
         start_year=2018,
-        end_year=LAST_YEAR,
+        end_year=REQUEST_END_YEAR,
         source_dataset=DAC1_DATASET,
         dimension_columns=DAC1_DIMENSIONS,
         expected_dimensions={
@@ -667,18 +688,34 @@ def main() -> None:
         except RetrievalError as error:
             grant_equivalent_warning = str(error)
 
+        aid_years_by_flow = {
+            flow: extend_years(
+                years, years_for(aid_source.observations, "FLOW_TYPE", flow)
+            )
+            for flow, years in AID_FOR_TRADE_YEARS_BY_FLOW.items()
+        }
+        resource_years = extend_years(
+            COMMON_YEARS, years_for(dac1_source.observations, "MEASURE", "5")
+        )
+        oda_years = extend_years(
+            COMMON_YEARS,
+            years_for(dac1_source.observations, "MEASURE", "1"),
+            years_for(dac1_source.observations, "MEASURE", "1010"),
+            years_for(dac2a_source.observations, "MEASURE", "106"),
+            years_for(dac2a_source.observations, "MEASURE", "206"),
+        )
         aid_result = indicator.calculate_aid_for_trade(
-            aid_source.observations, AID_FOR_TRADE_YEARS_BY_FLOW
+            aid_source.observations, aid_years_by_flow
         )
         for warning in (*aid_source.warnings, *aid_result.warnings):
             print(f"Warning: {warning}", file=sys.stderr)
         resource_result = indicator.calculate_resource_flows(
-            dac1_source.observations, COMMON_YEARS
+            dac1_source.observations, resource_years
         )
         oda_result = indicator.calculate_oda_gni(
             dac1_source.observations,
             dac2a_source.observations,
-            COMMON_YEARS,
+            oda_years,
             grant_equivalent_source.observations if grant_equivalent_source else (),
         )
 
@@ -694,12 +731,12 @@ def main() -> None:
             ),
         }
 
-        archived_aid = indicator.read_aid_for_trade_archive(ARCHIVE_PATH)
+        archived_aid = indicator.read_aid_for_trade_archive(BASELINE_DIR)
         archive_comparison = indicator.compare_aid_for_trade_archive(
             aid_result.totals, archived_aid
         )
         placeholder_10, placeholder_17 = indicator.read_placeholder_archives(
-            ARCHIVE_PATH
+            BASELINE_DIR
         )
 
         calculated_un_maps = {

@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import json
+import os
 import unittest
 import urllib.request
 from decimal import Decimal
+from unittest import mock
 
 from tests.pipeline_test_utils import SRC_ROOT  # Makes the src package importable.
-from sdg_pipeline.errors import RetrievalError
+from sdg_pipeline.errors import RetrievalError, SourceValidationError
 from sdg_pipeline.sources import bls
 
 
@@ -122,6 +124,25 @@ class BlsConnectorTests(unittest.TestCase):
                     "application/json",
                 ),
             )
+
+
+class ApiKeyTests(unittest.TestCase):
+    def test_key_is_sent_and_redacted_from_errors(self) -> None:
+        sent = []
+
+        def executor(request):
+            sent.append(json.loads(request.data))
+            body = {"status": "REQUEST_NOT_PROCESSED", "message": ["bad secret-key"]}
+            return json.dumps(body).encode("utf-8"), "application/json"
+
+        with mock.patch.dict(os.environ, {"BLS_API_KEY": "secret-key"}):
+            with self.assertRaises(SourceValidationError) as raised:
+                bls.fetch_from_api(
+                    ["S1"], 2024, 2024, "M13", request_executor=executor
+                )
+
+        self.assertEqual("secret-key", sent[0]["registrationkey"])
+        self.assertNotIn("secret-key", str(raised.exception))
 
 
 if __name__ == "__main__":

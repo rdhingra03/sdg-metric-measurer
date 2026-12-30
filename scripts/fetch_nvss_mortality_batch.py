@@ -23,7 +23,7 @@ SRC_ROOT = PROJECT_ROOT / "src"
 if str(SRC_ROOT) not in sys.path:
     sys.path.insert(0, str(SRC_ROOT))
 
-from sdg_pipeline.archive import ArchiveReadError, read_nested_zip_member
+from sdg_pipeline.archive import BaselineReadError, read_baseline_csv
 from sdg_pipeline.errors import RetrievalError
 from sdg_pipeline.indicators import indicator_3_4_2
 from sdg_pipeline.indicators import indicator_3_6_1
@@ -33,8 +33,7 @@ from sdg_pipeline.sources import nvss_mortality
 from sdg_pipeline.standardized import STANDARDIZED_COLUMNS, observation_to_row
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 
 INDICATOR_MODULES = {
     "3.4.2": indicator_3_4_2,
@@ -78,12 +77,10 @@ AUDIT_COLUMNS = [
 def read_archived_values(indicator_id: str) -> dict[int, Decimal]:
     """Read one canonical archive CSV without extracting either archive."""
 
-    member = f"sdg-master/data/indicator_{indicator_id.replace('.', '-')}.csv"
+    member = f"indicator_{indicator_id.replace('.', '-')}.csv"
     try:
-        text = read_nested_zip_member(
-            ARCHIVE_PATH, CANONICAL_ZIP_MEMBER, member
-        ).decode("utf-8-sig")
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+        text = read_baseline_csv(BASELINE_DIR, member)
+    except BaselineReadError as error:
         raise RuntimeError(
             f"Could not read canonical archived SDG {indicator_id} data"
         ) from error

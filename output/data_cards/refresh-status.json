@@ -1,0 +1,69 @@
+{
+  "overall_refresh_timestamp": "2026-12-29T23:26:53Z",
+  "overall_status": "success",
+  "pipelines": [
+    {
+      "completed_at": "2026-12-29T23:40:35Z",
+      "latest_successful_refresh": "2026-12-29T23:40:35Z",
+      "name": "CDC WONDER natality (3.1.2, 3.7.2)",
+      "started_at": "2026-12-29T23:26:53Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:44:45Z",
+      "latest_successful_refresh": "2026-12-29T23:44:45Z",
+      "name": "CDC WONDER mortality (3.4.2, 3.6.1, 3.9.3)",
+      "started_at": "2026-12-29T23:40:35Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:02Z",
+      "latest_successful_refresh": "2026-12-29T23:45:02Z",
+      "name": "Census CPS school readiness (4.2.2)",
+      "started_at": "2026-12-29T23:44:45Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:03Z",
+      "latest_successful_refresh": "2026-12-29T23:45:03Z",
+      "name": "BLS unemployment (8.5.2)",
+      "started_at": "2026-12-29T23:45:02Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:05Z",
+      "latest_successful_refresh": "2026-12-29T23:45:05Z",
+      "name": "BLS youth education and employment (8.6.1)",
+      "started_at": "2026-12-29T23:45:03Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:21Z",
+      "latest_successful_refresh": "2026-12-29T23:45:21Z",
+      "name": "OECD donor finance (8.a.1, 10.b.1, 17.2.1)",
+      "started_at": "2026-12-29T23:45:05Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:24Z",
+      "latest_successful_refresh": "2026-12-29T23:45:24Z",
+      "name": "OECD biodiversity ODA (15.a.1, 15.b.1)",
+      "started_at": "2026-12-29T23:45:21Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:37Z",
+      "latest_successful_refresh": "2026-12-29T23:45:37Z",
+      "name": "UNSD comparisons",
+      "started_at": "2026-12-29T23:45:24Z",
+      "status": "success"
+    },
+    {
+      "completed_at": "2026-12-29T23:45:37Z",
+      "latest_successful_refresh": "2026-12-29T23:45:37Z",
+      "name": "Data-card build",
+      "started_at": "2026-12-29T23:45:37Z",
+      "status": "success"
+    }
+  ]
+}

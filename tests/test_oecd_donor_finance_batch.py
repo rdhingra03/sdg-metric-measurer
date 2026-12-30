@@ -54,7 +54,7 @@ class QueryTests(unittest.TestCase):
         dac1 = pipeline.build_dac1_query()
         dac2a = pipeline.build_dac2a_query()
 
-        self.assertEqual("1.6", aid.version)
+        self.assertEqual("1.8", aid.version)
         self.assertIn("210+220+230+240+250+310+320+331+332", aid.key)
         self.assertIn(".C+D.Q.", aid.key)
         self.assertEqual("1.7", dac1.version)

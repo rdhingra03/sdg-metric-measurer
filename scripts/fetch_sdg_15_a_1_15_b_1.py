@@ -17,6 +17,7 @@ import sys
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
+from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Mapping, Sequence
@@ -35,7 +36,7 @@ from sdg_pipeline.sources import oecd
 from sdg_pipeline.standardized import STANDARDIZED_COLUMNS, observation_to_row
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 OUTPUT_PATHS = {
     "15.a.1": (
         PROJECT_ROOT / "data_processed" / "standardized" / "sdg_15_a_1.csv"
@@ -54,10 +55,12 @@ AUDIT_OUTPUT_PATH = (
 FIRST_YEAR = 2006
 LAST_YEAR = 2024
 REQUIRED_YEARS = tuple(range(FIRST_YEAR, LAST_YEAR + 1))
+# Later years are requested too and used once OECD publishes them.
+REQUEST_END_YEAR = date.today().year - 1
 
 OECD_AGENCY = "OECD.DCD.FSD"
 OECD_DATAFLOW = "DSD_RIOMRKR@DF_RIOMARKERS"
-OECD_DATAFLOW_VERSION = "1.6"
+OECD_DATAFLOW_VERSION = "1.8"
 OECD_KEY = "USA.DPGC.1000.100.2.10.1+2.C.Q._T..USD"
 SOURCE_DATASET = (
     "OECD Rio Markers / Creditor Reporting System biodiversity-related "
@@ -140,7 +143,7 @@ def build_oecd_query() -> oecd.SdmxQuery:
         version=OECD_DATAFLOW_VERSION,
         key=OECD_KEY,
         start_year=FIRST_YEAR,
-        end_year=LAST_YEAR,
+        end_year=REQUEST_END_YEAR,
         source_dataset=SOURCE_DATASET,
         dimension_columns=OECD_DIMENSION_COLUMNS,
         expected_dimensions=OECD_EXPECTED_DIMENSIONS,
@@ -386,7 +389,11 @@ def main() -> None:
         source = oecd.fetch_sdmx_csv(
             build_oecd_query(), retrieval_date=retrieval_date
         )
-        result = indicator.calculate(source.observations, REQUIRED_YEARS)
+        years = list(REQUIRED_YEARS)
+        observed = {item.year for item in source.observations}
+        while years[-1] + 1 in observed:
+            years.append(years[-1] + 1)
+        result = indicator.calculate(source.observations, years)
         for warning in (*source.warnings, *result.warnings):
             print(f"Warning: {warning}", file=sys.stderr)
 
@@ -396,7 +403,7 @@ def main() -> None:
             )
             for indicator_id in indicator.INDICATOR_IDS
         }
-        archived = indicator.read_archived_values(ARCHIVE_PATH)
+        archived = indicator.read_archived_values(BASELINE_DIR)
         archive_comparison = indicator.compare_with_archive(result.years, archived)
 
         un_comparison = None

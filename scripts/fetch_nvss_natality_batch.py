@@ -22,7 +22,7 @@ SRC_ROOT = PROJECT_ROOT / "src"
 if str(SRC_ROOT) not in sys.path:
     sys.path.insert(0, str(SRC_ROOT))
 
-from sdg_pipeline.archive import ArchiveReadError, read_nested_zip_member
+from sdg_pipeline.archive import BaselineReadError, read_baseline_csv
 from sdg_pipeline.errors import RetrievalError
 from sdg_pipeline.indicators import indicator_3_1_2, indicator_3_7_2
 from sdg_pipeline.output import current_retrieval_date, write_csv_outputs_atomically
@@ -30,8 +30,7 @@ from sdg_pipeline.sources import nvss_natality
 from sdg_pipeline.standardized import STANDARDIZED_COLUMNS, observation_to_row
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 STANDARDIZED_PATHS = {
     "3.1.2": PROJECT_ROOT / "data_processed/standardized/sdg_3_1_2.csv",
     "3.7.2": PROJECT_ROOT / "data_processed/standardized/sdg_3_7_2.csv",
@@ -74,12 +73,10 @@ AUDIT_372_COLUMNS = [
 
 
 def _archive_text(indicator_id: str) -> str:
-    member = f"sdg-master/data/indicator_{indicator_id.replace('.', '-')}.csv"
+    member = f"indicator_{indicator_id.replace('.', '-')}.csv"
     try:
-        return read_nested_zip_member(
-            ARCHIVE_PATH, CANONICAL_ZIP_MEMBER, member
-        ).decode("utf-8-sig")
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+        return read_baseline_csv(BASELINE_DIR, member)
+    except BaselineReadError as error:
         raise RuntimeError(
             f"Could not read canonical archived SDG {indicator_id} data"
         ) from error
@@ -120,7 +117,7 @@ def build_queries() -> list[nvss_natality.NatalityQuery]:
             dimension=nvss_natality.MEDICAL_ATTENDANT_VARIABLE,
             dimension_values=tuple(nvss_natality.MEDICAL_ATTENDANT_LABELS),
             start_year=2022,
-            end_year=2024,
+            end_year=nvss_natality.WONDER_LAST_YEAR,
         ),
         nvss_natality.NatalityQuery(
             key="3.7.2",
@@ -128,7 +125,7 @@ def build_queries() -> list[nvss_natality.NatalityQuery]:
             dimension_values=tuple(nvss_natality.ADOLESCENT_AGE_LABELS),
             include_fertility_rate=True,
             start_year=2022,
-            end_year=2024,
+            end_year=nvss_natality.WONDER_LAST_YEAR,
         ),
     ]
 

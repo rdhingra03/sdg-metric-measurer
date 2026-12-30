@@ -34,6 +34,9 @@ jobs:
           python-version: "3.13"
 
       - name: Refresh source data and build cards
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
         run: python3 scripts/refresh_all.py
 
       - name: Confirm site entry point exists
@@ -50,3 +53,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      # Runs after deployment: saved values stay online, but the run turns red.
+      - name: Fail the run if any source did not refresh
+        run: python3 scripts/refresh_all.py --check

@@ -42,9 +42,9 @@ from ..output import current_retrieval_date
 
 
 WONDER_DATASET_CODE = "D66"
-WONDER_DATASET_LABEL = "Natality, 2007-2024"
+WONDER_DATASET_LABEL = "Natality, 2007-2025"
 WONDER_FIRST_YEAR = 2007
-WONDER_LAST_YEAR = 2024
+WONDER_LAST_YEAR = 2025
 WONDER_QUERY_URL = "https://wonder.cdc.gov/controller/datarequest/D66"
 WONDER_PAGE_URL = "https://wonder.cdc.gov/natality-current.html"
 SOURCE_ORGANIZATION = (
@@ -52,7 +52,7 @@ SOURCE_ORGANIZATION = (
     "National Center for Health Statistics"
 )
 SOURCE_DATASET = (
-    "National Vital Statistics System, Natality, 2007-2024"
+    "National Vital Statistics System, Natality, 2007-2025"
 )
 USER_AGENT = f"curl/8.7.1 {PROJECT_USER_AGENT}"
 HTTP_TIMEOUT_SECONDS = DEFAULT_HTTP_TIMEOUT_SECONDS
@@ -144,7 +144,7 @@ class NvssNatalityResult:
 BatchFetcher = Callable[[Sequence[NatalityQuery], str], NvssNatalityResult]
 
 # The current public-use files retain these reviewed fixed-width fields across
-# 2022-2024. Keeping the tiny layout explicit makes future-year review visible.
+# 2022-2025. Keeping the tiny layout explicit makes future-year review visible.
 PUBLIC_USE_LAYOUTS = {
     year: {
         "url": (
@@ -155,14 +155,14 @@ PUBLIC_USE_LAYOUTS = {
         "residence_status": (103, 104), # position 104: RESTATUS
         "attendant": (432, 433),        # position 433: ATTEND
     }
-    for year in range(2022, 2025)
+    for year in range(2022, 2026)
 }
 POPULATION_URLS = {
     year: (
         "https://www2.census.gov/programs-surveys/popest/datasets/"
         f"2020-{year}/national/asrh/nc-est{year}-agesex-res.csv"
     )
-    for year in range(2022, 2025)
+    for year in range(2022, 2026)
 }
 
 
