@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): forest area, share of land",
+   "organisation": "forest area, share of land",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.FRST.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Forest area as a percentage of total land area",
    "organisation": "Former sdg.data.gov",
    "url": ""

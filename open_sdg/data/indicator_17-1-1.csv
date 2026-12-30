@@ -1,52 +1,30 @@
 Year,Series,Units,Value
-2000,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,34.95305313
-2001,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,32.25717154
-2002,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.87701366
-2003,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.26645601
-2004,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.4755015
-2005,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.85291966
-2006,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.65565158
-2007,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.64870442
-2008,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.53160188
-2009,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,28.22183029
-2010,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,28.77009896
-2011,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.08040879
-2012,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.10896367
-2013,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.22160696
-2014,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.29793263
-2015,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.501437
-2016,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.97670394
-2017,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.67460343
-2018,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.94670013
-2019,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.88355975
-2020,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.50025604
-2021,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.70876825
-2022,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,33.02261477
-2023,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.84842171
-2000,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3583020
-2001,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3413430
-2002,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3265290
-2003,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3352900
-2004,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3601070
-2005,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4022970
-2006,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4373420
-2007,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4580910
-2008,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4509470
-2009,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4085970
-2010,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4329610
-2011,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4536460
-2012,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4731360
-2013,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5270420
-2014,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5510980
-2015,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5763190
-2016,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5825140
-2017,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6212050
-2018,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6185950
-2019,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6436910
-2020,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6513060
-2021,"UN SDG database: Total government revenue, in local currency",Local currency (millions),7509010
-2022,"UN SDG database: Total government revenue, in local currency",Local currency (millions),8588160
-2023,"UN SDG database: Total government revenue, in local currency",Local currency (millions),8274200
+2000,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,30.613303
+2001,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,29.525997
+2002,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.159966
+2003,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,26.57565
+2004,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,26.799505
+2005,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,28.205909
+2006,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,29.040852
+2007,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,29.083354
+2008,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.928318
+2009,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,25.545696
+2010,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,26.132478
+2011,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,26.463865
+2012,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,26.514322
+2013,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,28.610009
+2014,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,28.703296
+2015,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,28.890519
+2016,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,28.339381
+2017,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.823958
+2018,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.321597
+2019,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.315951
+2020,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.934234
+2021,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,29.049318
+2022,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,30.132332
+2023,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.233886
+2024,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,27.647423
+2025,"U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",percent of GDP,28.505022
 2000,"Former sdg.data.gov: Government current receipts as a percentage of GDP, by source – Contributions for government social insurance",Share,6.92
 2001,"Former sdg.data.gov: Government current receipts as a percentage of GDP, by source – Contributions for government social insurance",Share,6.96
 2002,"Former sdg.data.gov: Government current receipts as a percentage of GDP, by source – Contributions for government social insurance",Share,6.91
@@ -191,3 +169,51 @@ Year,Series,Units,Value
 2021,"Former sdg.data.gov: Government current receipts as a percentage of GDP, by source – Income receipts on assets",Share,0.99
 2022,"Former sdg.data.gov: Government current receipts as a percentage of GDP, by source – Income receipts on assets",Share,0.83
 2023,"Former sdg.data.gov: Government current receipts as a percentage of GDP, by source – Income receipts on assets",Share,0.55
+2000,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,34.95305313
+2001,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,32.25717154
+2002,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.87701366
+2003,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.26645601
+2004,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.4755015
+2005,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.85291966
+2006,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.65565158
+2007,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.64870442
+2008,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.53160188
+2009,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,28.22183029
+2010,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,28.77009896
+2011,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.08040879
+2012,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.10896367
+2013,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.22160696
+2014,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.29793263
+2015,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.501437
+2016,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.97670394
+2017,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.67460343
+2018,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.94670013
+2019,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.88355975
+2020,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,30.50025604
+2021,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,31.70876825
+2022,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,33.02261477
+2023,UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%),Percentage,29.84842171
+2000,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3583020
+2001,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3413430
+2002,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3265290
+2003,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3352900
+2004,"UN SDG database: Total government revenue, in local currency",Local currency (millions),3601070
+2005,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4022970
+2006,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4373420
+2007,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4580910
+2008,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4509470
+2009,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4085970
+2010,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4329610
+2011,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4536460
+2012,"UN SDG database: Total government revenue, in local currency",Local currency (millions),4731360
+2013,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5270420
+2014,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5510980
+2015,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5763190
+2016,"UN SDG database: Total government revenue, in local currency",Local currency (millions),5825140
+2017,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6212050
+2018,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6185950
+2019,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6436910
+2020,"UN SDG database: Total government revenue, in local currency",Local currency (millions),6513060
+2021,"UN SDG database: Total government revenue, in local currency",Local currency (millions),7509010
+2022,"UN SDG database: Total government revenue, in local currency",Local currency (millions),8588160
+2023,"UN SDG database: Total government revenue, in local currency",Local currency (millions),8274200

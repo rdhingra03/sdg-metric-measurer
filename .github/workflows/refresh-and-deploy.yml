@@ -1,8 +1,7 @@
 name: Refresh and deploy SDG data cards
 
+# Runs only when a person starts it.
 on:
-  schedule:
-    - cron: "23 7 * * 2"
   workflow_dispatch:
 
 permissions:

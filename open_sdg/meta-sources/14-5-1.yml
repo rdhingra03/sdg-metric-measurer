@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): marine protected areas, share of territorial waters",
+   "organisation": "marine protected areas, share of territorial waters",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/ER.MRN.PTMR.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Percent of U.S waters in an marine protected area",
    "organisation": "Former sdg.data.gov",
    "url": ""

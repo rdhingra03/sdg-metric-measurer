@@ -40,6 +40,36 @@ Year,Series,Units,Age,Sex,Value
 2023,U.S. federal: Percentage of youth ages 16-24 who are not enrolled in school and not employed,percent,,,14.1
 2024,U.S. federal: Percentage of youth ages 16-24 who are not enrolled in school and not employed,percent,,,14.4
 2025,U.S. federal: Percentage of youth ages 16-24 who are not enrolled in school and not employed,percent,,,14.5
+1994,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.2
+1995,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.9
+1996,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.2
+1997,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.3
+1998,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.6
+1999,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.3
+2000,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.3
+2001,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.9
+2002,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.4
+2003,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.8
+2004,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.2
+2005,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.5
+2006,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.8
+2007,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.5
+2008,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.4
+2009,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.5
+2010,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.6
+2011,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.1
+2012,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.5
+2013,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.6
+2014,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.6
+2015,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.7
+2016,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.3
+2017,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.0
+2018,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,13.9
+2019,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,13.3
+2020,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.2
+2021,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.9
+2022,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.4
+2023,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.1
 2000,"UN SDG database: Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",Percentage,15 to 24 years old,Both sexes,12.39
 2001,"UN SDG database: Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",Percentage,15 to 24 years old,Both sexes,12.94
 2002,"UN SDG database: Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",Percentage,15 to 24 years old,Both sexes,13.43
@@ -154,33 +184,3 @@ Year,Series,Units,Age,Sex,Value
 2023,"UN SDG database: Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",Percentage,15 to 24 years old,Male,11
 2024,"UN SDG database: Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",Percentage,15 to 24 years old,Male,11.21
 2025,"UN SDG database: Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",Percentage,15 to 24 years old,Male,11.34
-1994,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.2
-1995,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.9
-1996,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.2
-1997,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.3
-1998,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.6
-1999,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.3
-2000,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.3
-2001,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.9
-2002,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.4
-2003,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.8
-2004,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.2
-2005,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.5
-2006,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.8
-2007,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.5
-2008,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.4
-2009,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.5
-2010,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.6
-2011,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.1
-2012,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.5
-2013,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.6
-2014,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,16.6
-2015,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.7
-2016,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,15.3
-2017,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.0
-2018,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,13.9
-2019,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,13.3
-2020,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,17.2
-2021,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.9
-2022,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.4
-2023,Former sdg.data.gov: Percent of population 16 to 24 years who are not enrolled in school and are either unemployed or not in the labor force,Percent,,,14.1

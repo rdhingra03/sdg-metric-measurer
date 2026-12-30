@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): neonatal mortality rate",
+   "organisation": "neonatal mortality rate",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.DYN.NMRT?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Neonatal mortality rate",
    "organisation": "Former sdg.data.gov",
    "url": ""

@@ -1,4 +1,25 @@
 Year,Series,Units,Sex,Status,Type of occupation,Value
+2010,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.603699044
+2011,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.675432312
+2012,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.774182894
+2013,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.878946963
+2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.974037821
+2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,4.084931928
+2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,4.214091791
+2010,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,3.9119861
+2011,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,3.985849268
+2012,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.088516058
+2013,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.19816281
+2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.296919716
+2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.412553466
+2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.54925668
+2010,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,1.847955452
+2011,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,1.889607143
+2012,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,1.946625119
+2013,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.00602751
+2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.058692532
+2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.122013423
+2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.190640186
 2000,"UN SDG database: Health worker density, by type of occupation (per 10,000 population)","Per 10,000 population",,,Dentists,4.77
 2001,"UN SDG database: Health worker density, by type of occupation (per 10,000 population)","Per 10,000 population",,,Dentists,5.75
 2002,"UN SDG database: Health worker density, by type of occupation (per 10,000 population)","Per 10,000 population",,,Dentists,5.77
@@ -158,24 +179,3 @@ Year,Series,Units,Sex,Status,Type of occupation,Value
 2020,"UN SDG database: Health worker distribution, by sex and type of occupation (%)",Percentage,Male,,Nursing personnel,12
 2021,"UN SDG database: Health worker distribution, by sex and type of occupation (%)",Percentage,Male,,Nursing personnel,11.9
 2022,"UN SDG database: Health worker distribution, by sex and type of occupation (%)",Percentage,Male,,Nursing personnel,12.6
-2010,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.603699044
-2011,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.675432312
-2012,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.774182894
-2013,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.878946963
-2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,3.974037821
-2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,4.084931928
-2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,,,4.214091791
-2010,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,3.9119861
-2011,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,3.985849268
-2012,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.088516058
-2013,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.19816281
-2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.296919716
-2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.412553466
-2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_metro,,4.54925668
-2010,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,1.847955452
-2011,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,1.889607143
-2012,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,1.946625119
-2013,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.00602751
-2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.058692532
-2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.122013423
-2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.190640186

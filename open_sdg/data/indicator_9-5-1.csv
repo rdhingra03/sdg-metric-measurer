@@ -1,28 +1,28 @@
 Year,Series,Units,Value
-2000,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.61982
-2001,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.63715
-2002,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.54746
-2003,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.55014
-2004,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.48685
-2005,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.50192
-2006,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.54545
-2007,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.61516
-2008,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.74481
-2009,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.7918
-2010,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.71443
-2011,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.73803
-2012,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.67272
-2013,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.69591
-2014,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.70882
-2015,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.77328
-2016,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.83677
-2017,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.88315
-2018,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.98956
-2019,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.14297
-2020,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.41788
-2021,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.4689
-2022,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.48736
-2023,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.44716
+2000,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.61983
+2001,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.63715
+2002,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.54745
+2003,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.55015
+2004,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.48686
+2005,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.50193
+2006,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.54545
+2007,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.61516
+2008,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.74481
+2009,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.79181
+2010,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.71444
+2011,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.73803
+2012,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.67273
+2013,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.69592
+2014,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.70881
+2015,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.77328
+2016,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.83676
+2017,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.88315
+2018,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,2.98956
+2019,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,3.14297
+2020,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,3.41449
+2021,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,3.46241
+2022,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,3.48097
+2023,"Alternative (World Bank): research and development spending, share of GDP",percent of GDP,3.43591
 1981,Former sdg.data.gov: Research and development expenditure as a proportion of GDP,,2.27
 1982,Former sdg.data.gov: Research and development expenditure as a proportion of GDP,,2.43
 1983,Former sdg.data.gov: Research and development expenditure as a proportion of GDP,,2.49
@@ -65,3 +65,27 @@ Year,Series,Units,Value
 2020,Former sdg.data.gov: Research and development expenditure as a proportion of GDP,,3.42
 2021,Former sdg.data.gov: Research and development expenditure as a proportion of GDP,,3.48
 2022,Former sdg.data.gov: Research and development expenditure as a proportion of GDP,,3.59
+2000,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.61982
+2001,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.63715
+2002,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.54746
+2003,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.55014
+2004,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.48685
+2005,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.50192
+2006,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.54545
+2007,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.61516
+2008,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.74481
+2009,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.7918
+2010,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.71443
+2011,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.73803
+2012,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.67272
+2013,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.69591
+2014,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.70882
+2015,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.77328
+2016,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.83677
+2017,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.88315
+2018,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,2.98956
+2019,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.14297
+2020,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.41788
+2021,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.4689
+2022,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.48736
+2023,UN SDG database: Research and development expenditure as a proportion of GDP (%),Percentage,3.44716

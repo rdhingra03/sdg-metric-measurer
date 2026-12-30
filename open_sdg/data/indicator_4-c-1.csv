@@ -1,4 +1,11 @@
 Year,Series,Units,Education level,Sex,Value
+1999,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,90.07415859
+2003,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.547
+2007,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,92.55402794
+2011,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.915
+2015,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.863
+2017,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.45
+2020,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,92.6
 2014,"UN SDG database: Proportion of teachers with the minimum required qualifications, by education level and sex (%)",Percentage,Lower secondary,Both sexes,100
 2015,"UN SDG database: Proportion of teachers with the minimum required qualifications, by education level and sex (%)",Percentage,Lower secondary,Both sexes,100
 2016,"UN SDG database: Proportion of teachers with the minimum required qualifications, by education level and sex (%)",Percentage,Lower secondary,Both sexes,100
@@ -149,10 +156,3 @@ Year,Series,Units,Education level,Sex,Value
 2021,"UN SDG database: Proportion of teachers with the minimum required qualifications, by education level and sex (%)",Percentage,Upper secondary,Male,100
 2022,"UN SDG database: Proportion of teachers with the minimum required qualifications, by education level and sex (%)",Percentage,Upper secondary,Male,100
 2023,"UN SDG database: Proportion of teachers with the minimum required qualifications, by education level and sex (%)",Percentage,Upper secondary,Male,100
-1999,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,90.07415859
-2003,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.547
-2007,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,92.55402794
-2011,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.915
-2015,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.863
-2017,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,93.45
-2020,Former sdg.data.gov: Percentage of public elementary and secondary school teachers who have regular certification or probationary certification (only requiring fulfillment of a probationary employment period.,,,,92.6

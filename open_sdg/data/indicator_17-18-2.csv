@@ -1,11 +1,4 @@
 Year,Series,Units,Value
-2019,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
-2020,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
-2021,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
-2022,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
-2023,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
-2024,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
-2025,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
 2000,Former sdg.data.gov: Existence of national statistical legislation that complies with the Fundamental Principles of Official Statistics,,1
 2001,Former sdg.data.gov: Existence of national statistical legislation that complies with the Fundamental Principles of Official Statistics,,1
 2002,Former sdg.data.gov: Existence of national statistical legislation that complies with the Fundamental Principles of Official Statistics,,1
@@ -27,3 +20,10 @@ Year,Series,Units,Value
 2018,Former sdg.data.gov: Existence of national statistical legislation that complies with the Fundamental Principles of Official Statistics,,1
 2019,Former sdg.data.gov: Existence of national statistical legislation that complies with the Fundamental Principles of Official Statistics,,1
 2020,Former sdg.data.gov: Existence of national statistical legislation that complies with the Fundamental Principles of Official Statistics,,1
+2019,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
+2020,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
+2021,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
+2022,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
+2023,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
+2024,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1
+2025,UN SDG database: Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),Number,1

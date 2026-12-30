@@ -38,5 +38,31 @@ class BuildHelperTests(unittest.TestCase):
         self.assertEqual(2, skipped["conflicting duplicates"])
 
 
+
+class SourceChoiceTests(unittest.TestCase):
+    def test_new_source_must_agree_with_history_and_be_no_older(self):
+        latest = {build.FEDERAL: 2025, build.ALTERNATIVE: 2024, build.ARCHIVE: 2023}
+        self.assertEqual(build.FEDERAL, build.select(latest, {}))
+        differs = {build.FEDERAL: {"usable": False}}
+        self.assertEqual(build.ALTERNATIVE, build.select(latest, differs))
+        differs[build.ALTERNATIVE] = {"usable": False}
+        self.assertEqual(build.ARCHIVE, build.select(latest, differs))
+        self.assertEqual(build.ARCHIVE, build.select({build.FEDERAL: 2022, build.ARCHIVE: 2023}, {}))
+        self.assertIsNone(build.select({}, {}))
+
+    def test_comparison_allows_rounding_but_not_unit_changes(self):
+        from sdg_pipeline.connectors import compare
+
+        self.assertEqual((2, 2), compare({2020: 6.357, 2021: 0.5429}, {2020: "6.4", 2021: "0.544"}))
+        self.assertEqual((0, 1), compare({2020: 0.2}, {2020: "229"}))
+
+    def test_failed_download_is_not_treated_as_data(self):
+        spec = {"indicator": "9.9.9", "role": "primary", "kind": "worldbank", "codes": ["NO.SUCH"],
+                "calc": "value", "history": {}, "label": "x", "unit": "x"}
+        rows, results = build.connector_rows("9.9.9", [spec], [])
+        self.assertEqual([], rows)
+        self.assertFalse(results[build.FEDERAL]["usable"])
+
+
 if __name__ == "__main__":
     unittest.main()

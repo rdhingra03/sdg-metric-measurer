@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): access to electricity",
+   "organisation": "access to electricity",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/EG.ELC.ACCS.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Proportion of occupied housing units in metropolitan areas with access to electricity",
    "organisation": "Former sdg.data.gov",
    "url": ""

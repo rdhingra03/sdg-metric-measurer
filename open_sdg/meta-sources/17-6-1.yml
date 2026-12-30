@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): fixed broadband subscriptions per 100 people",
+   "organisation": "fixed broadband subscriptions per 100 people",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.BBND.P2?format=json&per_page=200"
+  },
+  {
    "series": "UN SDG database: Fixed broadband subscriptions per 100 inhabitants, by speed (per 100 inhabitants)",
    "organisation": "Data based on the ITU DataHub",
    "url": "https://unstats.un.org/sdgs/dataportal"

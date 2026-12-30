@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): individuals using the Internet",
+   "organisation": "individuals using the Internet",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.USER.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Proportion of individuals using the Internet",
    "organisation": "Former sdg.data.gov",
    "url": ""

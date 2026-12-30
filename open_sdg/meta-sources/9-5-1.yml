@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): research and development spending, share of GDP",
+   "organisation": "research and development spending, share of GDP",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Research and development expenditure as a proportion of GDP",
    "organisation": "Former sdg.data.gov",
    "url": ""

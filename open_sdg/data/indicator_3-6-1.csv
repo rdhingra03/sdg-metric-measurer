@@ -7,8 +7,6 @@ Year,Series,Units,Value
 2023,U.S. federal: Death rate due to road traffic injuries,"deaths per 100,000 population",13.391760
 2024,U.S. federal: Death rate due to road traffic injuries,"deaths per 100,000 population",12.581187
 2025,U.S. federal: Death rate due to road traffic injuries,"deaths per 100,000 population",11.710583
-2021,"UN SDG database: Death rate due to road traffic injuries, by sex (per 100,000 population)","Per 100,000 population",14.2
-2021,UN SDG database: Number of deaths rate due to road traffic injuries,Number,47750
 2000,Former sdg.data.gov: Death rate due to road traffic injuries,,14.9
 2001,Former sdg.data.gov: Death rate due to road traffic injuries,,14.8
 2002,Former sdg.data.gov: Death rate due to road traffic injuries,,15.2
@@ -32,3 +30,5 @@ Year,Series,Units,Value
 2020,Former sdg.data.gov: Death rate due to road traffic injuries,,12.0
 2021,Former sdg.data.gov: Death rate due to road traffic injuries,,13.3
 2022,Former sdg.data.gov: Death rate due to road traffic injuries,,12.9
+2021,"UN SDG database: Death rate due to road traffic injuries, by sex (per 100,000 population)","Per 100,000 population",14.2
+2021,UN SDG database: Number of deaths rate due to road traffic injuries,Number,47750

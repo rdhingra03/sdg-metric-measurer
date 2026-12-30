@@ -1,4 +1,31 @@
 Year,Series,Units,Age,Exploitation,Sex,Value
+2014,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,443
+2015,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,965
+2016,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,1234
+2017,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,1331
+2018,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,1473
+2019,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2122
+2020,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2394
+2021,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2490
+2022,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2799
+2014,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,com_sex_acts,,300
+2015,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,com_sex_acts,,744
+2016,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,com_sex_acts,,1051
+2014,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,invol_serv,,141
+2015,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,invol_serv,,219
+2016,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,invol_serv,,183
+2014,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,41
+2015,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,117
+2016,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,216
+2017,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,637
+2018,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,723
+2019,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,1434
+2020,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,1847
+2021,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,2618
+2022,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,3132
+2023,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,3632
+2024,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,4003
+2025,"U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",offenses,,,,4234
 2019,"UN SDG database: Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",Number,18 years old and over,,Both sexes,1707
 2020,"UN SDG database: Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",Number,18 years old and over,,Both sexes,2117
 2021,"UN SDG database: Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",Number,18 years old and over,,Both sexes,2116
@@ -671,18 +698,3 @@ Year,Series,Units,Age,Exploitation,Sex,Value
 2020,"UN SDG database: Detected victims of human trafficking, by age and sex (per 100,000 population)","Per 100,000 population",under 18 years old,,Male,0.68
 2021,"UN SDG database: Detected victims of human trafficking, by age and sex (per 100,000 population)","Per 100,000 population",under 18 years old,,Male,1.06
 2022,"UN SDG database: Detected victims of human trafficking, by age and sex (per 100,000 population)","Per 100,000 population",under 18 years old,,Male,1.7
-2014,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,443
-2015,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,965
-2016,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,1234
-2017,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,1331
-2018,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,1473
-2019,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2122
-2020,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2394
-2021,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2490
-2022,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,,,2799
-2014,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,com_sex_acts,,300
-2015,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,com_sex_acts,,744
-2016,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,com_sex_acts,,1051
-2014,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,invol_serv,,141
-2015,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,invol_serv,,219
-2016,Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.,,,invol_serv,,183

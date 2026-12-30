@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): tuberculosis incidence",
+   "organisation": "tuberculosis incidence",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.TBS.INCD?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Tuberculosis incidence per 100,000 US population",
    "organisation": "Former sdg.data.gov",
    "url": ""

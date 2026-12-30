@@ -1,14 +1,4 @@
 Year,Series,Units,Sex,Value
-2013,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,65
-2014,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,63
-2015,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,64
-2016,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,64
-2017,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,70
-2018,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,66
-2019,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,63
-2020,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,70
-2021,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,63
-2023,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,60
 2000,Former sdg.data.gov: Percent of persons ages 18 and older who report feeling safe walking near their home,,,66
 2001,Former sdg.data.gov: Percent of persons ages 18 and older who report feeling safe walking near their home,,,69
 2002,Former sdg.data.gov: Percent of persons ages 18 and older who report feeling safe walking near their home,,,64
@@ -57,3 +47,13 @@ Year,Series,Units,Sex,Value
 2015,Former sdg.data.gov: Percent of persons ages 18 and older who report feeling safe walking near their home,,male,74
 2021,Former sdg.data.gov: Percent of persons ages 18 and older who report feeling safe walking near their home,,male,73
 2023,Former sdg.data.gov: Percent of persons ages 18 and older who report feeling safe walking near their home,,male,73
+2013,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,65
+2014,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,63
+2015,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,64
+2016,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,64
+2017,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,70
+2018,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,66
+2019,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,63
+2020,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,70
+2021,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,63
+2023,UN SDG database: Proportion of population that feel safe walking alone around the area they live after dark (%),Percentage,Both sexes,60

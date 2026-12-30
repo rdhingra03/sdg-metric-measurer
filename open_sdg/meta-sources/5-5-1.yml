@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): seats held by women in national parliament",
+   "organisation": "seats held by women in national parliament",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SG.GEN.PARL.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office",
    "organisation": "Former sdg.data.gov",
    "url": ""

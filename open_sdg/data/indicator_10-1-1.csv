@@ -1,6 +1,4 @@
 Year,Series,Units,Quantile,Value
-2024,UN SDG database: Growth rates of household expenditure or income per capita (%),Percentage,Bottom 40%,0.3
-2024,UN SDG database: Growth rates of household expenditure or income per capita (%),Percentage,Total (national average) or no breakdown,0.31
 2000,Former sdg.data.gov: Growth rate of income per capita for the total population.,,,1.76
 2001,Former sdg.data.gov: Growth rate of income per capita for the total population.,,,-0.57
 2002,Former sdg.data.gov: Growth rate of income per capita for the total population.,,,-1.80
@@ -19,3 +17,5 @@ Year,Series,Units,Quantile,Value
 2015,Former sdg.data.gov: Growth rate of income per capita for the total population.,,,4.78
 2016,Former sdg.data.gov: Growth rate of income per capita for the total population.,,,3.59
 2017,Former sdg.data.gov: Growth rate of income per capita for the total population.,,,1.68
+2024,UN SDG database: Growth rates of household expenditure or income per capita (%),Percentage,Bottom 40%,0.3
+2024,UN SDG database: Growth rates of household expenditure or income per capita (%),Percentage,Total (national average) or no breakdown,0.31

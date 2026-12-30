@@ -1,4 +1,54 @@
 Year,Series,Units,Activity,Sex,Value
+2000,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,11.9
+2001,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,11.4
+2002,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,10.7
+2003,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,10.2
+2004,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.9
+2005,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.7
+2006,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.5
+2007,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.3
+2008,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9
+2009,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.3
+2010,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
+2011,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
+2012,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
+2013,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
+2014,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.1
+2015,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.1
+2016,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8
+2017,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
+2018,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
+2019,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
+2020,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8
+2021,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.8
+2022,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
+2023,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.8
+2000,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,13.077812
+2001,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,12.44764
+2002,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,11.679218
+2003,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,11.132475
+2004,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,10.864772
+2005,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,10.613097
+2006,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,10.373181
+2007,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,10.053324
+2008,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,9.760936
+2009,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,9.015273
+2010,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.834373
+2011,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.877132
+2012,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.876084
+2013,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.797869
+2014,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.753066
+2015,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.679573
+2016,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.538306
+2017,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.462166
+2018,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.497955
+2019,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.468126
+2020,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.529007
+2021,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.416144
+2022,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.370088
+2023,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.257682
+2024,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,8.11023
+2025,"U.S. federal: Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",percent,,,7.972946
 2003,UN SDG database: Manufacturing employment as a proportion of total employment - 13th ICLS (%),Percentage,Manufacturing,Both sexes,12.95
 2004,UN SDG database: Manufacturing employment as a proportion of total employment - 13th ICLS (%),Percentage,Manufacturing,Both sexes,12.54
 2005,UN SDG database: Manufacturing employment as a proportion of total employment - 13th ICLS (%),Percentage,Manufacturing,Both sexes,12.21
@@ -34,27 +84,3 @@ Year,Series,Units,Activity,Sex,Value
 2023,UN SDG database: Manufacturing employment as a proportion of total employment - 19th ICLS(%),Percentage,Manufacturing,,10.01
 2024,UN SDG database: Manufacturing employment as a proportion of total employment - 19th ICLS(%),Percentage,Manufacturing,,9.66
 2025,UN SDG database: Manufacturing employment as a proportion of total employment - 19th ICLS(%),Percentage,Manufacturing,,9.56
-2000,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,11.9
-2001,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,11.4
-2002,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,10.7
-2003,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,10.2
-2004,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.9
-2005,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.7
-2006,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.5
-2007,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9.3
-2008,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,9
-2009,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.3
-2010,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
-2011,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
-2012,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
-2013,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.2
-2014,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.1
-2015,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8.1
-2016,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8
-2017,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
-2018,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
-2019,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
-2020,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,8
-2021,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.8
-2022,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.9
-2023,Former sdg.data.gov: Manufacturing employment as a percent n of total employment,Percent,,,7.8

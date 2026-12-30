@@ -1,7 +1,4 @@
 Year,Series,Units,Value
-2016,UN SDG database: Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),Percentage,74
-2021,UN SDG database: Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),Percentage,76
-2023,UN SDG database: Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),Percentage,77
 2005,Former sdg.data.gov: The Fish Stock Sustainability Index (FSSI),,53
 2006,Former sdg.data.gov: The Fish Stock Sustainability Index (FSSI),,54
 2007,Former sdg.data.gov: The Fish Stock Sustainability Index (FSSI),,55
@@ -21,3 +18,6 @@ Year,Series,Units,Value
 2021,Former sdg.data.gov: The Fish Stock Sustainability Index (FSSI),,76
 2022,Former sdg.data.gov: The Fish Stock Sustainability Index (FSSI),,76
 2023,Former sdg.data.gov: The Fish Stock Sustainability Index (FSSI),,78
+2016,UN SDG database: Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),Percentage,74
+2021,UN SDG database: Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),Percentage,76
+2023,UN SDG database: Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),Percentage,77

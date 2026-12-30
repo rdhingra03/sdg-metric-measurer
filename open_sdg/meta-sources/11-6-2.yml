@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): mean annual PM2.5 exposure",
+   "organisation": "mean annual PM2.5 exposure",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population",
    "organisation": "Former sdg.data.gov",
    "url": ""

@@ -1,4 +1,52 @@
 Year,Series,Units,Age,Location,Sex,Value
+2000,Former sdg.data.gov: Neonatal mortality rate,,,,,4.62
+2001,Former sdg.data.gov: Neonatal mortality rate,,,,,4.54
+2002,Former sdg.data.gov: Neonatal mortality rate,,,,,4.67
+2003,Former sdg.data.gov: Neonatal mortality rate,,,,,4.63
+2004,Former sdg.data.gov: Neonatal mortality rate,,,,,4.52
+2005,Former sdg.data.gov: Neonatal mortality rate,,,,,4.54
+2006,Former sdg.data.gov: Neonatal mortality rate,,,,,4.46
+2007,Former sdg.data.gov: Neonatal mortality rate,,,,,4.42
+2008,Former sdg.data.gov: Neonatal mortality rate,,,,,4.29
+2009,Former sdg.data.gov: Neonatal mortality rate,,,,,4.18
+2010,Former sdg.data.gov: Neonatal mortality rate,,,,,4.05
+2011,Former sdg.data.gov: Neonatal mortality rate,,,,,4.06
+2012,Former sdg.data.gov: Neonatal mortality rate,,,,,4.02
+2013,Former sdg.data.gov: Neonatal mortality rate,,,,,4.04
+2014,Former sdg.data.gov: Neonatal mortality rate,,,,,3.95
+2015,Former sdg.data.gov: Neonatal mortality rate,,,,,3.94
+2016,Former sdg.data.gov: Neonatal mortality rate,,,,,3.88
+2017,Former sdg.data.gov: Neonatal mortality rate,,,,,3.85
+2018,Former sdg.data.gov: Neonatal mortality rate,,,,,3.78
+2019,Former sdg.data.gov: Neonatal mortality rate,,,,,3.69
+2020,Former sdg.data.gov: Neonatal mortality rate,,,,,3.56
+2021,Former sdg.data.gov: Neonatal mortality rate,,,,,3.49
+2022,Former sdg.data.gov: Neonatal mortality rate,,,,,3.59
+2000,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.6
+2001,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.7
+2002,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.7
+2003,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.6
+2004,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.5
+2005,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.5
+2006,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.4
+2007,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.3
+2008,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.2
+2009,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.1
+2010,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.1
+2011,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.1
+2012,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.1
+2013,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.0
+2014,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,4.0
+2015,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.9
+2016,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.8
+2017,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.8
+2018,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.8
+2019,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.7
+2020,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.6
+2021,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.5
+2022,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.5
+2023,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.6
+2024,Alternative (World Bank): neonatal mortality rate,"deaths per 1,000 live births",,,,3.7
 2000,UN SDG database: Neonatal deaths (number),Number,under 1 month old,,Both sexes,18315
 2001,UN SDG database: Neonatal deaths (number),Number,under 1 month old,,Both sexes,18287
 2002,UN SDG database: Neonatal deaths (number),Number,under 1 month old,,Both sexes,18264
@@ -49,26 +97,3 @@ Year,Series,Units,Age,Location,Sex,Value
 2022,"UN SDG database: Neonatal mortality rate (deaths per 1,000 live births)","Per 1,000 live births",under 1 month old,All areas,Both sexes,3.477007101
 2023,"UN SDG database: Neonatal mortality rate (deaths per 1,000 live births)","Per 1,000 live births",under 1 month old,All areas,Both sexes,3.55022171
 2024,"UN SDG database: Neonatal mortality rate (deaths per 1,000 live births)","Per 1,000 live births",under 1 month old,All areas,Both sexes,3.652384865
-2000,Former sdg.data.gov: Neonatal mortality rate,,,,,4.62
-2001,Former sdg.data.gov: Neonatal mortality rate,,,,,4.54
-2002,Former sdg.data.gov: Neonatal mortality rate,,,,,4.67
-2003,Former sdg.data.gov: Neonatal mortality rate,,,,,4.63
-2004,Former sdg.data.gov: Neonatal mortality rate,,,,,4.52
-2005,Former sdg.data.gov: Neonatal mortality rate,,,,,4.54
-2006,Former sdg.data.gov: Neonatal mortality rate,,,,,4.46
-2007,Former sdg.data.gov: Neonatal mortality rate,,,,,4.42
-2008,Former sdg.data.gov: Neonatal mortality rate,,,,,4.29
-2009,Former sdg.data.gov: Neonatal mortality rate,,,,,4.18
-2010,Former sdg.data.gov: Neonatal mortality rate,,,,,4.05
-2011,Former sdg.data.gov: Neonatal mortality rate,,,,,4.06
-2012,Former sdg.data.gov: Neonatal mortality rate,,,,,4.02
-2013,Former sdg.data.gov: Neonatal mortality rate,,,,,4.04
-2014,Former sdg.data.gov: Neonatal mortality rate,,,,,3.95
-2015,Former sdg.data.gov: Neonatal mortality rate,,,,,3.94
-2016,Former sdg.data.gov: Neonatal mortality rate,,,,,3.88
-2017,Former sdg.data.gov: Neonatal mortality rate,,,,,3.85
-2018,Former sdg.data.gov: Neonatal mortality rate,,,,,3.78
-2019,Former sdg.data.gov: Neonatal mortality rate,,,,,3.69
-2020,Former sdg.data.gov: Neonatal mortality rate,,,,,3.56
-2021,Former sdg.data.gov: Neonatal mortality rate,,,,,3.49
-2022,Former sdg.data.gov: Neonatal mortality rate,,,,,3.59

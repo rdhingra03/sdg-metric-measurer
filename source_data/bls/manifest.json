@@ -1,0 +1,7 @@
+{
+ "series.json": {
+  "retrieved": "2026-12-30",
+  "sha256": "7e9d73ffadd11d4f58b3f6cdd954b2860ecca731e28314148fda36a0025751c1",
+  "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+ }
+}

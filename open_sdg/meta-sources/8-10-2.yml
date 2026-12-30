@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): adults with a financial account",
+   "organisation": "adults with a financial account",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/FX.OWN.TOTL.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions",
    "organisation": "Former sdg.data.gov",
    "url": ""

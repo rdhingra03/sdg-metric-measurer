@@ -1,4 +1,52 @@
 Year,Series,Units,Location,Value
+2000,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,15.6
+2001,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,15.3
+2002,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,14.4
+2003,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,14.2
+2004,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,13.7
+2005,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,14.3
+2006,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,13.0
+2007,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,13.2
+2008,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,12.1
+2009,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,11.0
+2010,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,10.9
+2011,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,11.1
+2012,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,10.6
+2013,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,10.3
+2014,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.9
+2015,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.9
+2016,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.0
+2017,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.6
+2018,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.8
+2019,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.1
+2020,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.6
+2021,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.6
+2022,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,8.9
+2023,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.9
+2000,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,14.487239
+2001,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,13.749565
+2002,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,13.634112
+2003,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,13.320015
+2004,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,12.575447
+2005,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,13.339297
+2006,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,11.74787
+2007,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,10.878144
+2008,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,10.339967
+2009,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,9.368788
+2010,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,9.300517
+2011,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,9.434625
+2012,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,8.713152
+2013,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,8.426651
+2014,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,8.408081
+2015,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,8.05235
+2016,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,7.384192
+2017,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,7.693443
+2018,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,7.757506
+2019,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,7.269163
+2020,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,7.735126
+2021,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,8.23139
+2022,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,7.428238
+2023,Alternative (World Bank): mean annual PM2.5 exposure,micrograms per cubic metre,,6.968045
 2010,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,9.31196
 2011,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,9.21166
 2012,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,8.95509
@@ -69,27 +117,3 @@ Year,Series,Units,Location,Value
 2021,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,8.34392
 2022,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,8.0449
 2023,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,9.94958
-2000,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,15.6
-2001,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,15.3
-2002,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,14.4
-2003,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,14.2
-2004,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,13.7
-2005,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,14.3
-2006,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,13.0
-2007,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,13.2
-2008,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,12.1
-2009,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,11.0
-2010,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,10.9
-2011,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,11.1
-2012,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,10.6
-2013,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,10.3
-2014,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.9
-2015,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.9
-2016,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.0
-2017,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.6
-2018,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.8
-2019,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.1
-2020,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.6
-2021,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.6
-2022,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,8.9
-2023,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,9.9

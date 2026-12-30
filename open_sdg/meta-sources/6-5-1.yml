@@ -9,6 +9,11 @@
    "url": ""
   },
   {
+   "series": "U.S. federal: USDA National Agricultural Statistics Service, irrigation water applied",
+   "organisation": "USDA National Agricultural Statistics Service, irrigation water applied",
+   "url": "https://quickstats.nass.usda.gov/"
+  },
+  {
    "series": "UN SDG database: Degree of integrated water resources management implementation (%)",
    "organisation": "U.S. Environmental Protection Agency",
    "url": "https://unstats.un.org/sdgs/dataportal"

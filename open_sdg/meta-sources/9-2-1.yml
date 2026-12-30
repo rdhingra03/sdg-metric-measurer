@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): manufacturing value added, share of GDP",
+   "organisation": "manufacturing value added, share of GDP",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/NV.IND.MANF.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Manufacturing value added as a percentage of GDP and per capita – pct_GDP",
    "organisation": "Former sdg.data.gov",
    "url": ""

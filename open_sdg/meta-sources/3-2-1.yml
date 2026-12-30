@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): under-5 mortality rate",
+   "organisation": "under-5 mortality rate",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.DYN.MORT?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Mortality rate (per 1,000) for infants and children younger than 5 years old in the United States",
    "organisation": "Former sdg.data.gov",
    "url": ""

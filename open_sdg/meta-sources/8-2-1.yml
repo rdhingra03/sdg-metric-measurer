@@ -4,9 +4,19 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): growth of GDP per person employed",
+   "organisation": "growth of GDP per person employed",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SL.GDP.PCAP.EM.KD?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Annual growth rate of business sector output per job",
    "organisation": "Former sdg.data.gov",
    "url": ""
+  },
+  {
+   "series": "U.S. federal: Bureau of Labor Statistics, business sector labor productivity, annual change",
+   "organisation": "Bureau of Labor Statistics, business sector labor productivity, annual change",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/"
   },
   {
    "series": "UN SDG database: Annual growth rate of real GDP per employed person (%)",

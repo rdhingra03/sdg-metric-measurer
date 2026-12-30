@@ -1,4 +1,80 @@
 Year,Series,Units,Value
+2000,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.945119
+2001,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,-0.044075
+2002,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,0.735574
+2003,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.852368
+2004,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.912621
+2005,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.530276
+2006,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.81246
+2007,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.031022
+2008,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,-0.822519
+2009,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,-3.431693
+2010,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.834138
+2011,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,0.765838
+2012,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.498059
+2013,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.353253
+2014,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.721498
+2015,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.143895
+2016,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.034885
+2017,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.753493
+2018,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.359921
+2019,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.049888
+2020,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,-2.472996
+2021,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,6.057879
+2022,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.863335
+2023,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.082135
+2024,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,2.041149
+2025,"U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",percent,1.790984
+2000,Alternative (World Bank): growth of real GDP per capita,percent,2.925863
+2001,Alternative (World Bank): growth of real GDP per capita,percent,-0.038732
+2002,Alternative (World Bank): growth of real GDP per capita,percent,0.761237
+2003,Alternative (World Bank): growth of real GDP per capita,percent,1.915882
+2004,Alternative (World Bank): growth of real GDP per capita,percent,2.891111
+2005,Alternative (World Bank): growth of real GDP per capita,percent,2.534111
+2006,Alternative (World Bank): growth of real GDP per capita,percent,1.798199
+2007,Alternative (World Bank): growth of real GDP per capita,percent,1.038344
+2008,Alternative (World Bank): growth of real GDP per capita,percent,-0.828888
+2009,Alternative (World Bank): growth of real GDP per capita,percent,-3.426832
+2010,Alternative (World Bank): growth of real GDP per capita,percent,1.829924
+2011,Alternative (World Bank): growth of real GDP per capita,percent,0.762796
+2012,Alternative (World Bank): growth of real GDP per capita,percent,1.475706
+2013,Alternative (World Bank): growth of real GDP per capita,percent,1.348163
+2014,Alternative (World Bank): growth of real GDP per capita,percent,1.710945
+2015,Alternative (World Bank): growth of real GDP per capita,percent,2.127411
+2016,Alternative (World Bank): growth of real GDP per capita,percent,1.022666
+2017,Alternative (World Bank): growth of real GDP per capita,percent,1.750141
+2018,Alternative (World Bank): growth of real GDP per capita,percent,2.364442
+2019,Alternative (World Bank): growth of real GDP per capita,percent,2.056766
+2020,Alternative (World Bank): growth of real GDP per capita,percent,-2.4806
+2021,Alternative (World Bank): growth of real GDP per capita,percent,5.985151
+2022,Alternative (World Bank): growth of real GDP per capita,percent,1.942171
+2023,Alternative (World Bank): growth of real GDP per capita,percent,2.091109
+2024,Alternative (World Bank): growth of real GDP per capita,percent,1.810996
+2025,Alternative (World Bank): growth of real GDP per capita,percent,1.629013
+2000,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.9
+2001,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,0
+2002,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,0.7
+2003,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.9
+2004,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.9
+2005,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.5
+2006,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.8
+2007,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1
+2008,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,-0.8
+2009,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,-3.4
+2010,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.8
+2011,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,0.8
+2012,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.5
+2013,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.4
+2014,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.7
+2015,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.1
+2016,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1
+2017,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.8
+2018,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.4
+2019,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.9
+2020,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,-2.6
+2021,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,5.6
+2022,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.6
+2023,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2
 2000,UN SDG database: Annual growth rate of real GDP per capita (%),Percentage,3.1
 2001,UN SDG database: Annual growth rate of real GDP per capita (%),Percentage,0.0
 2002,UN SDG database: Annual growth rate of real GDP per capita (%),Percentage,0.7
@@ -24,27 +100,3 @@ Year,Series,Units,Value
 2022,UN SDG database: Annual growth rate of real GDP per capita (%),Percentage,2.1
 2023,UN SDG database: Annual growth rate of real GDP per capita (%),Percentage,2.4
 2024,UN SDG database: Annual growth rate of real GDP per capita (%),Percentage,2.2
-2000,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.9
-2001,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,0
-2002,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,0.7
-2003,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.9
-2004,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.9
-2005,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.5
-2006,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.8
-2007,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1
-2008,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,-0.8
-2009,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,-3.4
-2010,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.8
-2011,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,0.8
-2012,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.5
-2013,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.4
-2014,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.7
-2015,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.1
-2016,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1
-2017,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.8
-2018,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2.4
-2019,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.9
-2020,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,-2.6
-2021,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,5.6
-2022,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,1.6
-2023,Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars,Percent,2

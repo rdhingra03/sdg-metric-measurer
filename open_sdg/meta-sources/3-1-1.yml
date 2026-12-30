@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): maternal mortality ratio (modeled)",
+   "organisation": "maternal mortality ratio (modeled)",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.MMRT?format=json&per_page=200"
+  },
+  {
    "series": "UN SDG database: Maternal mortality ratio",
    "organisation": "MMEIG estimates available at https://www.who.int/publications/i/item/9789240108462",
    "url": "https://unstats.un.org/sdgs/dataportal"

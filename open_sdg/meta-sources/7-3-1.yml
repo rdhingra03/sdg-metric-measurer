@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): energy intensity of GDP (PPP)",
+   "organisation": "energy intensity of GDP (PPP)",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/EG.EGY.PRIM.PP.KD?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Total Primary Energy Consumption per Real Dollar of GDP (Thousand Btu per Chained (2017) Dollar)",
    "organisation": "Former sdg.data.gov",
    "url": ""

@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): renewable share of final energy consumption",
+   "organisation": "renewable share of final energy consumption",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/EG.FEC.RNEW.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Renewable energy consumption as a percentage of total final energy consumption",
    "organisation": "Former sdg.data.gov",
    "url": ""

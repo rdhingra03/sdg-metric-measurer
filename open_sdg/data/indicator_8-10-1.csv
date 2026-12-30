@@ -1,4 +1,29 @@
 Year,Series,Units,Age,Value
+2002,Former sdg.data.gov: Number of commercial banking establishments,,,81357
+2007,Former sdg.data.gov: Number of commercial banking establishments,,,91116
+2012,Former sdg.data.gov: Number of commercial banking establishments,,,97222
+2017,Former sdg.data.gov: Number of commercial banking establishments,,,92063
+2004,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,32.466944
+2005,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,33.057102
+2006,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,33.663546
+2007,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,34.481208
+2008,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,34.889334
+2009,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,35.662047
+2010,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,35.189622
+2011,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,34.936168
+2012,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,34.709902
+2013,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,33.486098
+2014,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,32.286239
+2015,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,32.576778
+2016,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,31.991388
+2017,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,31.100381
+2018,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,30.752917
+2019,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,30.302896
+2020,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,29.507252
+2021,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,28.207392
+2022,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,27.110828
+2023,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,26.457918
+2024,"Alternative (World Bank): commercial bank branches per 100,000 adults","branches per 100,000 adults",,25.729388
 2004,"UN SDG database: Number of automated teller machines (ATMs) per 100,000 adults","Per 100,000 population",15 years old and over,164.6322646501395
 2005,"UN SDG database: Number of automated teller machines (ATMs) per 100,000 adults","Per 100,000 population",15 years old and over,168.2295246146303
 2006,"UN SDG database: Number of automated teller machines (ATMs) per 100,000 adults","Per 100,000 population",15 years old and over,165.8054632958922
@@ -26,7 +51,3 @@ Year,Series,Units,Age,Value
 2022,"UN SDG database: Number of commercial bank branches per 100,000 adults","Per 100,000 population",15 years old and over,27.11082818479643
 2023,"UN SDG database: Number of commercial bank branches per 100,000 adults","Per 100,000 population",15 years old and over,26.45791838770022
 2024,"UN SDG database: Number of commercial bank branches per 100,000 adults","Per 100,000 population",15 years old and over,25.72938766930867
-2002,Former sdg.data.gov: Number of commercial banking establishments,,,81357
-2007,Former sdg.data.gov: Number of commercial banking establishments,,,91116
-2012,Former sdg.data.gov: Number of commercial banking establishments,,,97222
-2017,Former sdg.data.gov: Number of commercial banking establishments,,,92063

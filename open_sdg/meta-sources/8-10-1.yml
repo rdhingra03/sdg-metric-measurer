@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): commercial bank branches per 100,000 adults",
+   "organisation": "commercial bank branches per 100,000 adults",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/FB.CBK.BRCH.P5?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Number of commercial banking establishments",
    "organisation": "Former sdg.data.gov",
    "url": ""

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Build Open SDG data and metadata for every indicator from saved files only.
 
-Three sources are kept as separate series and never spliced together: the
-project's U.S. federal pipelines, the UN SDG database, and the archived
-sdg.data.gov data. No network access happens here.
+Each source is its own series and sources are never spliced. The series listed
+first for an indicator is chosen in this order: a U.S. federal (primary) source,
+then a documented alternative, then the archived sdg.data.gov data. A new source
+replaces the archived data as first choice only if it agrees with it. UN values
+are kept for reference. No network access happens here.
 """
 
 from __future__ import annotations
@@ -21,10 +23,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from sdg_pipeline import connectors  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 BASELINE = ROOT / "baseline" / "sdg-data-usa"
 FEDERAL, UN, ARCHIVE = "U.S. federal", "UN SDG database", "Former sdg.data.gov"
+ALTERNATIVE = "Alternative (World Bank)"
+KINDS = (FEDERAL, ALTERNATIVE, ARCHIVE, UN)
+NAMES = {FEDERAL: "primary", ALTERNATIVE: "alternative", ARCHIVE: "historic", UN: "UN reference"}
 
 
 def number(text: str) -> str | None:
@@ -167,6 +173,84 @@ def archive_rows(indicator_id: str, sources: list, skipped: Counter) -> list:
     return rows
 
 
+def archived_values(indicator_id: str, row_filter: dict) -> dict[int, str]:
+    """Return the archived figures that a connector should reproduce."""
+
+    path = BASELINE / "data" / f"indicator_{indicator_id.replace('.', '-')}.csv"
+    if not path.exists():
+        return {}
+    records = list(csv.DictReader(path.read_text(encoding="utf-8-sig").splitlines()))
+    values = {
+        int(r["Year"]): r["Value"]
+        for r in records
+        if all((r.get(k) or "") == v for k, v in row_filter.items())
+        and re.fullmatch(r"\d{4}", r["Year"])
+        and number(r["Value"].replace(",", ""))
+    }
+    return {} if values == {2015: "0"} else values
+
+
+def connector_rows(indicator_id: str, specs: list, sources: list) -> tuple[list, dict]:
+    """Return rows from saved connector snapshots and how each one compares."""
+
+    rows, results = [], {}
+    for spec in (s for s in specs if s["indicator"] == indicator_id):
+        kind = FEDERAL if spec["role"] == "primary" else ALTERNATIVE
+        try:
+            values = connectors.compute(spec, ROOT / "source_data")
+        except (OSError, KeyError, ValueError, IndexError) as error:
+            results[kind] = {"usable": False, "note": f"unavailable ({type(error).__name__})"}
+            continue
+        if not values:
+            results[kind] = {"usable": False, "note": "unavailable (no values)"}
+            continue
+        history = archived_values(indicator_id, spec["history"])
+        agree, overlap = connectors.compare(values, history)
+        if not history:
+            usable, note = True, "no history to compare"
+        elif comparable(agree, overlap):
+            usable, note = True, f"agrees with history ({agree} of {overlap} years)"
+        else:
+            usable, note = False, f"differs from history ({agree} of {overlap} years agree)"
+        results[kind] = {"usable": usable, "note": note}
+        series = f"{kind}: {spec['label']}"
+        rows += [row(year, series, str(value), spec["unit"]) for year, value in values.items()]
+        url = {
+            "bea": connectors.BEA_URL,
+            "bls": connectors.BLS_URL.format(2),
+            "worldbank": connectors.WORLD_BANK_URL.format(spec["codes"][0]),
+            "fbi": "https://cde.ucr.cjis.gov/",
+            "nass": "https://quickstats.nass.usda.gov/",
+        }[spec["kind"]]
+        sources.append((series, spec["label"], url))
+    return rows, results
+
+
+def comparable(agree: int, overlap: int) -> bool:
+    return overlap >= 3 and agree >= 0.8 * overlap
+
+
+def select(latest: dict, results: dict) -> str | None:
+    """Pick the source kind to list first, from the latest year of each.
+
+    A new source is passed over if it disagrees with the archive or ends
+    earlier than the archive does.
+    """
+
+    historic = latest.get(ARCHIVE)
+    for kind in (FEDERAL, ALTERNATIVE):
+        if (
+            latest.get(kind)
+            and results.get(kind, {}).get("usable", True)
+            and (not historic or latest[kind] >= historic)
+        ):
+            return kind
+    for kind in (ARCHIVE, UN):
+        if latest.get(kind):
+            return kind
+    return None
+
+
 def deduplicate(rows: list, skipped: Counter) -> list:
     """Drop repeats; withhold observations whose copies disagree."""
 
@@ -183,19 +267,29 @@ def deduplicate(rows: list, skipped: Counter) -> list:
     return kept
 
 
-def write_data(path: Path, rows: list) -> None:
+def write_data(path: Path, rows: list, selected: str) -> None:
     dimensions = sorted({name for item in rows for name in item["dims"]})
     units = ["Units"] if any(item["Units"] for item in rows) else []
     fields = ["Year", "Series", *units, *dimensions, "Value"]
-    order = {FEDERAL: 0, UN: 1, ARCHIVE: 2}
     rows.sort(
-        key=lambda r: (order[r["Series"].split(":")[0]], r["Series"], r["Units"], sorted(r["dims"].items()), r["Year"])
+        key=lambda r: (
+            kind_of(r) != selected,
+            KINDS.index(kind_of(r)),
+            r["Series"],
+            r["Units"],
+            sorted(r["dims"].items()),
+            r["Year"],
+        )
     )
     with path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fields, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         for item in rows:
             writer.writerow({**item, **item["dims"]})
+
+
+def kind_of(item: dict) -> str:
+    return item["Series"].split(":")[0]
 
 
 def write_json(path: Path, content: dict) -> None:
@@ -211,23 +305,40 @@ def build(output: Path) -> list:
         (output / name).mkdir(parents=True, exist_ok=True)
         for stale in (output / name).iterdir():
             stale.unlink()
-    coverage, skipped = [], Counter()
+    coverage, skipped, statuses = [], Counter(), []
+    specs = json.loads((ROOT / "metadata" / "connectors.json").read_text(encoding="utf-8"))
     for record in framework:
         indicator_id = record["indicator_id"]
         stem = indicator_id.replace(".", "-")
         sources, warnings = [], set()
+        extra, results = connector_rows(indicator_id, specs, sources)
         rows = (
             federal_rows(indicator_id, sources, warnings)
+            + extra
             + un_rows(indicator_id, sources, skipped)
             + archive_rows(indicator_id, sources, skipped)
         )
         rows = deduplicate(rows, skipped)
         latest = {
-            kind: max((r["Year"] for r in rows if r["Series"].startswith(kind + ":")), default="")
-            for kind in (FEDERAL, UN, ARCHIVE)
+            kind: max((r["Year"] for r in rows if kind_of(r) == kind), default="")
+            for kind in KINDS
         }
+        selected = select(latest, results)
         if rows:
-            write_data(output / "data" / f"indicator_{stem}.csv", rows)
+            write_data(output / "data" / f"indicator_{stem}.csv", rows, selected)
+        statuses.append(
+            {
+                "indicator_id": indicator_id,
+                "selected_source": NAMES.get(selected, "none"),
+                "selected_latest_year": latest.get(selected, ""),
+                "historic_latest_year": latest[ARCHIVE],
+                "primary_result": results.get(FEDERAL, {}).get(
+                    "note", "project pipeline" if latest[FEDERAL] else "not connected"
+                ),
+                "alternative_result": results.get(ALTERNATIVE, {}).get("note", "not connected"),
+                "needs_review": "yes" if any(not r["usable"] for r in results.values()) else "",
+            }
+        )
         for folder, suffixes in (("meta", (".md", ".yml")), ("indicator-config", (".yml",))):
             for suffix in suffixes:
                 source = BASELINE / folder / f"{stem}{suffix}"
@@ -253,6 +364,7 @@ def build(output: Path) -> list:
                 **{k: record[k] for k in ("indicator_id", "goal", "target", "name", "unsd_code", "same_as")},
                 "observations": len(rows),
                 "latest_year_us_federal": latest[FEDERAL],
+                "latest_year_alternative": latest[ALTERNATIVE],
                 "latest_year_un": latest[UN],
                 "latest_year_archive": latest[ARCHIVE],
             }
@@ -261,6 +373,12 @@ def build(output: Path) -> list:
         writer = csv.DictWriter(stream, list(coverage[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(coverage)
+    with (ROOT / "metadata" / "update_status.csv").open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, list(statuses[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(statuses)
+    print("First-choice source:", dict(Counter(s["selected_source"] for s in statuses)))
+    print("Flagged for review:", sum(s["needs_review"] == "yes" for s in statuses))
     print("Not published:", dict(skipped))
     return coverage
 
@@ -268,10 +386,11 @@ def build(output: Path) -> list:
 def main() -> None:
     coverage = build(ROOT / "open_sdg")
     have = [c for c in coverage if c["observations"]]
-    newest = [max(y for y in (c["latest_year_us_federal"], c["latest_year_un"], c["latest_year_archive"]) if y != "") for c in have]
+    columns = [k for k in coverage[0] if k.startswith("latest_year_")]
+    newest = [max(c[k] for k in columns if c[k] != "") for c in have]
     print(f"Listed {len(coverage)}; with data {len(have)}; observations {sum(c['observations'] for c in coverage)}")
     print(f"Latest 2022 or later: {sum(y >= 2022 for y in newest)}; 2024 or later: {sum(y >= 2024 for y in newest)}")
-    print("By source:", {k: sum(c[k] != "" for c in coverage) for k in ("latest_year_us_federal", "latest_year_un", "latest_year_archive")})
+    print("By source:", {k: sum(c[k] != "" for c in coverage) for k in columns})
 
 
 if __name__ == "__main__":

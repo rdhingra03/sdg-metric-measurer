@@ -1,0 +1,505 @@
+[
+ {
+  "indicator": "1.5.2",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "W771RC",
+   "A191RC"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, disaster losses as a share of GDP",
+  "unit": "percent of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "11.5.2",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "W771RC",
+   "A191RC"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, disaster losses as a share of GDP",
+  "unit": "percent of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "8.1.1",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "A939RX"
+  ],
+  "calc": "growth",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, growth of real GDP per capita",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "8.4.2",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "DPCERC"
+  ],
+  "calc": "value",
+  "scale": 0.001,
+  "label": "Bureau of Economic Analysis, personal consumption expenditures, current dollars",
+  "unit": "billions of current dollars",
+  "history": {
+   "Units": "Current Dollars"
+  }
+ },
+ {
+  "indicator": "12.2.2",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "DPCERC"
+  ],
+  "calc": "value",
+  "scale": 0.001,
+  "label": "Bureau of Economic Analysis, personal consumption expenditures, current dollars",
+  "unit": "billions of current dollars",
+  "history": {
+   "Units": "Current Dollars"
+  }
+ },
+ {
+  "indicator": "10.4.1",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "A4002C",
+   "A191RC"
+  ],
+  "calc": "ratio",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, compensation paid as a share of GDP",
+  "unit": "share of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "17.1.1",
+  "role": "primary",
+  "kind": "bea",
+  "codes": [
+   "W021RC",
+   "A191RC"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, government current receipts as a share of GDP",
+  "unit": "percent of GDP",
+  "history": {
+   "Series": "Current receipts"
+  }
+ },
+ {
+  "indicator": "8.2.1",
+  "role": "primary",
+  "kind": "bls",
+  "codes": [
+   "PRS84006162"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Bureau of Labor Statistics, business sector labor productivity, annual change",
+  "unit": "percent",
+  "history": {},
+  "start_year": 2000
+ },
+ {
+  "indicator": "9.2.2",
+  "role": "primary",
+  "kind": "bls",
+  "codes": [
+   "CES3000000001",
+   "CES0000000001"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",
+  "unit": "percent",
+  "history": {},
+  "start_year": 2000
+ },
+ {
+  "indicator": "2.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SH.STA.STNT.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "stunting, children under 5",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "3.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SH.STA.MMRT"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "maternal mortality ratio (modeled)",
+  "unit": "deaths per 100,000 live births",
+  "history": {}
+ },
+ {
+  "indicator": "3.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SH.DYN.MORT"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "under-5 mortality rate",
+  "unit": "deaths per 1,000 live births",
+  "history": {}
+ },
+ {
+  "indicator": "3.2.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SH.DYN.NMRT"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "neonatal mortality rate",
+  "unit": "deaths per 1,000 live births",
+  "history": {}
+ },
+ {
+  "indicator": "3.3.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SH.TBS.INCD"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "tuberculosis incidence",
+  "unit": "cases per 100,000",
+  "history": {}
+ },
+ {
+  "indicator": "5.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SG.GEN.PARL.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "seats held by women in national parliament",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "6.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SH.H2O.SMDW.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "safely managed drinking water",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "7.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "EG.ELC.ACCS.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "access to electricity",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "7.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "EG.FEC.RNEW.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "renewable share of final energy consumption",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "7.3.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "EG.EGY.PRIM.PP.KD"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "energy intensity of GDP (PPP)",
+  "unit": "megajoules per constant PPP dollar",
+  "history": {}
+ },
+ {
+  "indicator": "8.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "NY.GDP.PCAP.KD.ZG"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "growth of real GDP per capita",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "8.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SL.GDP.PCAP.EM.KD"
+  ],
+  "calc": "growth",
+  "scale": 1,
+  "label": "growth of GDP per person employed",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "8.10.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "FB.CBK.BRCH.P5"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "commercial bank branches per 100,000 adults",
+  "unit": "branches per 100,000 adults",
+  "history": {}
+ },
+ {
+  "indicator": "8.10.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "FX.OWN.TOTL.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "adults with a financial account",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "9.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "NV.IND.MANF.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "manufacturing value added, share of GDP",
+  "unit": "percent of GDP",
+  "history": {
+   "Series": "pct_GDP"
+  }
+ },
+ {
+  "indicator": "9.4.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "EN.GHG.CO2.RT.GDP.PP.KD"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "CO2 emissions per unit of GDP (PPP)",
+  "unit": "kg CO2 per constant PPP dollar",
+  "history": {}
+ },
+ {
+  "indicator": "9.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "GB.XPD.RSDV.GD.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "research and development spending, share of GDP",
+  "unit": "percent of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "9.5.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "SP.POP.SCIE.RD.P6"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "researchers per million people",
+  "unit": "researchers per million",
+  "history": {}
+ },
+ {
+  "indicator": "11.6.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "EN.ATM.PM25.MC.M3"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "mean annual PM2.5 exposure",
+  "unit": "micrograms per cubic metre",
+  "history": {}
+ },
+ {
+  "indicator": "14.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "ER.MRN.PTMR.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "marine protected areas, share of territorial waters",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "15.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "AG.LND.FRST.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "forest area, share of land",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "16.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "VC.IHR.PSRC.P5"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "intentional homicides",
+  "unit": "victims per 100,000",
+  "history": {
+   "Units": "Rate"
+  }
+ },
+ {
+  "indicator": "17.3.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "BX.TRF.PWKR.DT.GD.ZS"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "personal remittances received, share of GDP",
+  "unit": "percent of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "17.6.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "IT.NET.BBND.P2"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "fixed broadband subscriptions per 100 people",
+  "unit": "subscriptions per 100 people",
+  "history": {}
+ },
+ {
+  "indicator": "17.8.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "codes": [
+   "IT.NET.USER.ZS"
+  ],
+  "calc": "value",
+  "scale": 0.01,
+  "label": "individuals using the Internet",
+  "unit": "share of people",
+  "history": {}
+ },
+ {
+  "role": "primary",
+  "scale": 1,
+  "indicator": "16.1.1",
+  "kind": "fbi",
+  "codes": [
+   "summarized/national/HOM"
+  ],
+  "calc": "per_100k",
+  "label": "Federal Bureau of Investigation, homicides per 100,000 people covered by reporting agencies",
+  "unit": "victims per 100,000",
+  "history": {
+   "Units": "Rate"
+  }
+ },
+ {
+  "role": "primary",
+  "scale": 1,
+  "indicator": "16.2.2",
+  "kind": "fbi",
+  "codes": [
+   "nibrs/national/64A",
+   "nibrs/national/64B"
+  ],
+  "calc": "value",
+  "label": "Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",
+  "unit": "offenses",
+  "history": {
+   "exploitation": ""
+  }
+ },
+ {
+  "role": "primary",
+  "scale": 1,
+  "indicator": "6.5.1",
+  "kind": "nass",
+  "codes": [
+   "AG LAND, IRRIGATED - WATER APPLIED, MEASURED IN ACRE FEET"
+  ],
+  "calc": "value",
+  "label": "USDA National Agricultural Statistics Service, irrigation water applied",
+  "unit": "acre-feet",
+  "history": {}
+ }
+]

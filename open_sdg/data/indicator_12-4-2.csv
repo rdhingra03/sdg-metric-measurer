@@ -1,4 +1,18 @@
 Year,Series,Units,Treatment method,Type of waste treatment,Value
+2021,Former sdg.data.gov: global_indicators.12-4-2-title – Hazardous waste generated per capita,Tons,,,35864675.52
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,DEEPWELL / UNDERGROUND INJECTION,,59
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,ENERGY RECOVERY,,4
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,FUEL BLENDING,,1
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,INCINERATION,,2
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,LAND TREATMENT / APPLICATION,,0
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,LANDFILL,,3
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,METALS RECOVERY,,3
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,OTHER RECOVERY,,1
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,OTHER TREATMENT,,10
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,SLUDGE TRTMNT / STAB / ENCAP,,1
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,SOLVENTS RECOVERY,,1
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,SURF. IMP. CLOSED AS LANDFILL,,0
+2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,WASTEWATER TREATMENT,,15
 2000,UN SDG database: Electronic waste collected (Tonnes),Tonnes,,,2004878.275
 2005,UN SDG database: Electronic waste collected (Tonnes),Tonnes,,,2540117.272
 2010,UN SDG database: Electronic waste collected (Tonnes),Tonnes,,,3066284.421
@@ -225,17 +239,3 @@ Year,Series,Units,Treatment method,Type of waste treatment,Value
 2016,"UN SDG database: Proportion of municipal waste treated, by type of treatment (%)",Percentage,,Landfilling,52.32562
 2017,"UN SDG database: Proportion of municipal waste treated, by type of treatment (%)",Percentage,,Landfilling,52.28537
 2018,"UN SDG database: Proportion of municipal waste treated, by type of treatment (%)",Percentage,,Landfilling,49.97964
-2021,Former sdg.data.gov: global_indicators.12-4-2-title – Hazardous waste generated per capita,Tons,,,35864675.52
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,DEEPWELL / UNDERGROUND INJECTION,,59
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,ENERGY RECOVERY,,4
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,FUEL BLENDING,,1
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,INCINERATION,,2
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,LAND TREATMENT / APPLICATION,,0
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,LANDFILL,,3
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,METALS RECOVERY,,3
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,OTHER RECOVERY,,1
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,OTHER TREATMENT,,10
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,SLUDGE TRTMNT / STAB / ENCAP,,1
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,SOLVENTS RECOVERY,,1
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,SURF. IMP. CLOSED AS LANDFILL,,0
-2021,"Former sdg.data.gov: global_indicators.12-4-2-title – Proportion of hazardous waste treated, by type of treatment",Percent,WASTEWATER TREATMENT,,15

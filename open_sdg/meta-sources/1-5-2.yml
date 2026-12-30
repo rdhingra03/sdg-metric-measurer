@@ -9,6 +9,11 @@
    "url": ""
   },
   {
+   "series": "U.S. federal: Bureau of Economic Analysis, disaster losses as a share of GDP",
+   "organisation": "Bureau of Economic Analysis, disaster losses as a share of GDP",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
+  },
+  {
    "series": "UN SDG database: Direct agriculture loss attributed to disasters (current United States dollars)",
    "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
    "url": "https://unstats.un.org/sdgs/dataportal"

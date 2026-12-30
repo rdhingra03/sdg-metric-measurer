@@ -9,6 +9,11 @@
    "url": ""
   },
   {
+   "series": "U.S. federal: Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",
+   "organisation": "Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",
+   "url": "https://cde.ucr.cjis.gov/"
+  },
+  {
    "series": "UN SDG database: Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",
    "organisation": "GLOTIP Database",
    "url": "https://unstats.un.org/sdgs/dataportal"

@@ -20,39 +20,6 @@ Year,Series,Units,Income,Sex,Value
 2022,U.S. federal: Percentage of 5-year-olds enrolled in organized learning,percent,,Male,89.700482441882882816856962219637040362138694803941
 2023,U.S. federal: Percentage of 5-year-olds enrolled in organized learning,percent,,Male,91.800929657263018715890418015655137595012790519834
 2024,U.S. federal: Percentage of 5-year-olds enrolled in organized learning,percent,,Male,90.215169216326344592513337771702343224704199836359
-2005,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,93.14037
-2013,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.01836
-2014,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.33312
-2015,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,91.04018
-2016,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,91.20034
-2017,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.46672
-2018,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,89.9779
-2019,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,89.7832
-2020,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.95006
-2021,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,84.15076
-2022,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,86.50675
-2005,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,92.69387
-2013,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,90.5317
-2014,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,89.79873
-2015,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,90.22066
-2016,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,92.17599
-2017,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,90.90543
-2018,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,91.76169
-2019,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,89.95087
-2020,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,89.56011
-2021,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,83.39115
-2022,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,87.3868
-2005,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,93.56723
-2013,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,89.52666
-2014,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,90.84511
-2015,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,91.8272
-2016,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,90.26483
-2017,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,90.048
-2018,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,88.2709
-2019,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,89.62276
-2020,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,92.27703
-2021,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,84.877
-2022,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,85.66496
 2000,"Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",,,,93.997
 2001,"Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",,,,93.097
 2002,"Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",,,,93.563
@@ -237,3 +204,36 @@ Year,Series,Units,Income,Sex,Value
 2020,"Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",,,Male,85.04588952
 2021,"Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",,,Male,85.56602927
 2022,"Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",,,Male,89.70048244
+2005,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,93.14037
+2013,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.01836
+2014,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.33312
+2015,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,91.04018
+2016,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,91.20034
+2017,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.46672
+2018,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,89.9779
+2019,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,89.7832
+2020,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,90.95006
+2021,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,84.15076
+2022,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Both sexes,86.50675
+2005,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,92.69387
+2013,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,90.5317
+2014,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,89.79873
+2015,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,90.22066
+2016,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,92.17599
+2017,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,90.90543
+2018,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,91.76169
+2019,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,89.95087
+2020,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,89.56011
+2021,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,83.39115
+2022,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Female,87.3868
+2005,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,93.56723
+2013,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,89.52666
+2014,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,90.84511
+2015,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,91.8272
+2016,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,90.26483
+2017,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,90.048
+2018,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,88.2709
+2019,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,89.62276
+2020,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,92.27703
+2021,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,84.877
+2022,"UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",Percentage,,Male,85.66496

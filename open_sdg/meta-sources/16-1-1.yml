@@ -4,9 +4,19 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): intentional homicides",
+   "organisation": "intentional homicides",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/VC.IHR.PSRC.P5?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Rate of intentional homicide per 100,000 population, Number of victims of intentional homicide by sex",
    "organisation": "Former sdg.data.gov",
    "url": ""
+  },
+  {
+   "series": "U.S. federal: Federal Bureau of Investigation, homicides per 100,000 people covered by reporting agencies",
+   "organisation": "Federal Bureau of Investigation, homicides per 100,000 people covered by reporting agencies",
+   "url": "https://cde.ucr.cjis.gov/"
   },
   {
    "series": "UN SDG database: Number of victims of intentional homicide per 100,000 population, by sex (victims per 100,000 population)",

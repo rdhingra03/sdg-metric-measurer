@@ -9,6 +9,11 @@
    "url": ""
   },
   {
+   "series": "U.S. federal: Bureau of Economic Analysis, personal consumption expenditures, current dollars",
+   "organisation": "Bureau of Economic Analysis, personal consumption expenditures, current dollars",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
+  },
+  {
    "series": "UN SDG database: Domestic material consumption per capita, by type of raw material (tonnes)",
    "organisation": "WESR / Global Material Flows Database",
    "url": "https://unstats.un.org/sdgs/dataportal"

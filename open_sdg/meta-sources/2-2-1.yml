@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): stunting, children under 5",
+   "organisation": "stunting, children under 5",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.STNT.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Percent of US children from birth up to 5 years with height-for-age less than 2 standard deviations of the median of the WHO Child Growth Standards.",
    "organisation": "Former sdg.data.gov",
    "url": ""

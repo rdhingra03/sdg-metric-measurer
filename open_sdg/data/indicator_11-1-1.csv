@@ -1,17 +1,4 @@
 Year,Series,Units,Location,Severity,Value
-2000,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
-2002,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
-2004,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
-2006,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
-2008,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
-2010,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.22
-2012,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.20
-2014,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.18
-2016,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.16
-2018,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.14
-2020,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.11
-2022,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.09
-2024,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.08
 2001,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,all_inadqt_hs,6.05474
 2003,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,all_inadqt_hs,5.75795
 2005,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,all_inadqt_hs,5.4584
@@ -45,3 +32,16 @@ Year,Series,Units,Location,Severity,Value
 2017,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,sv_inadqt_hs,1.081274982
 2019,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,sv_inadqt_hs,1.18209
 2021,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,sv_inadqt_hs,1.425222
+2000,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
+2002,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
+2004,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
+2006,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
+2008,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
+2010,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.22
+2012,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.20
+2014,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.18
+2016,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.16
+2018,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.14
+2020,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.11
+2022,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.09
+2024,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.08

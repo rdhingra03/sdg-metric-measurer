@@ -4,9 +4,19 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): growth of real GDP per capita",
+   "organisation": "growth of real GDP per capita",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.PCAP.KD.ZG?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars",
    "organisation": "Former sdg.data.gov",
    "url": ""
+  },
+  {
+   "series": "U.S. federal: Bureau of Economic Analysis, growth of real GDP per capita",
+   "organisation": "Bureau of Economic Analysis, growth of real GDP per capita",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
   },
   {
    "series": "UN SDG database: Annual growth rate of real GDP per capita (%)",

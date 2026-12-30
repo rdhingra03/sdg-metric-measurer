@@ -20,7 +20,7 @@ cards. A failure in one external source is recorded in
 `output/data_cards/refresh-status.json`; its last-known-good standardized files
 are restored and the remaining sources continue.
 
-The weekly `refresh-and-deploy.yml` GitHub Actions workflow performs this refresh
+The manually started `refresh-and-deploy.yml` GitHub Actions workflow performs this refresh
 in a fresh checkout and deploys `output/data_cards/` without committing generated
 data. The pipelines require no third-party Python packages. Two repository
 secrets are optional: `CENSUS_API_KEY` lets the SDG 4.2.2 pipeline prefer the
@@ -34,16 +34,5 @@ failed, after deployment, when any source did not refresh.
 `metadata/indicator_registry.csv` lists every indicator with the latest year
 available from each source. Indicators without data have no data file.
 
-Fetching and analysis are separate. The first two commands only download and
-save source files under `source_data/`; the third reads saved files only.
-
-```
-python scripts/fetch_sdg_framework.py
-python scripts/fetch_unsd_all.py
-python scripts/build_open_sdg.py
-```
-
-Each value belongs to a series naming its source (U.S. federal pipeline, UN SDG
-database, or the former sdg.data.gov). Series from different sources are not
-spliced. These three commands are not yet part of the weekly workflow, and the
-output has not yet been built with `sdg-build`.
+To check for new data, run `python scripts/update_data.py`. Source choice,
+fallbacks and limits are described in `docs/update_process.md`.

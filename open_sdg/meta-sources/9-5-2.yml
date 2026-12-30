@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): researchers per million people",
+   "organisation": "researchers per million people",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: global_indicators.9-5-2-title",
    "organisation": "Former sdg.data.gov",
    "url": ""

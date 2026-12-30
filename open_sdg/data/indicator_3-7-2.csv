@@ -7,39 +7,6 @@ Year,Series,Units,Age,Location,Sex,Value
 2023,"U.S. federal: Adolescent birth rate (aged 10-14 years; aged 15-19 years) per 1,000 women in that age group","births per 1,000 women",15-19,,,13.079045
 2024,"U.S. federal: Adolescent birth rate (aged 10-14 years; aged 15-19 years) per 1,000 women in that age group","births per 1,000 women",15-19,,,12.577634
 2025,"U.S. federal: Adolescent birth rate (aged 10-14 years; aged 15-19 years) per 1,000 women in that age group","births per 1,000 women",15-19,,,11.689081
-2000,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.9
-2001,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.8
-2002,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.7
-2003,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
-2004,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
-2005,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
-2006,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
-2007,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
-2008,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
-2009,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.5
-2010,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.4
-2011,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.4
-2012,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.4
-2013,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.3
-2022,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.2
-2000,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,47.700001
-2001,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,45
-2002,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,42.599998
-2003,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,41.099998
-2004,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,40.5
-2005,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,39.700001
-2006,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,41.099998
-2007,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,41.5
-2008,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,40.200001
-2009,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,37.900002
-2010,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,34.200001
-2011,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,31.299999
-2012,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,29.4
-2013,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,26.5
-2014,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,24.200001
-2015,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,22.299999
-2016,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,20.299999
-2022,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,13.5
 2000,"Former sdg.data.gov: US adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",,10-14,,,0.9
 2001,"Former sdg.data.gov: US adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",,10-14,,,0.8
 2002,"Former sdg.data.gov: US adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",,10-14,,,0.7
@@ -86,3 +53,36 @@ Year,Series,Units,Age,Location,Sex,Value
 2020,"Former sdg.data.gov: US adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",,15-19,,,15
 2021,"Former sdg.data.gov: US adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",,15-19,,,13.9
 2022,"Former sdg.data.gov: US adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",,15-19,,,13.6
+2000,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.9
+2001,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.8
+2002,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.7
+2003,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
+2004,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
+2005,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
+2006,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
+2007,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
+2008,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.6
+2009,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.5
+2010,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.4
+2011,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.4
+2012,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.4
+2013,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.3
+2022,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",10 to 14 years old,All areas,Female,0.2
+2000,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,47.700001
+2001,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,45
+2002,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,42.599998
+2003,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,41.099998
+2004,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,40.5
+2005,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,39.700001
+2006,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,41.099998
+2007,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,41.5
+2008,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,40.200001
+2009,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,37.900002
+2010,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,34.200001
+2011,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,31.299999
+2012,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,29.4
+2013,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,26.5
+2014,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,24.200001
+2015,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,22.299999
+2016,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,20.299999
+2022,"UN SDG database: Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)","Per 1,000 population",15 to 19 years old,All areas,Female,13.5

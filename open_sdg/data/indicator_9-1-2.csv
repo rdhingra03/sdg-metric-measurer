@@ -1,33 +1,4 @@
 Year,Series,Units,Freight-mode,Mode of transportation,Passenger-mode,Value
-2010,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,40266221
-2011,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,40813311
-2012,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,41880574
-2013,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,42842995
-2014,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,44635035
-2015,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,46496985
-2016,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,46940227
-2017,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,50196165
-2018,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,52994177
-2019,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,54236516
-2020,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,53059014
-2021,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,60874671
-2022,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,61191458
-2023,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,54618858
-2024,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,59707490
-2017,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,41591551767
-2018,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,42985299596
-2019,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,42498262662
-2020,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,40793094662
-2021,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,46004645648
-2022,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,42762858703
-2024,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,45301752281
-2017,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1551964648786
-2018,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1627879487365
-2019,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1698805000186
-2020,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,608723816946
-2021,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1107096332724
-2022,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1734753844869
-2024,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1817578668284
 2002,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,freight-tonnage,air,,,4.28
 2007,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,freight-tonnage,air,,,4.59
 2012,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,freight-tonnage,air,,,5.96
@@ -128,3 +99,32 @@ Year,Series,Units,Freight-mode,Mode of transportation,Passenger-mode,Value
 2012,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,passenger-kilometers,,,transit,88786
 2013,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,passenger-kilometers,,,transit,90875
 2014,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,passenger-kilometers,,,transit,91752
+2010,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,40266221
+2011,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,40813311
+2012,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,41880574
+2013,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,42842995
+2014,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,44635035
+2015,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,46496985
+2016,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,46940227
+2017,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,50196165
+2018,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,52994177
+2019,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,54236516
+2020,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,53059014
+2021,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,60874671
+2022,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,61191458
+2023,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,54618858
+2024,"UN SDG database: Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",Twenty-foot equivalent units (TEUs),,Maritime,,59707490
+2017,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,41591551767
+2018,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,42985299596
+2019,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,42498262662
+2020,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,40793094662
+2021,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,46004645648
+2022,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,42762858703
+2024,"UN SDG database: Freight volume, by mode of transport (tonne kilometres)",Tonne kilometres,,Air transport,,45301752281
+2017,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1551964648786
+2018,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1627879487365
+2019,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1698805000186
+2020,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,608723816946
+2021,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1107096332724
+2022,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1734753844869
+2024,"UN SDG database: Passenger volume (passenger kilometres), by mode of transport",Revenue passenger kilometres,,Air transport,,1817578668284

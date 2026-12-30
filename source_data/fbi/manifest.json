@@ -1,0 +1,17 @@
+{
+ "64A.json": {
+  "retrieved": "2026-12-30",
+  "sha256": "97797733c8ec04678171e40ff3046e8651446e16f90bf57aabd951eb332ab229",
+  "url": "https://api.usa.gov/crime/fbi/cde/nibrs/national/64A?from=01-2000&to=12-2026&type=counts"
+ },
+ "64B.json": {
+  "retrieved": "2026-12-30",
+  "sha256": "f11f0678c8bc0fc65ac1fbc7df10a5e4d7d9c8cd4d6ce03e315c480b3280a454",
+  "url": "https://api.usa.gov/crime/fbi/cde/nibrs/national/64B?from=01-2000&to=12-2026&type=counts"
+ },
+ "HOM.json": {
+  "retrieved": "2026-12-30",
+  "sha256": "693137d4cb95ee752941d5e21af0339c34f23a78dce00044ec07073adabbadba",
+  "url": "https://api.usa.gov/crime/fbi/cde/summarized/national/HOM?from=01-2000&to=12-2026"
+ }
+}

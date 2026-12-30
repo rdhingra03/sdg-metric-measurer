@@ -7,6 +7,11 @@
    "series": "Former sdg.data.gov: Share of labor compensation in GDP in current national prices",
    "organisation": "Former sdg.data.gov",
    "url": ""
+  },
+  {
+   "series": "U.S. federal: Bureau of Economic Analysis, compensation paid as a share of GDP",
+   "organisation": "Bureau of Economic Analysis, compensation paid as a share of GDP",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
   }
  ],
  "data_footnote": ""

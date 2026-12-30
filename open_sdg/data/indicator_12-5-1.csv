@@ -1,4 +1,22 @@
 Year,Series,Units,Value
+2001,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,30
+2002,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,29.9
+2003,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,31.1
+2004,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,31.2
+2005,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,31.4
+2006,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,32.3
+2007,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,33.4
+2008,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,44.4
+2009,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,44.8
+2010,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34
+2011,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.7
+2012,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.4
+2013,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.3
+2014,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.6
+2015,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.7
+2016,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,35.1
+2017,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,35.2
+2018,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,32.1
 2000,UN SDG database: Municipal waste recycled (Tonnes),Tonnes,48090000
 2001,UN SDG database: Municipal waste recycled (Tonnes),Tonnes,48199000
 2002,UN SDG database: Municipal waste recycled (Tonnes),Tonnes,49197000
@@ -37,21 +55,3 @@ Year,Series,Units,Value
 2016,UN SDG database: Proportion of municipal waste recycled (%),Percentage,25.56398
 2017,UN SDG database: Proportion of municipal waste recycled (%),Percentage,24.93107
 2018,UN SDG database: Proportion of municipal waste recycled (%),Percentage,23.63172
-2001,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,30
-2002,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,29.9
-2003,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,31.1
-2004,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,31.2
-2005,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,31.4
-2006,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,32.3
-2007,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,33.4
-2008,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,44.4
-2009,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,44.8
-2010,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34
-2011,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.7
-2012,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.4
-2013,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.3
-2014,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.6
-2015,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,34.7
-2016,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,35.1
-2017,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,35.2
-2018,Former sdg.data.gov: global_indicators.12-5-1-title,Percent,32.1

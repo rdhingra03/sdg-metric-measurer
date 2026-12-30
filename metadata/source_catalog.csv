@@ -1,0 +1,252 @@
+indicator_id,primary_source,primary_url,primary_status,primary_note,alternative_source,alternative_status
+1.1.1,,,none identified,,,none identified
+1.2.1,U.S. Census Bureau,http://www.census.gov/topics/income-poverty/poverty/guidance/poverty-measures.html | https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov2.xlsx | https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov3.xlsx | https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov7.xlsx,not connected,,Census API poverty tables (timeseries/poverty),"identified, not connected"
+1.2.2,,,none identified,,,none identified
+1.3.1,The United States Social Security Administration,https://mwww.ba.ssa.gov/policy/docs/statcomps/supplement/2023/4c.html#table4.c5,not connected,,SSA Annual Statistical Supplement data tables on data.gov,"identified, not connected"
+1.4.1,,,none identified,,,none identified
+1.4.2,,,none identified,,,none identified
+1.5.1,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+1.5.2,"Bureau of Economic Analysis, disaster losses as a share of GDP",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=9&step=3&isuri=1&903=137,connected,,,none identified
+1.5.3,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+1.5.4,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+1.a.1,,,none identified,,,none identified
+1.a.2,,,none identified,,,none identified
+1.b.1,,,none identified,,,none identified
+2.1.1,,,none identified,,,none identified
+2.1.2,USDA Economic Research Service reporting estimates from the US Federal food security report,https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/readings/ | https://www.ers.usda.gov/publications/pub-details/?pubid=84972 | http://www.fao.org/in-action/voices-of-the-hungry/en/ | http://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us.aspx,not connected,,USDA ERS food security data files,"identified, not connected"
+2.2.1,Centers for Disease Control/National Center for Health Statistics/National Health and Nutrition Examination Survey,http://www.cdc.gov/nchs/nhanes/index.htm,not connected,,World Bank API: SH.STA.STNT.ZS,connected
+2.2.2,Centers for Disease Control and Prevention/National Center for Health Statistics/National Health and Nutrition Examination Survey,http://www.cdc.gov/nchs/nhanes/index.htm,not connected,,CDC NCHS data briefs from NHANES,"identified, not connected"
+2.2.3,,,none identified,,,none identified
+2.2.4,,,none identified,,,none identified
+2.3.1,,,none identified,,,none identified
+2.3.2,,,none identified,,,none identified
+2.4.1,,,none identified,,,none identified
+2.5.1,,,none identified,,,none identified
+2.5.2,dad.fao.org,,none identified,,,none identified
+2.a.1,www.imf.org,,none identified,,,none identified
+2.a.2,USAID,http://www.oecd.org/dac/stats/daclist.htm | https://data-explorer.oecd.org/vis?fs[0,not connected,,OECD DAC2A/CRS via the OECD API,"identified, not connected"
+2.b.1,,,none identified,,,none identified
+2.c.1,,,none identified,,,none identified
+3.1.1,,,none identified,,World Bank API: SH.STA.MMRT,connected
+3.1.2,Project pipeline (see docs/pipelines),http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm,connected,,,none identified
+3.2.1,National Center for Health Statistics. National Vital Statistics System.,http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm | https://wonder.cdc.gov/lbd.html,not connected,,World Bank API: SH.DYN.MORT,connected
+3.2.2,National Center for Health Statistics/Mortality Multiple Cause Death Files. Linked Birth / Infant Death Records.,http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm | https://wonder.cdc.gov/lbd.html,not connected,,World Bank API: SH.DYN.NMRT,connected
+3.3.1,"Division of HIV/AIDS Prevention, National Center for HIV/AIDS, Viral Hepatitis, STD, and TB Prevention, Centers for Disease Control and Prevention (CDC), U.S. Department of Health and Human Services, Atlanta, Georgia/ National HIV/AIDS Surveillance System/HIV Surveillance Report.",https://gis.cdc.gov/grasp/nchhstpatlas/tables.html | http://www.cdc.gov/hiv/library/reports/surveillance/,not connected,,CDC AtlasPlus export,"identified, not connected"
+3.3.2,CDC/OID/NCHHSTP,https://www.cdc.gov/tb/statistics/reports/2022/table1.htm,not connected,,World Bank API: SH.TBS.INCD,connected
+3.3.3,www.cdc.gov,,none identified,,,none identified
+3.3.4,Surveillance of Viral Hepatitis – United States. Accessed via https://www.cdc.gov/hepatitis/statistics/2022surveillance/hepatitis-b.htm,https://www.cdc.gov/hepatitis/statistics/2022surveillance/hepatitis-b.htm,not connected,,CDC AtlasPlus export,"identified, not connected"
+3.3.5,,,none identified,,,none identified
+3.4.1,"National Vital Statistics System, Underlying Cause of Death data file",http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm | http://wonder.cdc.gov/wonder/help/ucd.html#Age-Adjusted,not connected,,CDC WONDER Underlying Cause of Death,"identified, not connected"
+3.4.2,Project pipeline (see docs/pipelines),http://wonder.cdc.gov/wonder/help/ucd.html#Age-Adjusted | http://wonder.cdc.gov/ucd-icd10.html | http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm,connected,,,none identified
+3.5.1,,,none identified,,,none identified
+3.5.2,U.S. Department of Health and Human Services (HHS)/Substance Abuse and Mental Health Services Administration (SAMHSA)/National Survey on Drug Use and Health (NSDUH),https://www.samhsa.gov/data/population-data-nsduh/reports?tab=39 | https://www.samhsa.gov/data/population-data-nsduh/reports,not connected,,SAMHSA NSDUH public-use files,"identified, not connected"
+3.6.1,Project pipeline (see docs/pipelines),http://wonder.cdc.gov/wonder/help/ucd.html#Age-Adjusted | http://wonder.cdc.gov/ucd-icd10.html | http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm,connected,,,none identified
+3.7.1,National Center for Health Statistics/National Survey of Family Growth,https://www.cdc.gov/nchs/nsfg/nsfg_2017_2019_puf.htm | http://www.cdc.gov/nchs/nsfg/nsfg_2011_2013_puf.htm,not connected,,CDC NSFG public-use files,"identified, not connected"
+3.7.2,Project pipeline (see docs/pipelines),http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm,connected,,,none identified
+3.8.1,,,none identified,,,none identified
+3.8.2,,,none identified,,,none identified
+3.9.1,,,none identified,,,none identified
+3.9.2,,,none identified,,,none identified
+3.9.3,Project pipeline (see docs/pipelines),http://wonder.cdc.gov/wonder/help/ucd.html#Age-Adjusted | http://wonder.cdc.gov/ucd-icd10.html | http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm,connected,,,none identified
+3.a.1,National Center for Health Statistics/National Health Interview Survey.,http://www.cdc.gov/nchs/nhis/data-questionnaires-documentation.htm,not connected,,CDC NHIS Adult Summary Health Statistics,"identified, not connected"
+3.b.1,,,none identified,,,none identified
+3.b.2,USAID,http://www.oecd.org/dac/stats/daclist.htm | https://data-explorer.oecd.org/vis?fs[0,not connected,,OECD CRS via the OECD API,"identified, not connected"
+3.b.3,,,none identified,,,none identified
+3.c.1,NCHWA/HRSA/AHRF,http://www.ers.usda.gov/data-products/rural-urban-continuum-codes.aspx | http://ahrf.hrsa.gov/,not connected,,HRSA Area Health Resources Files,"identified, not connected"
+3.d.1,,,none identified,,,none identified
+3.d.2,,,none identified,,,none identified
+4.1.1,"U.S. Department of Education, National Center for Education Statistics, National Assessment of Educational Progress (NAEP)",https://nces.ed.gov/programs/digest/d22/tables/dt22_221.20.asp?current=yes | https://nces.ed.gov/programs/digest/d22/tables/dt22_222.20.asp?current=yes | http://nces.ed.gov/programs/digest/d22/tables/dt22_221.20.asp | http://nces.ed.gov/programs/digest/d22/tables/dt22_222.20.asp,not connected,,NAEP Data Service API (NCES),"identified, not connected"
+4.1.2,,,none identified,,,none identified
+4.2.1,"U.S. Department of Education, National Center for Education Statistics, Early Childhood Longitudinal Study, Kindergarten Class of 2010–11 (ECLS-K:2011)",http://nces.ed.gov/ecls/kindergarten2011.asp | http://nces.ed.gov/programs/digest/d15/tables/dt15_220.40.asp?current=yes | http://nces.ed.gov/programs/digest/d15/tables/dt15_220.45.asp?current=yes,not connected,,NCES ECLS tables,"identified, not connected"
+4.2.2,Project pipeline (see docs/pipelines),,connected,,,none identified
+4.3.1,"Organization for Economic Cooperation and Development (OECD), Program for the International Assessment of Adult Competencies (PIAAC), 2012",http://nces.ed.gov/surveys/piaac/ideuspiaac/ | http://piaacgateway.com/,not connected,,OECD PIAAC data explorer,"identified, not connected"
+4.4.1,"Organization for Economic Cooperation and Development (OECD), Program for the International Assessment of Adult Competencies (PIAAC), 2012",http://nces.ed.gov/surveys/piaac/ideuspiaac/ | http://piaacgateway.com/,not connected,,OECD PIAAC data explorer,"identified, not connected"
+4.5.1,National Center for Education Statistics,https://nces.ed.gov/surveys/annualreports/,not connected,,NCES Digest of Education Statistics,"identified, not connected"
+4.6.1,"Organization for Economic Cooperation and Development (OECD), Program for the International Assessment of Adult Competencies (PIAAC), 2012",http://nces.ed.gov/surveys/piaac/ideuspiaac/ | http://piaacgateway.com/,not connected,,OECD PIAAC data explorer,"identified, not connected"
+4.7.1,"National Center for Education Statistics, National Assessment of Educational Progress, Civics Assessment.",http://nces.ed.gov/nationsreportcard/civics/ | https://www.oecd.org/pisa/aboutpisa/Global-competency-for-an-inclusive-world.pdf,not connected,,NAEP Data Service API (civics),"identified, not connected"
+4.a.1,Educational Technology in U.S. Public Schools: Fall 2008,https://nces.ed.gov/pubsearch/pubsinfo.asp?pubid=2010034 | https://nces.ed.gov/surveys/annualreports/,not connected,,NCES Digest of Education Statistics,"identified, not connected"
+4.b.1,USAID,http://www.oecd.org/dac/stats/daclist.htm | http://www.oecd.org/dac/dac-glossary.htm#ODA | http://www.oecd.org/investment/stats/44479737.pdf | https://data-explorer.oecd.org/vis?fs[0,not connected,,OECD CRS via the OECD API,"identified, not connected"
+4.c.1,"National Center for Education Statistics, Schools and Staffing Survey; National Teacher and Principal Survey",http://nces.ed.gov/surveys/sass/ | https://nces.ed.gov/surveys/ntps/,not connected,,NCES National Teacher and Principal Survey tables,"identified, not connected"
+5.1.1,,,none identified,,,none identified
+5.2.1,Bureau of Justice Statistics,https://bjs.ojp.gov/data-collection/ncvs | https://ncvs.bjs.ojp.gov/Home | https://bjs.ojp.gov/content/pub/pdf/cv07.pdf,not connected,,BJS NCVS Select (data.ojp.gov) API,"identified, not connected"
+5.2.2,Bureau of Justice Statistics,https://bjs.ojp.gov/data-collection/ncvs | https://bjs.ojp.gov/content/pub/pdf/cv07.pdf | https://ncvs.bjs.ojp.gov/Home,not connected,,BJS NCVS Select (data.ojp.gov) API,"identified, not connected"
+5.3.1,,,none identified,,,none identified
+5.3.2,,,none identified,,,none identified
+5.4.1,U.S. Bureau of Labor Statistics / American Time Use Survey,https://www.bls.gov/tus/ | https://www.bls.gov/opub/hom/atus/home.htm | https://www.bls.gov/tus/atususersguide.pdf,not connected,,BLS American Time Use Survey series via the BLS API,"identified, not connected"
+5.5.1,www.cawp.rutgers.edu,http://www.cawp.rutgers.edu/women-us-congress-2018 | http://history.house.gov/Exhibitions-and-Publications/WIC/Historical-Data/Women-Representatives-and-Senators-by-Congress/,not connected,,World Bank API: SG.GEN.PARL.ZS,connected
+5.5.2,U.S. Census Bureau,https://data.census.gov/table/ACSST1Y2022.S2402?q=S2402 | https://data.census.gov/table/ACSDT1Y2017.B24124?q=B24124 | https://data.census.gov/table/ACSDT1Y2017.B24126?q=B24126 | https://www.census.gov/library/working-papers/2008/demo/day-01.html,not connected,,Census ACS table S2402 via the Census API,"identified, not connected"
+5.6.1,,,none identified,,,none identified
+5.6.2,,,none identified,,,none identified
+5.a.1,,,none identified,,,none identified
+5.a.2,,,none identified,,,none identified
+5.b.1,U.S. Census Bureau,http://www.census.gov/programs-surveys/cps/technical-documentation/complete.html | https://www.ntia.gov/data/explorer,not connected,,NTIA Internet Use Survey data explorer,"identified, not connected"
+5.c.1,,,none identified,,,none identified
+6.1.1,Safe Drinking Water Information System (SDWIS),https://www.epa.gov/ground-water-and-drinking-water,not connected,,World Bank API: SH.H2O.SMDW.ZS,connected
+6.2.1,,,none identified,,,none identified
+6.3.1,,,none identified,,,none identified
+6.3.2,United States Environmental Protection Agency,https://www.epa.gov/national-aquatic-resource-surveys/data-national-aquatic-resource-surveys,not connected,,EPA National Aquatic Resource Surveys files,"identified, not connected"
+6.4.1,www.fao.org,,none identified,,,none identified
+6.4.2,www.fao.org,,none identified,,,none identified
+6.5.1,"USDA National Agricultural Statistics Service, irrigation water applied",http://water.usgs.gov/watercensus/ | http://water.usgs.gov/watuse/ | https://www.agcensus.usda.gov/Publications/2012/Online_Resources/Farm_and_Ranch_Irrigation_Survey/,connected,,"USDA NASS Irrigation and Water Management Survey (Quick Stats API, free key)","identified, not connected"
+6.5.2,,,none identified,,,none identified
+6.6.1,www.livingplanetindex.org,,none identified,,,none identified
+6.a.1,,,none identified,,,none identified
+6.b.1,,,none identified,,,none identified
+7.1.1,PDR/HUD/American Housing Survey,http://www.census.gov/programs-surveys/ahs.html,not connected,,World Bank API: EG.ELC.ACCS.ZS,connected
+7.1.2,,,none identified,,,none identified
+7.2.1,Energy Information Administration,http://www.eia.gov/totalenergy/data/monthly/,not connected,EIA rejects requests from this client before checking the key (HTTP 403),World Bank API: EG.FEC.RNEW.ZS,connected
+7.3.1,Energy Information Agency,http://www.eia.gov/totalenergy/data/monthly/,not connected,EIA rejects requests from this client before checking the key (HTTP 403),World Bank API: EG.EGY.PRIM.PP.KD,connected
+7.a.1,,,none identified,,,none identified
+7.b.1,Energy Information Administration,http://www.eia.gov/totalenergy/data/monthly/,not connected,EIA rejects requests from this client before checking the key (HTTP 403),EIA API (free key) electricity capacity,"identified, not connected"
+8.1.1,"Bureau of Economic Analysis, growth of real GDP per capita",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=9&step=3&isuri=1&903=264,connected,,World Bank API: NY.GDP.PCAP.KD.ZG,connected
+8.2.1,"Bureau of Labor Statistics, business sector labor productivity, annual change",http://www.bls.gov/lpc/,connected,,World Bank API: SL.GDP.PCAP.EM.KD,connected
+8.3.1,,,none identified,,,none identified
+8.4.1,,,none identified,,,none identified
+8.4.2,"Bureau of Economic Analysis, personal consumption expenditures, current dollars",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=70&step=10&isuri=1&7003=1&7035=-1&7004=x&7005=-1&7006=00000&7036=-1&7001=61&7002=6&7090=70&7007=2015&7093=levels,connected,,,none identified
+8.5.1,U.S. Bureau of Labor Statistics/Current Population Survey,https://www.bls.gov/cps/ | https://www.bls.gov/cps/documentation.htm | https://www.bls.gov/cps/cpsdisability_faq.htm,not connected,,BLS CPS weekly earnings series via the BLS API,"identified, not connected"
+8.5.2,Project pipeline (see docs/pipelines),https://www.bls.gov/cps/home.htm | https://www.bls.gov/cps/documentation.htm,connected,,,none identified
+8.6.1,Project pipeline (see docs/pipelines),https://www.bls.gov/cps/documentation.htm#reliability | https://www.bls.gov/cps/revisions1994.pdf | https://www.bls.gov/cps/documentation.htm,connected,,,none identified
+8.7.1,,,none identified,,,none identified
+8.8.1,U.S. Bureau of Labor Statistics,https://www.bls.gov/iif/ | https://www.bls.gov/iif/additional-resources/cfoi-hours-based-rates.htm | https://www.bls.gov/iif/factsheets/expansion-of-case-and-demographic-data-in-the-soii.htm,not connected,,BLS injuries and illnesses (SOII/CFOI) series via the BLS API,"identified, not connected"
+8.8.2,,,none identified,,,none identified
+8.9.1,Bureau of Economic Analysis,https://www.bea.gov/scb/pdf/2017/06%20June/0617_travel_and_tourism_satellite_accounts.pdf | https://www.bea.gov/scb/2018/06-june/0618-us-travel-tourism-satellite-account.htm,not connected,,BEA Travel and Tourism Satellite Account files,"identified, not connected"
+8.9.2,,,none identified,,,none identified
+8.10.1,"US Census Bureau, Economic Census of Finance and Insurance",https://data.census.gov/,not connected,,World Bank API: FB.CBK.BRCH.P5,connected
+8.10.2,"U.S. Census Bureau, Survey of Income and Program Participation",https://www.census.gov/people/wealth/data/dtables.html,not connected,,World Bank API: FX.OWN.TOTL.ZS,connected
+8.a.1,Project pipeline (see docs/pipelines),"http://www.oecd.org/dac/aft/aid-for-tradestatisticalqueries.htm | http://www.oecd.org/dac/stats/daclist.htm | http://stats.oecd.org/qwids/#?x=3&y=2&f=1:2,4:1,7:1,9:85,5:3,8:85,6:2014&q=1:2+4:1+7:1+9:85+5:3+8:85+6:2015,2014,2013,2012,2011,2010,2009,2008,2007,2006,2005+3:78,79,80,81,82,83,84,86,87,88,89,91,106,107,93,100,102,103,104,101,105,92,98,96,97,99,94,95,109,110,111,112,113,115,116,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,139,140,141,142,143,144,146,147,148,149,150,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,171,172,173,174,175,176,177,178,179,180,184,185,186,187,188,189,191+2:252,253,254,255,256,258&lock=CRS1",connected,,,none identified
+8.b.1,,,none identified,,,none identified
+9.1.1,,,none identified,,,none identified
+9.1.2,"Passenger Data – Rail: BTS reporting to the International Transport Forum derived from Amtrak monthly reports. Other modes: as cited in U.S. Department of Transportation, Bureau of Transportation Statistics, National Transportation Statistics, table 1-40M, as of October 2017 Freight Data – U.S. Department of Transportation, Bureau of Transportation Statistics and Federal Highway Administration, Freight Analysis Framework, version 4, as of October 2017.",http://www.rita.dot.gov/bts/sites/rita.dot.gov.bts/files/publications/national_transportation_statistics/html/table_01_40_m.html | http://www.rita.dot.gov/bts/sites/rita.dot.gov.bts/files/subject_areas/freight_transportation/faf,not connected,,BTS National Transportation Statistics tables,"identified, not connected"
+9.2.1,Value Added by Industry as a Percentage of Gross Domestic Product,http://www.bea.gov/iTable/iTableHtml.cfm?reqid=51&step=2&isuri=1,not connected,,World Bank API: NV.IND.MANF.ZS,connected
+9.2.2,"Bureau of Labor Statistics, manufacturing share of nonfarm payroll employment",https://www.bls.gov/productivity/tables/additional-requests/home.htm | https://www.bls.gov/lpc/lpcmethods.pdf | https://www.bls.gov/lpc/,connected,,,none identified
+9.3.1,,,none identified,,,none identified
+9.3.2,,,none identified,,,none identified
+9.4.1,Energy Information Administration,http://www.eia.gov/totalenergy/data/monthly/,not connected,EIA rejects requests from this client before checking the key (HTTP 403),World Bank API: EN.GHG.CO2.RT.GDP.PP.KD,connected
+9.5.1,National Center for Science and Engineering Statistics,http://www.nsf.gov/statistics/natlpatterns/,not connected,,World Bank API: GB.XPD.RSDV.GD.ZS,connected
+9.5.2,Organisation for Economic Co-operation and Development,https://data-explorer.oecd.org/vis?tm=MSTI&pg=0&snb=1&df[ds,not connected,,World Bank API: SP.POP.SCIE.RD.P6,connected
+9.a.1,USAID,http://www.oecd.org/dac/stats/daclist.htm | http://www.oecd.org/dac/dac-glossary.htm#ODA | http://www.oecd.org/dac/stats/purposecodessectorclassification.htm | https://data-explorer.oecd.org/vis?fs[0,not connected,,OECD CRS via the OECD API,"identified, not connected"
+9.b.1,,,none identified,,,none identified
+9.c.1,"FCC's annual Mobile Wireless Competition Report. Full title: ""Implementation of Section 6002(b) of the Omnibus Budget Reconciliation Act of 1993, Annual Report and Analysis of Competitive Market Conditions With Respect to Mobile Wireless, Including Commercial Mobile Services",https://www.fcc.gov/reports-research/reports/mobile-wireless-competition-reports,not connected,,FCC National Broadband Map downloads,"identified, not connected"
+10.1.1,CPS ASEC,https://www.census.gov/programs-surveys/cps.html,not connected,,Census CPS ASEC income tables,"identified, not connected"
+10.2.1,,,none identified,,,none identified
+10.3.1,,,none identified,,,none identified
+10.4.1,"Bureau of Economic Analysis, compensation paid as a share of GDP",https://www.bea.gov/iTable/iTableHtml.cfm?reqid=19&step=3&isuri=1&1921=survey&1903=185,connected,,,none identified
+10.4.2,,,none identified,,,none identified
+10.5.1,,,none identified,,,none identified
+10.6.1,,,none identified,,,none identified
+10.7.1,,,none identified,,,none identified
+10.7.2,,,none identified,,,none identified
+10.7.3,,,none identified,,,none identified
+10.7.4,,,none identified,,,none identified
+10.a.1,,,none identified,,,none identified
+10.b.1,Project pipeline (see docs/pipelines),,connected,,,none identified
+10.c.1,,,none identified,,,none identified
+11.1.1,American Housing Survey,http://www.census.gov/programs-surveys/ahs.html | http://www.census.gov/programs-surveys/ahs/tech-documentation/codebooks/ahs-codebook.html | https://www.census.gov/data-tools/demo/codebook/ahs/ahsdict.html,not connected,,Census American Housing Survey table creator,"identified, not connected"
+11.2.1,,,none identified,,,none identified
+11.3.1,,,none identified,,,none identified
+11.3.2,,,none identified,,,none identified
+11.4.1,,,none identified,,,none identified
+11.5.1,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,FEMA OpenFEMA disaster declarations,"identified, not connected"
+11.5.2,"Bureau of Economic Analysis, disaster losses as a share of GDP",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=9&step=3&isuri=1&903=137,connected,,,none identified
+11.5.3,,,none identified,,,none identified
+11.6.1,,,none identified,,,none identified
+11.6.2,United States Environmental Protection Agency,https://www.epa.gov/aqs | https://www.epa.gov/air-trends/air-quality-cities-and-counties,not connected,,World Bank API: EN.ATM.PM25.MC.M3,connected
+11.7.1,,,none identified,,,none identified
+11.7.2,,,none identified,,,none identified
+11.a.1,,,none identified,,,none identified
+11.b.1,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+11.b.2,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+11.c.1,,,none identified,,,none identified
+12.1.1,,,none identified,,,none identified
+12.2.1,,,none identified,,,none identified
+12.2.2,"Bureau of Economic Analysis, personal consumption expenditures, current dollars",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=70&step=10&isuri=1&7003=1&7035=-1&7004=x&7005=-1&7006=00000&7036=-1&7001=61&7002=6&7090=70&7007=2015&7093=levels,connected,,,none identified
+12.3.1,United States Environmental Protection Agency,https://www.epa.gov/system/files/documents/2023-03/2019%20Wasted%20Food%20Report_508_opt_ec.pdf,not connected,,EPA Wasted Food report,"identified, not connected"
+12.4.1,DOS/OES/EQT,https://www.epa.gov/ozone-layer-protection/international-actions-montreal-protocol-substances-deplete-ozone-layer,not connected,,EPA ozone layer protection pages,"identified, not connected"
+12.4.2,U.S Enviromental Protection Agency/Office of Resource Conservation and Recovery/Program Implementation and Information Division/ Information Collection and Analysis Branch,https://rcrapublic.epa.gov/rcrainfoweb/action/modules/br/summary/view | https://usafacts.org/state-of-the-union-2022/population/,not connected,,EPA RCRAInfo Biennial Report downloads,"identified, not connected"
+12.5.1,United States Environmental Protection Agency,https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/advancing-sustainable-materials-management,not connected,,EPA Facts and Figures tables,"identified, not connected"
+12.6.1,,,none identified,,,none identified
+12.7.1,,,none identified,,,none identified
+12.8.1,,,none identified,,,none identified
+12.a.1,,,none identified,,,none identified
+12.b.1,,,none identified,,,none identified
+12.c.1,,,none identified,,,none identified
+13.1.1,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+13.1.2,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+13.1.3,National Security Council/Executive Office of the President,https://www.dhs.gov/presidential-policy-directive-8-national-preparedness,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+13.2.1,National Security Council/Executive Office of the President,https://obamawhitehouse.archives.gov/the-press-office/2013/11/01/executive-order-preparing-united-states-impacts-climate-change,not connected,,DHS/FEMA National Preparedness Report (no machine-readable series),"identified, not connected"
+13.2.2,,,none identified,,,none identified
+13.3.1,National Center for Education Statistics,http://people.oregonstate.edu/~schmita2/Outreach/TeacherWS_2016/plutzer16sci.pdf,not connected,,,none identified
+13.a.1,,,none identified,,,none identified
+13.b.1,,,none identified,,,none identified
+14.1.1,,,none identified,,,none identified
+14.2.1,,,none identified,,,none identified
+14.3.1,,,none identified,,,none identified
+14.4.1,National Oceanic and Atmospheric Administration/National Marine Fisheries Service/Species Information System,https://www.st.nmfs.noaa.gov/sisPortal/sisPortalMain.jsp,not connected,,NOAA Fisheries Stock SMART downloads,"identified, not connected"
+14.5.1,NOAA MPA Inventory,https://marineprotectedareas.noaa.gov/dataanalysis/mpainventory/,not connected,,World Bank API: ER.MRN.PTMR.ZS,connected
+14.6.1,,,none identified,,,none identified
+14.7.1,,,none identified,,,none identified
+14.a.1,,,none identified,,,none identified
+14.b.1,,,none identified,,,none identified
+14.c.1,,,none identified,,,none identified
+15.1.1,"USDA Forest Service; Research & Development; Inventory, Monitoring and Assessment Research",http://www.fia.fs.fed.us/ | http://www.treesearch.fs.fed.us/pubs/20371 | http://www.srs.fs.usda.gov/pubs/gtr/gtr_wo091.pdf | http://www.fao.org/3/a-i4793e.pdf,not connected,,World Bank API: AG.LND.FRST.ZS,connected
+15.1.2,,,none identified,,,none identified
+15.2.1,,,none identified,,,none identified
+15.3.1,,,none identified,,,none identified
+15.4.1,,,none identified,,,none identified
+15.4.2,,,none identified,,,none identified
+15.5.1,,,none identified,,,none identified
+15.6.1,absch.cbd.int,,none identified,,,none identified
+15.7.1,,,none identified,,,none identified
+15.8.1,,,none identified,,,none identified
+15.9.1,,,none identified,,,none identified
+15.a.1,Project pipeline (see docs/pipelines),,connected,,,none identified
+15.b.1,Project pipeline (see docs/pipelines),http://www.oecd.org/dac/stats/purposecodessectorclassification.htm,connected,,,none identified
+15.c.1,,,none identified,,,none identified
+16.1.1,"Federal Bureau of Investigation, homicides per 100,000 people covered by reporting agencies",https://dataunodc.un.org/dp-intentional-homicide-victims | https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/explorer/crime/crime-trend | https://ucr.fbi.gov/crime-in-the-u.s,connected,,World Bank API: VC.IHR.PSRC.P5,connected
+16.1.2,,,none identified,,,none identified
+16.1.3,Bureau of Justice Statistics,https://bjs.ojp.gov/data-collection/ncvs | https://bjs.ojp.gov/content/pub/pdf/cv07.pdf | https://bjs.ojp.gov/document/cv22.pdf,not connected,,BJS NCVS Select (data.ojp.gov) API,"identified, not connected"
+16.1.4,Gallup Inc. (data provided by Bureau of Justice Statistics),https://news.gallup.com/poll/544415/personal-safety-fears-three-decade-high.aspx | https://news.gallup.com/poll/1603/crime.aspx,not connected,,Gallup published results (not open data),"identified, not connected"
+16.2.1,,,none identified,,,none identified
+16.2.2,"Federal Bureau of Investigation, human trafficking offenses reported by participating agencies",https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/home,connected,,FBI Crime Data Explorer API (free key),"identified, not connected"
+16.2.3,www2.ohchr.org,,none identified,,,none identified
+16.3.1,Bureau of Justice Statistics,https://bjs.ojp.gov/data-collection/ncvs | https://ncvs.bjs.ojp.gov/Home | https://bjs.ojp.gov/document/cv22.pdf,not connected,,BJS NCVS Select (data.ojp.gov) API,"identified, not connected"
+16.3.2,Bureau of Justice Statistics,https://bjs.ojp.gov/data-collection/annual-survey-jails-asj | https://bjs.ojp.gov/data-collection/national-prisoner-statistics-nps | https://bjs.ojp.gov/data-collection/census-jails-coj | https://www.icpsr.umich.edu/web/NACJD/studies/38871,not connected,,BJS prisoner and jail statistics tables,"identified, not connected"
+16.3.3,,,none identified,,,none identified
+16.4.1,www.uneca.org,,none identified,,,none identified
+16.4.2,,,none identified,,,none identified
+16.5.1,,,none identified,,,none identified
+16.5.2,,,none identified,,,none identified
+16.6.1,,,none identified,,,none identified
+16.6.2,,,none identified,,,none identified
+16.7.1,,,none identified,,,none identified
+16.7.2,,,none identified,,,none identified
+16.8.1,,,none identified,,,none identified
+16.9.1,National Center for Health Statistics/Final natality data,http://www.cdc.gov/nchs/data_access/vitalstatsonline.htm,not connected,,UNICEF birth registration data,"identified, not connected"
+16.10.1,,,none identified,,,none identified
+16.10.2,,,none identified,,,none identified
+16.a.1,,,none identified,,,none identified
+16.b.1,,,none identified,,,none identified
+17.1.1,"Bureau of Economic Analysis, government current receipts as a share of GDP",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=9&step=3&isuri=1&903=86,connected,,,none identified
+17.1.2,,,none identified,,,none identified
+17.2.1,Project pipeline (see docs/pipelines),,connected,,,none identified
+17.3.1,,,none identified,,,none identified
+17.3.2,U.S. International Transactions in Secondary Income,http://www.bea.gov/iTable/iTableHtml.cfm?reqid=62&step=6&isuri=1&6210=1&6200=62,not connected,"BEA International Transactions API; connector not written, the BEA key is not yet active",World Bank API: BX.TRF.PWKR.DT.GD.ZS,connected
+17.4.1,"U.S. International Transactions, Expanded Detail",http://www.bea.gov/iTable/iTableHtml.cfm?reqid=62&step=6&isuri=1&6210=1&6200=2,not connected,"BEA International Transactions API; connector not written, the BEA key is not yet active",BEA International Transactions API (free key),"identified, not connected"
+17.5.1,,,none identified,,,none identified
+17.6.1,,,none identified,,World Bank API: IT.NET.BBND.P2,connected
+17.7.1,,,none identified,,,none identified
+17.8.1,"U.S. Census Bureau, Current Population Survey Internet Use Supplements",http://www.census.gov/programs-surveys/cps/technical-documentation/complete.html | https://www.ntia.doc.gov/data/digital-nation-data-explorer,not connected,,World Bank API: IT.NET.USER.ZS,connected
+17.9.1,www.oecd.org,,none identified,,,none identified
+17.10.1,,,none identified,,,none identified
+17.11.1,,,none identified,,,none identified
+17.12.1,www.un.org,,none identified,,,none identified
+17.13.1,www.commerce.gov,https://www.commerce.gov/economicindicators | https://bea.gov/newsreleases/glance.htm | https://www.bls.gov/ilc/dashboards.htm | https://www.census.gov/economic-indicators/,not connected,,,none identified
+17.14.1,,,none identified,,,none identified
+17.15.1,,,none identified,,,none identified
+17.16.1,,,none identified,,,none identified
+17.17.1,,,none identified,,,none identified
+17.18.1,,,none identified,,,none identified
+17.18.2,SSP/OIRA/OMB/EOP,https://www.whitehouse.gov/omb/inforeg_statpolicy,not connected,,PARIS21 SDG 17.18 reporting,"identified, not connected"
+17.18.3,SSP/OIRA/OMB/EOP,https://www.whitehouse.gov/omb/inforeg_statpolicy,not connected,,PARIS21 SDG 17.18 reporting,"identified, not connected"
+17.19.1,,,none identified,,,none identified
+17.19.2,SSP/OIRA/OMB/EOP,https://www.cdc.gov/nchs/products/vsrr,not connected,,UNSD census and registration reporting,"identified, not connected"

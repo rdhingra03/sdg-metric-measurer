@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): safely managed drinking water",
+   "organisation": "safely managed drinking water",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.H2O.SMDW.ZS?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Percent of the population served by community water systems  that receive drinking water that meets all applicable health - based drinking water standards through  approaches including effective treatment and source water protection.",
    "organisation": "Former sdg.data.gov",
    "url": ""

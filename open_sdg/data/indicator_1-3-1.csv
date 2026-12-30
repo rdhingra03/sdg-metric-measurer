@@ -1,69 +1,4 @@
 Year,Series,Units,Age,Sex,Value
-2009,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,76.1
-2016,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,75.8
-2017,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,74.8
-2019,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,84.8
-2021,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,88.7
-2022,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,84.4
-2023,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,82.4
-2019,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Both sexes,84.8
-2023,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Both sexes,87.2
-2023,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Female,89
-2023,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Male,85.7
-2016,"UN SDG database: [ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,64.5
-2000,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,98
-2013,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,85.8
-2014,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,88.2
-2015,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
-2018,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
-2019,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
-2023,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
-2013,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,80.3
-2014,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,82.7
-2015,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
-2018,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
-2019,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
-2023,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
-2013,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,92.7
-2014,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,95.2
-2015,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
-2018,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
-2019,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
-2023,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
-2015,"UN SDG database: [ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",Percentage,,Both sexes,76.1
-2023,"UN SDG database: [ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",Percentage,,Both sexes,78.8
-2013,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,93.2
-2014,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,93.3
-2015,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
-2016,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
-2017,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
-2018,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
-2019,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
-2023,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
-2013,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,88.6
-2014,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,89.2
-2018,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,100
-2019,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,100
-2023,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,100
-2013,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,97.8
-2014,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,97.5
-2018,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,100
-2019,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,100
-2023,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,100
-2000,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,37.1
-2005,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,35
-2007,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,35.9
-2008,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,37
-2009,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,40.4
-2010,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,30.6
-2011,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,27.2
-2014,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,27.9
-2018,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,28.3
-2019,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,27.9
-2021,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,50.5
-2015,"UN SDG database: [ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,73.2
-2019,"UN SDG database: [ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,77.7
-2023,"UN SDG database: [ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,87.6
 2000,"Former sdg.data.gov: Estimated size of the population in the Social Security area and percentage fully insured, by sex and age",Percent,,,87
 2001,"Former sdg.data.gov: Estimated size of the population in the Social Security area and percentage fully insured, by sex and age",Percent,,,87
 2002,"Former sdg.data.gov: Estimated size of the population in the Social Security area and percentage fully insured, by sex and age",Percent,,,87
@@ -448,3 +383,68 @@ Year,Series,Units,Age,Sex,Value
 2021,"Former sdg.data.gov: Estimated size of the population in the Social Security area and percentage fully insured, by sex and age",Percent,,Male,91
 2022,"Former sdg.data.gov: Estimated size of the population in the Social Security area and percentage fully insured, by sex and age",Percent,,Male,91
 2023,"Former sdg.data.gov: Estimated size of the population in the Social Security area and percentage fully insured, by sex and age",Percent,,Male,90
+2009,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,76.1
+2016,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,75.8
+2017,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,74.8
+2019,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,84.8
+2021,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,88.7
+2022,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,84.4
+2023,"UN SDG database: [ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",Percentage,under 15 years old,Both sexes,82.4
+2019,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Both sexes,84.8
+2023,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Both sexes,87.2
+2023,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Female,89
+2023,"UN SDG database: [ILO] Proportion of employed population covered in the event of work injury, by sex (%)",Percentage,15 years old and over,Male,85.7
+2016,"UN SDG database: [ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,64.5
+2000,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,98
+2013,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,85.8
+2014,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,88.2
+2015,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
+2018,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
+2019,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
+2023,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Both sexes,100
+2013,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,80.3
+2014,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,82.7
+2015,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
+2018,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
+2019,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
+2023,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Female,100
+2013,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,92.7
+2014,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,95.2
+2015,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
+2018,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
+2019,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
+2023,"UN SDG database: [ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",Percentage,65 years old and over,Male,100
+2015,"UN SDG database: [ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",Percentage,,Both sexes,76.1
+2023,"UN SDG database: [ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",Percentage,,Both sexes,78.8
+2013,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,93.2
+2014,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,93.3
+2015,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
+2016,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
+2017,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
+2018,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
+2019,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
+2023,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Both sexes,100
+2013,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,88.6
+2014,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,89.2
+2018,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,100
+2019,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,100
+2023,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Female,100
+2013,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,97.8
+2014,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,97.5
+2018,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,100
+2019,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,100
+2023,"UN SDG database: [ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",Percentage,,Male,100
+2000,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,37.1
+2005,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,35
+2007,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,35.9
+2008,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,37
+2009,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,40.4
+2010,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,30.6
+2011,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,27.2
+2014,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,27.9
+2018,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,28.3
+2019,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,27.9
+2021,"UN SDG database: [ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",Percentage,15 years old and over,Both sexes,50.5
+2015,"UN SDG database: [ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,73.2
+2019,"UN SDG database: [ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,77.7
+2023,"UN SDG database: [ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",Percentage,,Both sexes,87.6

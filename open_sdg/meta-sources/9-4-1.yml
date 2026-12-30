@@ -4,6 +4,11 @@
  "reporting_status": "complete",
  "data_sources": [
   {
+   "series": "Alternative (World Bank): CO2 emissions per unit of GDP (PPP)",
+   "organisation": "CO2 emissions per unit of GDP (PPP)",
+   "url": "https://api.worldbank.org/v2/country/USA/indicator/EN.GHG.CO2.RT.GDP.PP.KD?format=json&per_page=200"
+  },
+  {
    "series": "Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP",
    "organisation": "Former sdg.data.gov",
    "url": ""

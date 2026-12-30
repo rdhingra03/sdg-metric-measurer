@@ -1,252 +1,252 @@
-indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_federal,latest_year_un,latest_year_archive
-1.1.1,1,1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",C010101,,62,,2024,
-1.2.1,1,1.2,"Proportion of population living below the national poverty line, by sex and age",C010201,,138,,,2022
-1.2.2,1,1.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",C010202,,0,,,
-1.3.1,1,1.3,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",C010301,,449,,2023,2023
-1.4.1,1,1.4,Proportion of population living in households with access to basic services,C010401,,140,,2024,
-1.4.2,1,1.4,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",C010402,,7,,2021,
-1.5.1,1,1.5,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",C200303,,77,,2021,2020
-1.5.2,1,1.5,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),C200211,,66,,2021,2023
-1.5.3,1,1.5,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,,28,,2021,2020
-1.5.4,1,1.5,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,,42,,2021,2020
-1.a.1,1,1.a,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,C010a04,,25,,2024,
-1.a.2,1,1.a,"Proportion of total government spending on essential services (education, health and social protection)",C010a02,,103,,2023,
-1.b.1,1,1.b,Pro-poor public social spending,C010b02,,4,,2016,
-2.1.1,2,2.1,Prevalence of undernourishment,C020101,,0,,,
-2.1.2,2,2.1,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",C020102,,139,,2024,2018
-2.2.1,2,2.2,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,C020201,,160,,2024,2017
-2.2.2,2,2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",C020202,,182,,2024,2017
-2.2.3,2,2.2,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",C020203,,72,,2023,
-2.2.4,2,2.2,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",C020204,,0,,,
-2.3.1,2,2.3,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,C020301,,0,,,
-2.3.2,2,2.3,"Average income of small-scale food producers, by sex and indigenous status",C020302,,0,,,
-2.4.1,2,2.4,Proportion of agricultural area under productive and sustainable agriculture,C020401,,20,,2024,
-2.5.1,2,2.5,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,C020501,,82,,2025,
-2.5.2,2,2.5,Proportion of local and transboundary breeds classified as being at risk of extinction,C020503,,156,,2025,
-2.a.1,2,2.a,The agriculture orientation index for government expenditures,C020a01,,72,,2024,
-2.a.2,2,2.a,Total official flows (official development assistance plus other official flows) to the agriculture sector,C020a02,,23,,,2022
-2.b.1,2,2.b,Agricultural export subsidies,C020b02,,21,,2015,
-2.c.1,2,2.c,Indicator of food price anomalies,C020c01,,15,,2024,
-3.1.1,3,3.1,Maternal mortality ratio,C030101,,24,,2023,
-3.1.2,3,3.1,Proportion of births attended by skilled health personnel,C030102,,51,2025,2023,2022
-3.2.1,3,3.2,Under‑5 mortality rate,C030201,,323,,2024,2022
-3.2.2,3,3.2,Neonatal mortality rate,C030202,,73,,2024,2022
-3.3.1,3,3.3,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",C030301,,150,,,2022
-3.3.2,3,3.3,"Tuberculosis incidence per 100,000 population",C030302,,48,,2024,2022
-3.3.3,3,3.3,"Malaria incidence per 1,000 population",C030303,,0,,,
-3.3.4,3,3.3,"Hepatitis B incidence per 100,000 population",C030304,,229,,2024,2022
-3.3.5,3,3.3,Number of people requiring interventions against neglected tropical diseases,C030305,,15,,2024,
-3.4.1,3,3.4,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",C030401,,44,,2021,2022
-3.4.2,3,3.4,Suicide mortality rate,C030402,,52,2025,2021,2022
-3.5.1,3,3.5,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",C030501,,27,,2022,
-3.5.2,3,3.5,Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol,C030502,,28,,2024,2017
-3.6.1,3,3.6,Death rate due to road traffic injuries,C030601,,33,2025,2021,2022
-3.7.1,3,3.7,Proportion of women of reproductive age (aged 15–49 years) who have their need for family planning satisfied with modern methods,C030701,,9,,2017,2018
-3.7.2,3,3.7,"Adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",C030702,,87,2025,2022,2022
-3.8.1,3,3.8,Coverage of essential health services,C030801,,24,,2023,
-3.8.2,3,3.8,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,C030803,,220,,2023,
-3.9.1,3,3.9,Mortality rate attributed to household and ambient air pollution,C030901,,52,,2023,
-3.9.2,3,3.9,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",C030902,,1,,2019,
-3.9.3,3,3.9,Mortality rate attributed to unintentional poisoning,C030903,,53,2025,2021,2022
-3.a.1,3,3.a,Age-standardized prevalence of current tobacco use among persons aged 15 years and older,C030a01,,41,,2024,2022
-3.b.1,3,3.b,Proportion of the target population covered by all vaccines included in their national programme,C030b01,,82,,2024,
-3.b.2,3,3.b,Total net official development assistance to medical research and basic health sectors,C030b02,,23,,,2022
-3.b.3,3,3.b,Health product access index,C030b04,,0,,,
-3.c.1,3,3.c,Health worker density and distribution,C030c01,,180,,2024,2016
-3.d.1,3,3.d,International Health Regulations (IHR) capacity and health emergency preparedness,C030d01,,204,,2024,
-3.d.2,3,3.d,Percentage of bloodstream infections due to selected antimicrobial-resistant organisms,C030d02,,0,,,
-4.1.1,4,4.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",C040101,,207,,2023,2022
-4.1.2,4,4.1,"Completion rate (primary education, lower secondary education, upper secondary education)",C040102,,378,,2024,
-4.2.1,4,4.2,"Proportion of children aged 24–59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",C040201,,1,,,2010
-4.2.2,4,4.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",C040202,,238,2024,2022,2022
-4.3.1,4,4.3,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",C040301,,317,,2024,2012
-4.4.1,4,4.4,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",C040401,,50,,2015,2012
-4.5.1,4,4.5,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",C040501,,410,,2024,2015
-4.6.1,4,4.6,Youth/adult literacy rate,C040602,,1,,,2012
-4.7.1,4,4.7,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,C200306,,9,,,2012
-4.a.1,4,4.a,"Proportion of schools offering basic services, by type of service",C040a01,,66,,2023,2016
-4.b.1,4,4.b,Volume of official development assistance flows for scholarships,C040b01,,14,,,2022
-4.c.1,4,4.c,"Proportion of teachers with the minimum required qualifications, by education level",C040c01,,157,,2023,2020
-5.1.1,5,5.1,"Whether or not legal frameworks are in place to promote, enforce and monitor equality and non‑discrimination on the basis of sex",C050101,,8,,2024,
-5.2.1,5,5.2,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",C050201,,24,,2023,2022
-5.2.2,5,5.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",C050202,,22,,,2022
-5.3.1,5,5.3,Proportion of women aged 20–24 years who were married or in a union before age 15 and before age 18,C050301,,0,,,
-5.3.2,5,5.3,"Proportion of girls and women aged 15–49 years who have undergone female genital mutilation, by age",C050302,,0,,,
-5.4.1,5,5.4,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",C050401,,2120,,2023,2023
-5.5.1,5,5.5,Proportion of seats held by women in (a) national parliaments and (b) local governments,C050501,,80,,2026,2020
-5.5.2,5,5.5,Proportion of women in managerial positions,C050502,,85,,2025,2022
-5.6.1,5,5.6,"Proportion of women aged 15–49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",C050601,,0,,,
-5.6.2,5,5.6,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",C050602,,0,,,
-5.a.1,5,5.a,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",C050a01,,0,,,
-5.a.2,5,5.a,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,C050a02,,0,,,
-5.b.1,5,5.b,"Proportion of individuals who own a mobile telephone, by sex",C050b01,,13,,2024,2023
-5.c.1,5,5.c,Proportion of countries with systems to track and make public allocations for gender equality and women’s empowerment,C050c01,,0,,,
-6.1.1,6,6.1,Proportion of population using safely managed drinking water services,C060101,,69,,2024,2023
-6.2.1,6,6.2,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,C060201,,125,,2024,
-6.3.1,6,6.3,Proportion of domestic and industrial wastewater flows safely treated,C060303,,3,,2024,
-6.3.2,6,6.3,Proportion of bodies of water with good ambient water quality,C060302,,9,,2023,2019
-6.4.1,6,6.4,Change in water-use efficiency over time,C060401,,96,,2023,
-6.4.2,6,6.4,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,C060402,,96,,2023,
-6.5.1,6,6.5,Degree of integrated water resources management,C060501,,14,,2023,2018
-6.5.2,6,6.5,Proportion of transboundary basin area with an operational arrangement for water cooperation,C060502,,3,,2023,
-6.6.1,6,6.6,Change in the extent of water-related ecosystems over time,C060601,,387,,2024,
-6.a.1,6,6.a,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,C060a01,,0,,,
-6.b.1,6,6.b,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,C060b01,,0,,,
-7.1.1,7,7.1,Proportion of population with access to electricity,C070101,,86,,2024,2021
-7.1.2,7,7.1,Proportion of population with primary reliance on clean fuels and technology,C070102,,75,,2024,
-7.2.1,7,7.2,Renewable energy share in the total final energy consumption,C070201,,58,,2023,2023
-7.3.1,7,7.3,Energy intensity measured in terms of primary energy and GDP,C070301,,58,,2023,2023
-7.a.1,7,7.a,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",C070a01,,0,,,
-7.b.1,7,7.b,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),C200208,,199,,2024,2023
-8.1.1,8,8.1,Annual growth rate of real GDP per capita,C080101,,49,,2024,2023
-8.2.1,8,8.2,Annual growth rate of real GDP per employed person,C080201,,50,,2025,2023
-8.3.1,8,8.3,"Proportion of informal employment in total employment, by sector and sex",C080302,,0,,,
-8.4.1,8,8.4,"Material footprint, material footprint per capita, and material footprint per GDP",C200202,,0,,,
-8.4.2,8,8.4,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",C200203,,507,,2022,2023
-8.5.1,8,8.5,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",C080501,,990,,2025,2023
-8.5.2,8,8.5,"Unemployment rate, by sex, age and persons with disabilities",C080502,,1603,2025,2025,2023
-8.6.1,8,8.6,"Proportion of youth (aged 15–24 years) not in education, employment or training",C080601,,185,2025,2025,2023
-8.7.1,8,8.7,"Proportion and number of children aged 5–17 years engaged in child labour, by sex and age",C080701,,0,,,
-8.8.1,8,8.8,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",C080801,,105,,2023,2022
-8.8.2,8,8.8,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",C080802,,10,,2024,
-8.9.1,8,8.9,Tourism direct GDP as a proportion of total GDP and in growth rate,C080901,,47,,2023,2022
-8.9.2,8,8.9,Employed persons in the tourism industries,C080903,,0,,,
-8.10.1,8,8.10,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",C081001,,31,,2024,2017
-8.10.2,8,8.10,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,C081002,,62,,2024,2014
-8.a.1,8,8.a,Aid for Trade commitments and disbursements,C080a01,,120,2025,2024,2022
-8.b.1,8,8.b,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",C080b01,,1,,2025,
-9.1.1,9,9.1,Proportion of the rural population who live within 2 km of an all-season road,C090101,,0,,,
-9.1.2,9,9.1,"Passenger and freight volumes, by mode of transport",C090102,,129,,2024,2017
-9.2.1,9,9.2,Manufacturing value added as a proportion of GDP and per capita,C090201,,125,,2025,2023
-9.2.2,9,9.2,Manufacturing employment as a proportion of total employment,C090202,,59,,2025,2023
-9.3.1,9,9.3,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",C090301,,6,,2016,
-9.3.2,9,9.3,Proportion of small-scale industries with a loan or line of credit,C090302,,1,,2024,
-9.4.1,9,9.4,CO2 emission per unit of value added,C090401,,120,,2023,2023
-9.5.1,9,9.5,Research and development expenditure as a proportion of GDP,C090501,,66,,2023,2022
-9.5.2,9,9.5,Researchers (in full-time equivalent) per million inhabitants,C090502,,64,,2022,2021
-9.a.1,9,9.a,Total official international support (official development assistance plus other official flows) to infrastructure,C090a01,,23,,,2022
-9.b.1,9,9.b,Proportion of medium and high-tech industry value added in total value added,C090b01,,24,,2023,
-9.c.1,9,9.c,"Proportion of population covered by a mobile network, by technology",C090c01,,66,,2024,2016
-10.1.1,10,10.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,C100101,,20,,2024,2017
-10.2.1,10,10.2,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",C100201,,62,,2024,
-10.3.1,10,10.3,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,C200204,,1,,2020,
-10.4.1,10,10.4,Labour share of GDP,C100401,,23,,,2022
-10.4.2,10,10.4,Redistributive impact of fiscal policy on the Gini index,C100402,,22,,2024,
-10.5.1,10,10.5,Financial Soundness Indicators,C100501,,96,,2024,
-10.6.1,10,10.6,Proportion of members and voting rights of developing countries in international organizations,C200205,,298,,2025,
-10.7.1,10,10.7,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,C100701,,0,,,
-10.7.2,10,10.7,"Proportion of countries with migration policies that facilitate orderly, safe, regular and responsible migration and mobility of people",C100702,,0,,,
-10.7.3,10,10.7,Number of people who died or disappeared in the process of migration towards an international destination,C100703,,12,,2025,
-10.7.4,10,10.7,"Proportion of the population who are refugees, by country of origin",C100704,,27,,2026,
-10.a.1,10,10.a,Proportion of tariff lines applied to imports from least developed countries and developing countries with zero-tariff,C100a01,,84,,2024,
-10.b.1,10,10.b,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",C100b01,,51,2024,2025,
-10.c.1,10,10.c,Remittance costs as a proportion of the amount remitted,C100c01,,816,,2025,
-11.1.1,11,11.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",C110101,,46,,2024,2021
-11.2.1,11,11.2,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",C110201,,80,,2025,
-11.3.1,11,11.3,Ratio of land consumption rate to population growth rate,C110301,,120,,2025,
-11.3.2,11,11.3,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,C110302,,4,,2025,
-11.4.1,11,11.4,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",C110401,,0,,,
-11.5.1,11,11.5,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",C200303,1.5.1,77,,2021,2020
-11.5.2,11,11.5,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),C200211,1.5.2,66,,2021,2023
-11.5.3,11,11.5,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",C110503,,40,,2021,
-11.6.1,11,11.6,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",C110603,,3,,2015,
-11.6.2,11,11.6,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),C110602,,94,,2023,2023
-11.7.1,11,11.7,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",C110701,,139,,2025,
-11.7.2,11,11.7,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",C110702,,0,,,
-11.a.1,11,11.a,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,C110a02,,2,,2023,
-11.b.1,11,11.b,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,1.5.3,25,,2021,2017
-11.b.2,11,11.b,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,1.5.4,38,,2021,2017
-11.c.1,11,11.c,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",C110c02,,0,,,
-12.1.1,12,12.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",C120101,,5,,2023,
-12.2.1,12,12.2,"Material footprint, material footprint per capita, and material footprint per GDP",C200202,8.4.1,0,,,
-12.2.2,12,12.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",C200203,8.4.2,507,,2022,2023
-12.3.1,12,12.3,(a) Food loss index and (b) food waste index,C120301,,18,,2022,2019
-12.4.1,12,12.4,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",C120401,,29,,2025,2020
-12.4.2,12,12.4,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",C120402,,240,,2019,2021
-12.5.1,12,12.5,"National recycling rate, tons of material recycled",C120501,,56,,2018,2018
-12.6.1,12,12.6,Number of companies publishing sustainability reports,C120601,,151,,2023,
-12.7.1,12,12.7,Number of countries implementing sustainable public procurement policies and action plans,C120702,,6,,2022,
-12.8.1,12,12.8,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,C200306,4.7.1,0,,,
-12.a.1,12,12.a,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),C200208,7.b.1,175,,2024,
-12.b.1,12,12.b,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism sustainability,C120b02,,44,,2023,
-12.c.1,12,12.c,Amount of fossil-fuel subsidies (production and consumption) per unit of GDP,C120c01,,45,,2024,
-13.1.1,13,13.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",C200303,1.5.1,77,,2021,2020
-13.1.2,13,13.1,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,1.5.3,28,,2021,2020
-13.1.3,13,13.1,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,1.5.4,42,,2021,2020
-13.2.1,13,13.2,"Number of countries with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",C130204,,21,,,2020
-13.2.2,13,13.2,Total greenhouse gas emissions per year,C130202,,6,,2022,
-13.3.1,13,13.3,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,C200306,4.7.1,21,,,2020
-13.a.1,13,13.a,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,C130a02,,0,,,
-13.b.1,13,13.b,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",C130b03,,0,,,
-14.1.1,14,14.1,(a) Index of coastal eutrophication; and (b) plastic debris density,C140101,,509,,2024,
-14.2.1,14,14.2,Number of countries using ecosystem-based approaches to managing marine areas,C140201,,2,,2025,
-14.3.1,14,14.3,Average marine acidity (pH) measured at agreed suite of representative sampling stations,C140301,,185,,2025,
-14.4.1,14,14.4,Proportion of fish stocks within biologically sustainable levels,C140401,,22,,2023,2023
-14.5.1,14,14.5,Coverage of protected areas in relation to marine areas,C140501,,50,,2025,2023
-14.6.1,14,14.6,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",C140601,,0,,,
-14.7.1,14,14.7,"Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",C140701,,6,,2021,
-14.a.1,14,14.a,Proportion of total research budget allocated to research in the field of marine technology,C140a01,,4,,2016,
-14.b.1,14,14.b,Degree of application of a legal/regulatory/ policy/institutional framework which recognizes and protects access rights for small-scale fisheries,C140b01,,0,,,
-14.c.1,14,14.c,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",C140c01,,0,,,
-15.1.1,15,15.1,Forest area as a proportion of total land area,C150101,,24,,2025,2018
-15.1.2,15,15.1,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",C150102,,52,,2025,
-15.2.1,15,15.2,Progress towards sustainable forest management,C150201,,35,,2025,
-15.3.1,15,15.3,Proportion of land that is degraded over total land area,C150301,,0,,,
-15.4.1,15,15.4,Coverage by protected areas of important sites for mountain biodiversity,C150401,,26,,2025,
-15.4.2,15,15.4,(a) Mountain Green Cover Index and (b) proportion of degraded mountain land,C150402,,720,,2021,
-15.5.1,15,15.5,Red List Index,C150501,,46,,2025,
-15.6.1,15,15.6,"Number of countries that have adopted legislative, administrative and policy frameworks to ensure fair and equitable sharing of benefits",C150601,,48,,2025,
-15.7.1,15,15.7,Proportion of traded wildlife that was poached or illicitly trafficked,C200206,,17,,2021,
-15.8.1,15,15.8,Proportion of countries adopting relevant national legislation and adequately resourcing the prevention or control of invasive alien species,C150801,,1,,2020,
-15.9.1,15,15.9,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",C150903,,2,,2025,
-15.a.1,15,15.a,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,C200210,,60,2025,2024,2022
-15.b.1,15,15.b,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,C200210,15.a.1,60,2025,2024,2022
-15.c.1,15,15.c,Proportion of traded wildlife that was poached or illicitly trafficked,C200206,15.7.1,17,,2021,
-16.1.1,16,16.1,"Number of victims of intentional homicide per 100,000 population, by sex and age",C160101,,260,,2023,2022
-16.1.2,16,16.1,"Conflict-related deaths per 100,000 population, by sex, age and cause",C160102,,0,,,
-16.1.3,16,16.1,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",C160103,,96,,2023,2022
-16.1.4,16,16.1,Proportion of population that feel safe walking alone around the area they live after dark,C160105,,58,,2023,2023
-16.2.1,16,16.2,Proportion of children aged 1–17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,C160201,,0,,,
-16.2.2,16,16.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",C160202,,687,,2022,2022
-16.2.3,16,16.2,Proportion of young women and men aged 18–29 years who experienced sexual violence by age 18,C160203,,0,,,
-16.3.1,16,16.3,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",C160301,,142,,2023,2022
-16.3.2,16,16.3,Unsentenced detainees as a proportion of overall prison population,C160302,,44,,2023,2022
-16.3.3,16,16.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",C160303,,0,,,
-16.4.1,16,16.4,Total value of inward and outward illicit financial flows (in current United States dollars),C160401,,0,,,
-16.4.2,16,16.4,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",C160402,,0,,,
-16.5.1,16,16.5,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",C160501,,0,,,
-16.5.2,16,16.5,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",C160502,,1,,2024,
-16.6.1,16,16.6,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",C160601,,0,,,
-16.6.2,16,16.6,Proportion of population satisfied with their last experience of public services,C160602,,6,,2024,
-16.7.1,16,16.7,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",C160701,,155,,2026,
-16.7.2,16,16.7,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",C160702,,0,,,
-16.8.1,16,16.8,Proportion of members and voting rights of developing countries in international organizations,C200205,10.6.1,298,,2025,
-16.9.1,16,16.9,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",C160901,,23,,2024,2022
-16.10.1,16,16.10,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",C161001,,8,,2025,
-16.10.2,16,16.10,"Number of countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",C161002,,1,,2025,
-16.a.1,16,16.a,Existence of independent national human rights institutions in compliance with the Paris Principles,C160a01,,30,,2026,
-16.b.1,16,16.b,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,C200204,10.3.1,1,,2020,
-17.1.1,17,17.1,"Total government revenue as a proportion of GDP, by source",C170101,,192,,2023,2023
-17.1.2,17,17.1,Proportion of domestic budget funded by domestic taxes,C170102,,24,,2023,
-17.2.1,17,17.2,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",C170201,,260,2024,2025,
-17.3.1,17,17.3,Additional financial resources mobilized for developing countries from multiple sources,C170304,,35,,2024,
-17.3.2,17,17.3,Volume of remittances (in United States dollars) as a proportion of total GDP,C170302,,44,,2024,2018
-17.4.1,17,17.4,"Debt service as a proportion of exports of goods, services and primary income",C170401,,24,,,2023
-17.5.1,17,17.5,"Number of countries that adopt and implement investment promotion regimes for developing countries, including the least developed countries",C170502,,15,,2025,
-17.6.1,17,17.6,"Fixed broadband subscriptions per 100 inhabitants, by speed4",C170602,,146,,2024,
-17.7.1,17,17.7,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",C170701,,60,,2024,
-17.8.1,17,17.8,Proportion of individuals using the Internet,C170801,,48,,2024,2017
-17.9.1,17,17.9,Dollar value of official development assistance committed to developing countries,C170901,,0,,,
-17.10.1,17,17.10,Worldwide weighted tariff-average,C171001,,168,,2024,
-17.11.1,17,17.11,Developing countries’ and least developed countries’ share of global exports,C171101,,100,,2024,
-17.12.1,17,17.12,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",C171201,,238,,2024,
-17.13.1,17,17.13,Macroeconomic Dashboard,C171301,,481,,2024,2020
-17.14.1,17,17.14,Number of countries with mechanisms in place to enhance policy coherence of sustainable development,C171401,,0,,,
-17.15.1,17,17.15,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation,C171501,,12,,2026,
-17.16.1,17,17.16,Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals,C171601,,2,,2026,
-17.17.1,17,17.17,Amount in United States dollars committed to public-private partnerships for infrastructure,C171702,,0,,,
-17.18.1,17,17.18,Statistical capacity indicators,C171804,,20,,2024,
-17.18.2,17,17.18,Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics,C171802,,28,,2025,2020
-17.18.3,17,17.18,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",C171803,,21,,,2020
-17.19.1,17,17.19,Dollar value of all resources made available to strengthen statistical capacity in developing countries,C171901,,0,,,
-17.19.2,17,17.19,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,C171902,,42,,2024,2020
+indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_federal,latest_year_alternative,latest_year_un,latest_year_archive
+1.1.1,1,1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",C010101,,62,,,2024,
+1.2.1,1,1.2,"Proportion of population living below the national poverty line, by sex and age",C010201,,138,,,,2022
+1.2.2,1,1.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",C010202,,0,,,,
+1.3.1,1,1.3,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",C010301,,449,,,2023,2023
+1.4.1,1,1.4,Proportion of population living in households with access to basic services,C010401,,140,,,2024,
+1.4.2,1,1.4,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",C010402,,7,,,2021,
+1.5.1,1,1.5,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",C200303,,77,,,2021,2020
+1.5.2,1,1.5,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),C200211,,92,2025,,2021,2023
+1.5.3,1,1.5,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,,28,,,2021,2020
+1.5.4,1,1.5,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,,42,,,2021,2020
+1.a.1,1,1.a,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,C010a04,,25,,,2024,
+1.a.2,1,1.a,"Proportion of total government spending on essential services (education, health and social protection)",C010a02,,103,,,2023,
+1.b.1,1,1.b,Pro-poor public social spending,C010b02,,4,,,2016,
+2.1.1,2,2.1,Prevalence of undernourishment,C020101,,0,,,,
+2.1.2,2,2.1,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",C020102,,139,,,2024,2018
+2.2.1,2,2.2,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,C020201,,171,,2022,2024,2017
+2.2.2,2,2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",C020202,,182,,,2024,2017
+2.2.3,2,2.2,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",C020203,,72,,,2023,
+2.2.4,2,2.2,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",C020204,,0,,,,
+2.3.1,2,2.3,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,C020301,,0,,,,
+2.3.2,2,2.3,"Average income of small-scale food producers, by sex and indigenous status",C020302,,0,,,,
+2.4.1,2,2.4,Proportion of agricultural area under productive and sustainable agriculture,C020401,,20,,,2024,
+2.5.1,2,2.5,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,C020501,,82,,,2025,
+2.5.2,2,2.5,Proportion of local and transboundary breeds classified as being at risk of extinction,C020503,,156,,,2025,
+2.a.1,2,2.a,The agriculture orientation index for government expenditures,C020a01,,72,,,2024,
+2.a.2,2,2.a,Total official flows (official development assistance plus other official flows) to the agriculture sector,C020a02,,23,,,,2022
+2.b.1,2,2.b,Agricultural export subsidies,C020b02,,21,,,2015,
+2.c.1,2,2.c,Indicator of food price anomalies,C020c01,,15,,,2024,
+3.1.1,3,3.1,Maternal mortality ratio,C030101,,48,,2023,2023,
+3.1.2,3,3.1,Proportion of births attended by skilled health personnel,C030102,,51,2025,,2023,2022
+3.2.1,3,3.2,Under‑5 mortality rate,C030201,,348,,2024,2024,2022
+3.2.2,3,3.2,Neonatal mortality rate,C030202,,98,,2024,2024,2022
+3.3.1,3,3.3,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",C030301,,150,,,,2022
+3.3.2,3,3.3,"Tuberculosis incidence per 100,000 population",C030302,,73,,2024,2024,2022
+3.3.3,3,3.3,"Malaria incidence per 1,000 population",C030303,,0,,,,
+3.3.4,3,3.3,"Hepatitis B incidence per 100,000 population",C030304,,229,,,2024,2022
+3.3.5,3,3.3,Number of people requiring interventions against neglected tropical diseases,C030305,,15,,,2024,
+3.4.1,3,3.4,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",C030401,,44,,,2021,2022
+3.4.2,3,3.4,Suicide mortality rate,C030402,,52,2025,,2021,2022
+3.5.1,3,3.5,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",C030501,,27,,,2022,
+3.5.2,3,3.5,Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol,C030502,,28,,,2024,2017
+3.6.1,3,3.6,Death rate due to road traffic injuries,C030601,,33,2025,,2021,2022
+3.7.1,3,3.7,Proportion of women of reproductive age (aged 15–49 years) who have their need for family planning satisfied with modern methods,C030701,,9,,,2017,2018
+3.7.2,3,3.7,"Adolescent birth rate (aged 10–14 years; aged 15–19 years) per 1,000 women in that age group",C030702,,87,2025,,2022,2022
+3.8.1,3,3.8,Coverage of essential health services,C030801,,24,,,2023,
+3.8.2,3,3.8,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,C030803,,220,,,2023,
+3.9.1,3,3.9,Mortality rate attributed to household and ambient air pollution,C030901,,52,,,2023,
+3.9.2,3,3.9,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",C030902,,1,,,2019,
+3.9.3,3,3.9,Mortality rate attributed to unintentional poisoning,C030903,,53,2025,,2021,2022
+3.a.1,3,3.a,Age-standardized prevalence of current tobacco use among persons aged 15 years and older,C030a01,,41,,,2024,2022
+3.b.1,3,3.b,Proportion of the target population covered by all vaccines included in their national programme,C030b01,,82,,,2024,
+3.b.2,3,3.b,Total net official development assistance to medical research and basic health sectors,C030b02,,23,,,,2022
+3.b.3,3,3.b,Health product access index,C030b04,,0,,,,
+3.c.1,3,3.c,Health worker density and distribution,C030c01,,180,,,2024,2016
+3.d.1,3,3.d,International Health Regulations (IHR) capacity and health emergency preparedness,C030d01,,204,,,2024,
+3.d.2,3,3.d,Percentage of bloodstream infections due to selected antimicrobial-resistant organisms,C030d02,,0,,,,
+4.1.1,4,4.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",C040101,,207,,,2023,2022
+4.1.2,4,4.1,"Completion rate (primary education, lower secondary education, upper secondary education)",C040102,,378,,,2024,
+4.2.1,4,4.2,"Proportion of children aged 24–59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",C040201,,1,,,,2010
+4.2.2,4,4.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",C040202,,238,2024,,2022,2022
+4.3.1,4,4.3,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",C040301,,317,,,2024,2012
+4.4.1,4,4.4,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",C040401,,50,,,2015,2012
+4.5.1,4,4.5,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",C040501,,410,,,2024,2015
+4.6.1,4,4.6,Youth/adult literacy rate,C040602,,1,,,,2012
+4.7.1,4,4.7,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,C200306,,9,,,,2012
+4.a.1,4,4.a,"Proportion of schools offering basic services, by type of service",C040a01,,66,,,2023,2016
+4.b.1,4,4.b,Volume of official development assistance flows for scholarships,C040b01,,14,,,,2022
+4.c.1,4,4.c,"Proportion of teachers with the minimum required qualifications, by education level",C040c01,,157,,,2023,2020
+5.1.1,5,5.1,"Whether or not legal frameworks are in place to promote, enforce and monitor equality and non‑discrimination on the basis of sex",C050101,,8,,,2024,
+5.2.1,5,5.2,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",C050201,,24,,,2023,2022
+5.2.2,5,5.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",C050202,,22,,,,2022
+5.3.1,5,5.3,Proportion of women aged 20–24 years who were married or in a union before age 15 and before age 18,C050301,,0,,,,
+5.3.2,5,5.3,"Proportion of girls and women aged 15–49 years who have undergone female genital mutilation, by age",C050302,,0,,,,
+5.4.1,5,5.4,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",C050401,,2120,,,2023,2023
+5.5.1,5,5.5,Proportion of seats held by women in (a) national parliaments and (b) local governments,C050501,,105,,2025,2026,2020
+5.5.2,5,5.5,Proportion of women in managerial positions,C050502,,85,,,2025,2022
+5.6.1,5,5.6,"Proportion of women aged 15–49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",C050601,,0,,,,
+5.6.2,5,5.6,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",C050602,,0,,,,
+5.a.1,5,5.a,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",C050a01,,0,,,,
+5.a.2,5,5.a,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,C050a02,,0,,,,
+5.b.1,5,5.b,"Proportion of individuals who own a mobile telephone, by sex",C050b01,,13,,,2024,2023
+5.c.1,5,5.c,Proportion of countries with systems to track and make public allocations for gender equality and women’s empowerment,C050c01,,0,,,,
+6.1.1,6,6.1,Proportion of population using safely managed drinking water services,C060101,,89,,2024,2024,2023
+6.2.1,6,6.2,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,C060201,,125,,,2024,
+6.3.1,6,6.3,Proportion of domestic and industrial wastewater flows safely treated,C060303,,3,,,2024,
+6.3.2,6,6.3,Proportion of bodies of water with good ambient water quality,C060302,,9,,,2023,2019
+6.4.1,6,6.4,Change in water-use efficiency over time,C060401,,96,,,2023,
+6.4.2,6,6.4,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,C060402,,96,,,2023,
+6.5.1,6,6.5,Degree of integrated water resources management,C060501,,17,2023,,2023,2018
+6.5.2,6,6.5,Proportion of transboundary basin area with an operational arrangement for water cooperation,C060502,,3,,,2023,
+6.6.1,6,6.6,Change in the extent of water-related ecosystems over time,C060601,,387,,,2024,
+6.a.1,6,6.a,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,C060a01,,0,,,,
+6.b.1,6,6.b,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,C060b01,,0,,,,
+7.1.1,7,7.1,Proportion of population with access to electricity,C070101,,111,,2024,2024,2021
+7.1.2,7,7.1,Proportion of population with primary reliance on clean fuels and technology,C070102,,75,,,2024,
+7.2.1,7,7.2,Renewable energy share in the total final energy consumption,C070201,,80,,2021,2023,2023
+7.3.1,7,7.3,Energy intensity measured in terms of primary energy and GDP,C070301,,81,,2022,2023,2023
+7.a.1,7,7.a,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",C070a01,,0,,,,
+7.b.1,7,7.b,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),C200208,,199,,,2024,2023
+8.1.1,8,8.1,Annual growth rate of real GDP per capita,C080101,,101,2025,2025,2024,2023
+8.2.1,8,8.2,Annual growth rate of real GDP per employed person,C080201,,102,2025,2025,2025,2023
+8.3.1,8,8.3,"Proportion of informal employment in total employment, by sector and sex",C080302,,0,,,,
+8.4.1,8,8.4,"Material footprint, material footprint per capita, and material footprint per GDP",C200202,,0,,,,
+8.4.2,8,8.4,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",C200203,,533,2025,,2022,2023
+8.5.1,8,8.5,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",C080501,,990,,,2025,2023
+8.5.2,8,8.5,"Unemployment rate, by sex, age and persons with disabilities",C080502,,1603,2025,,2025,2023
+8.6.1,8,8.6,"Proportion of youth (aged 15–24 years) not in education, employment or training",C080601,,185,2025,,2025,2023
+8.7.1,8,8.7,"Proportion and number of children aged 5–17 years engaged in child labour, by sex and age",C080701,,0,,,,
+8.8.1,8,8.8,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",C080801,,105,,,2023,2022
+8.8.2,8,8.8,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",C080802,,10,,,2024,
+8.9.1,8,8.9,Tourism direct GDP as a proportion of total GDP and in growth rate,C080901,,47,,,2023,2022
+8.9.2,8,8.9,Employed persons in the tourism industries,C080903,,0,,,,
+8.10.1,8,8.10,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",C081001,,52,,2024,2024,2017
+8.10.2,8,8.10,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,C081002,,67,,2024,2024,2014
+8.a.1,8,8.a,Aid for Trade commitments and disbursements,C080a01,,120,2025,,2024,2022
+8.b.1,8,8.b,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",C080b01,,1,,,2025,
+9.1.1,9,9.1,Proportion of the rural population who live within 2 km of an all-season road,C090101,,0,,,,
+9.1.2,9,9.1,"Passenger and freight volumes, by mode of transport",C090102,,129,,,2024,2017
+9.2.1,9,9.2,Manufacturing value added as a proportion of GDP and per capita,C090201,,150,,2024,2025,2023
+9.2.2,9,9.2,Manufacturing employment as a proportion of total employment,C090202,,85,2025,,2025,2023
+9.3.1,9,9.3,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",C090301,,6,,,2016,
+9.3.2,9,9.3,Proportion of small-scale industries with a loan or line of credit,C090302,,1,,,2024,
+9.4.1,9,9.4,CO2 emission per unit of value added,C090401,,145,,2024,2023,2023
+9.5.1,9,9.5,Research and development expenditure as a proportion of GDP,C090501,,90,,2023,2023,2022
+9.5.2,9,9.5,Researchers (in full-time equivalent) per million inhabitants,C090502,,87,,2022,2022,2021
+9.a.1,9,9.a,Total official international support (official development assistance plus other official flows) to infrastructure,C090a01,,23,,,,2022
+9.b.1,9,9.b,Proportion of medium and high-tech industry value added in total value added,C090b01,,24,,,2023,
+9.c.1,9,9.c,"Proportion of population covered by a mobile network, by technology",C090c01,,66,,,2024,2016
+10.1.1,10,10.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,C100101,,20,,,2024,2017
+10.2.1,10,10.2,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",C100201,,62,,,2024,
+10.3.1,10,10.3,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,C200204,,1,,,2020,
+10.4.1,10,10.4,Labour share of GDP,C100401,,49,2025,,,2022
+10.4.2,10,10.4,Redistributive impact of fiscal policy on the Gini index,C100402,,22,,,2024,
+10.5.1,10,10.5,Financial Soundness Indicators,C100501,,96,,,2024,
+10.6.1,10,10.6,Proportion of members and voting rights of developing countries in international organizations,C200205,,298,,,2025,
+10.7.1,10,10.7,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,C100701,,0,,,,
+10.7.2,10,10.7,"Proportion of countries with migration policies that facilitate orderly, safe, regular and responsible migration and mobility of people",C100702,,0,,,,
+10.7.3,10,10.7,Number of people who died or disappeared in the process of migration towards an international destination,C100703,,12,,,2025,
+10.7.4,10,10.7,"Proportion of the population who are refugees, by country of origin",C100704,,27,,,2026,
+10.a.1,10,10.a,Proportion of tariff lines applied to imports from least developed countries and developing countries with zero-tariff,C100a01,,84,,,2024,
+10.b.1,10,10.b,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",C100b01,,51,2024,,2025,
+10.c.1,10,10.c,Remittance costs as a proportion of the amount remitted,C100c01,,816,,,2025,
+11.1.1,11,11.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",C110101,,46,,,2024,2021
+11.2.1,11,11.2,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",C110201,,80,,,2025,
+11.3.1,11,11.3,Ratio of land consumption rate to population growth rate,C110301,,120,,,2025,
+11.3.2,11,11.3,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,C110302,,4,,,2025,
+11.4.1,11,11.4,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",C110401,,0,,,,
+11.5.1,11,11.5,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",C200303,1.5.1,77,,,2021,2020
+11.5.2,11,11.5,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),C200211,1.5.2,92,2025,,2021,2023
+11.5.3,11,11.5,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",C110503,,40,,,2021,
+11.6.1,11,11.6,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",C110603,,3,,,2015,
+11.6.2,11,11.6,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),C110602,,118,,2023,2023,2023
+11.7.1,11,11.7,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",C110701,,139,,,2025,
+11.7.2,11,11.7,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",C110702,,0,,,,
+11.a.1,11,11.a,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,C110a02,,2,,,2023,
+11.b.1,11,11.b,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,1.5.3,25,,,2021,2017
+11.b.2,11,11.b,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,1.5.4,38,,,2021,2017
+11.c.1,11,11.c,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",C110c02,,0,,,,
+12.1.1,12,12.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",C120101,,5,,,2023,
+12.2.1,12,12.2,"Material footprint, material footprint per capita, and material footprint per GDP",C200202,8.4.1,0,,,,
+12.2.2,12,12.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",C200203,8.4.2,533,2025,,2022,2023
+12.3.1,12,12.3,(a) Food loss index and (b) food waste index,C120301,,18,,,2022,2019
+12.4.1,12,12.4,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",C120401,,29,,,2025,2020
+12.4.2,12,12.4,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",C120402,,240,,,2019,2021
+12.5.1,12,12.5,"National recycling rate, tons of material recycled",C120501,,56,,,2018,2018
+12.6.1,12,12.6,Number of companies publishing sustainability reports,C120601,,151,,,2023,
+12.7.1,12,12.7,Number of countries implementing sustainable public procurement policies and action plans,C120702,,6,,,2022,
+12.8.1,12,12.8,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,C200306,4.7.1,0,,,,
+12.a.1,12,12.a,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),C200208,7.b.1,175,,,2024,
+12.b.1,12,12.b,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism sustainability,C120b02,,44,,,2023,
+12.c.1,12,12.c,Amount of fossil-fuel subsidies (production and consumption) per unit of GDP,C120c01,,45,,,2024,
+13.1.1,13,13.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",C200303,1.5.1,77,,,2021,2020
+13.1.2,13,13.1,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,1.5.3,28,,,2021,2020
+13.1.3,13,13.1,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,1.5.4,42,,,2021,2020
+13.2.1,13,13.2,"Number of countries with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",C130204,,21,,,,2020
+13.2.2,13,13.2,Total greenhouse gas emissions per year,C130202,,6,,,2022,
+13.3.1,13,13.3,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,C200306,4.7.1,21,,,,2020
+13.a.1,13,13.a,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,C130a02,,0,,,,
+13.b.1,13,13.b,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",C130b03,,0,,,,
+14.1.1,14,14.1,(a) Index of coastal eutrophication; and (b) plastic debris density,C140101,,509,,,2024,
+14.2.1,14,14.2,Number of countries using ecosystem-based approaches to managing marine areas,C140201,,2,,,2025,
+14.3.1,14,14.3,Average marine acidity (pH) measured at agreed suite of representative sampling stations,C140301,,185,,,2025,
+14.4.1,14,14.4,Proportion of fish stocks within biologically sustainable levels,C140401,,22,,,2023,2023
+14.5.1,14,14.5,Coverage of protected areas in relation to marine areas,C140501,,63,,2025,2025,2023
+14.6.1,14,14.6,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",C140601,,0,,,,
+14.7.1,14,14.7,"Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",C140701,,6,,,2021,
+14.a.1,14,14.a,Proportion of total research budget allocated to research in the field of marine technology,C140a01,,4,,,2016,
+14.b.1,14,14.b,Degree of application of a legal/regulatory/ policy/institutional framework which recognizes and protects access rights for small-scale fisheries,C140b01,,0,,,,
+14.c.1,14,14.c,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",C140c01,,0,,,,
+15.1.1,15,15.1,Forest area as a proportion of total land area,C150101,,49,,2024,2025,2018
+15.1.2,15,15.1,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",C150102,,52,,,2025,
+15.2.1,15,15.2,Progress towards sustainable forest management,C150201,,35,,,2025,
+15.3.1,15,15.3,Proportion of land that is degraded over total land area,C150301,,0,,,,
+15.4.1,15,15.4,Coverage by protected areas of important sites for mountain biodiversity,C150401,,26,,,2025,
+15.4.2,15,15.4,(a) Mountain Green Cover Index and (b) proportion of degraded mountain land,C150402,,720,,,2021,
+15.5.1,15,15.5,Red List Index,C150501,,46,,,2025,
+15.6.1,15,15.6,"Number of countries that have adopted legislative, administrative and policy frameworks to ensure fair and equitable sharing of benefits",C150601,,48,,,2025,
+15.7.1,15,15.7,Proportion of traded wildlife that was poached or illicitly trafficked,C200206,,17,,,2021,
+15.8.1,15,15.8,Proportion of countries adopting relevant national legislation and adequately resourcing the prevention or control of invasive alien species,C150801,,1,,,2020,
+15.9.1,15,15.9,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",C150903,,2,,,2025,
+15.a.1,15,15.a,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,C200210,,60,2025,,2024,2022
+15.b.1,15,15.b,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,C200210,15.a.1,60,2025,,2024,2022
+15.c.1,15,15.c,Proportion of traded wildlife that was poached or illicitly trafficked,C200206,15.7.1,17,,,2021,
+16.1.1,16,16.1,"Number of victims of intentional homicide per 100,000 population, by sex and age",C160101,,307,2025,2023,2023,2022
+16.1.2,16,16.1,"Conflict-related deaths per 100,000 population, by sex, age and cause",C160102,,0,,,,
+16.1.3,16,16.1,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",C160103,,96,,,2023,2022
+16.1.4,16,16.1,Proportion of population that feel safe walking alone around the area they live after dark,C160105,,58,,,2023,2023
+16.2.1,16,16.2,Proportion of children aged 1–17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,C160201,,0,,,,
+16.2.2,16,16.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",C160202,,699,2025,,2022,2022
+16.2.3,16,16.2,Proportion of young women and men aged 18–29 years who experienced sexual violence by age 18,C160203,,0,,,,
+16.3.1,16,16.3,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",C160301,,142,,,2023,2022
+16.3.2,16,16.3,Unsentenced detainees as a proportion of overall prison population,C160302,,44,,,2023,2022
+16.3.3,16,16.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",C160303,,0,,,,
+16.4.1,16,16.4,Total value of inward and outward illicit financial flows (in current United States dollars),C160401,,0,,,,
+16.4.2,16,16.4,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",C160402,,0,,,,
+16.5.1,16,16.5,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",C160501,,0,,,,
+16.5.2,16,16.5,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",C160502,,1,,,2024,
+16.6.1,16,16.6,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",C160601,,0,,,,
+16.6.2,16,16.6,Proportion of population satisfied with their last experience of public services,C160602,,6,,,2024,
+16.7.1,16,16.7,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",C160701,,155,,,2026,
+16.7.2,16,16.7,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",C160702,,0,,,,
+16.8.1,16,16.8,Proportion of members and voting rights of developing countries in international organizations,C200205,10.6.1,298,,,2025,
+16.9.1,16,16.9,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",C160901,,23,,,2024,2022
+16.10.1,16,16.10,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",C161001,,8,,,2025,
+16.10.2,16,16.10,"Number of countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",C161002,,1,,,2025,
+16.a.1,16,16.a,Existence of independent national human rights institutions in compliance with the Paris Principles,C160a01,,30,,,2026,
+16.b.1,16,16.b,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,C200204,10.3.1,1,,,2020,
+17.1.1,17,17.1,"Total government revenue as a proportion of GDP, by source",C170101,,218,2025,,2023,2023
+17.1.2,17,17.1,Proportion of domestic budget funded by domestic taxes,C170102,,24,,,2023,
+17.2.1,17,17.2,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",C170201,,260,2024,,2025,
+17.3.1,17,17.3,Additional financial resources mobilized for developing countries from multiple sources,C170304,,35,,,2024,
+17.3.2,17,17.3,Volume of remittances (in United States dollars) as a proportion of total GDP,C170302,,70,,2025,2024,2018
+17.4.1,17,17.4,"Debt service as a proportion of exports of goods, services and primary income",C170401,,24,,,,2023
+17.5.1,17,17.5,"Number of countries that adopt and implement investment promotion regimes for developing countries, including the least developed countries",C170502,,15,,,2025,
+17.6.1,17,17.6,"Fixed broadband subscriptions per 100 inhabitants, by speed4",C170602,,172,,2025,2024,
+17.7.1,17,17.7,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",C170701,,60,,,2024,
+17.8.1,17,17.8,Proportion of individuals using the Internet,C170801,,73,,2024,2024,2017
+17.9.1,17,17.9,Dollar value of official development assistance committed to developing countries,C170901,,0,,,,
+17.10.1,17,17.10,Worldwide weighted tariff-average,C171001,,168,,,2024,
+17.11.1,17,17.11,Developing countries’ and least developed countries’ share of global exports,C171101,,100,,,2024,
+17.12.1,17,17.12,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",C171201,,238,,,2024,
+17.13.1,17,17.13,Macroeconomic Dashboard,C171301,,481,,,2024,2020
+17.14.1,17,17.14,Number of countries with mechanisms in place to enhance policy coherence of sustainable development,C171401,,0,,,,
+17.15.1,17,17.15,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation,C171501,,12,,,2026,
+17.16.1,17,17.16,Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals,C171601,,2,,,2026,
+17.17.1,17,17.17,Amount in United States dollars committed to public-private partnerships for infrastructure,C171702,,0,,,,
+17.18.1,17,17.18,Statistical capacity indicators,C171804,,20,,,2024,
+17.18.2,17,17.18,Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics,C171802,,28,,,2025,2020
+17.18.3,17,17.18,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",C171803,,21,,,,2020
+17.19.1,17,17.19,Dollar value of all resources made available to strengthen statistical capacity in developing countries,C171901,,0,,,,
+17.19.2,17,17.19,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,C171902,,42,,,2024,2020

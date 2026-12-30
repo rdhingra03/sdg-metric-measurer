@@ -1,4 +1,49 @@
 Year,Series,Units,Sex,Value
+2001,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.6
+2002,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.5
+2003,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.6
+2004,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.8
+2005,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,15.1
+2006,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,15.3
+2007,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.1
+2008,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.4
+2009,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
+2010,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
+2011,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
+2012,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
+2013,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,18.5
+2014,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,18.7
+2015,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,19.4
+2016,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,19.6
+2017,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,19.6
+2018,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,20.6
+2019,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,23.6
+2020,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,23.7
+2001,Alternative (World Bank): seats held by women in national parliament,percent,,14.022989
+2002,Alternative (World Bank): seats held by women in national parliament,percent,,13.793103
+2003,Alternative (World Bank): seats held by women in national parliament,percent,,14.252874
+2004,Alternative (World Bank): seats held by women in national parliament,percent,,14.942529
+2005,Alternative (World Bank): seats held by women in national parliament,percent,,15.172414
+2006,Alternative (World Bank): seats held by women in national parliament,percent,,16.321839
+2007,Alternative (World Bank): seats held by women in national parliament,percent,,16.781609
+2008,Alternative (World Bank): seats held by women in national parliament,percent,,17.011494
+2009,Alternative (World Bank): seats held by women in national parliament,percent,,16.781609
+2010,Alternative (World Bank): seats held by women in national parliament,percent,,16.781609
+2011,Alternative (World Bank): seats held by women in national parliament,percent,,16.820276
+2012,Alternative (World Bank): seats held by women in national parliament,percent,,17.97235
+2013,Alternative (World Bank): seats held by women in national parliament,percent,,17.824074
+2014,Alternative (World Bank): seats held by women in national parliament,percent,,19.310345
+2015,Alternative (World Bank): seats held by women in national parliament,percent,,19.354839
+2016,Alternative (World Bank): seats held by women in national parliament,percent,,19.168591
+2017,Alternative (World Bank): seats held by women in national parliament,percent,,19.354839
+2018,Alternative (World Bank): seats held by women in national parliament,percent,,23.502304
+2019,Alternative (World Bank): seats held by women in national parliament,percent,,23.433875
+2020,Alternative (World Bank): seats held by women in national parliament,percent,,27.464789
+2021,Alternative (World Bank): seats held by women in national parliament,percent,,27.64977
+2022,Alternative (World Bank): seats held by women in national parliament,percent,,28.703704
+2023,Alternative (World Bank): seats held by women in national parliament,percent,,28.965517
+2024,Alternative (World Bank): seats held by women in national parliament,percent,,28.735632
+2025,Alternative (World Bank): seats held by women in national parliament,percent,,28.935185
 2021,UN SDG database: Current number of seats in national parliaments (number),Number,Both sexes,431
 2022,UN SDG database: Current number of seats in national parliaments (number),Number,Both sexes,433
 2023,UN SDG database: Current number of seats in national parliaments (number),Number,Both sexes,434
@@ -59,23 +104,3 @@ Year,Series,Units,Sex,Value
 2024,UN SDG database: Proportion of seats held by women in national parliaments (% of total number of seats),Percentage,Female,29.1
 2025,UN SDG database: Proportion of seats held by women in national parliaments (% of total number of seats),Percentage,Female,28.74
 2026,UN SDG database: Proportion of seats held by women in national parliaments (% of total number of seats),Percentage,Female,28.87
-2001,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.6
-2002,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.5
-2003,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.6
-2004,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,13.8
-2005,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,15.1
-2006,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,15.3
-2007,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.1
-2008,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.4
-2009,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
-2010,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
-2011,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
-2012,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,16.8
-2013,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,18.5
-2014,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,18.7
-2015,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,19.4
-2016,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,19.6
-2017,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,19.6
-2018,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,20.6
-2019,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,23.6
-2020,Former sdg.data.gov: Percent of Women in the US Congress and in Statewide Executive Office,,,23.7

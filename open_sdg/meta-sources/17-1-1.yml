@@ -34,6 +34,11 @@
    "url": ""
   },
   {
+   "series": "U.S. federal: Bureau of Economic Analysis, government current receipts as a share of GDP",
+   "organisation": "Bureau of Economic Analysis, government current receipts as a share of GDP",
+   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
+  },
+  {
    "series": "UN SDG database: Total government revenue (budgetary central government) as a proportion of GDP (%)",
    "organisation": "IMF",
    "url": "https://unstats.un.org/sdgs/dataportal"
