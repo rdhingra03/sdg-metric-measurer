@@ -1,0 +1,13 @@
+{
+ "indicator_number": "11.2.1",
+ "indicator_name": "Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of population that has convenient access to public transport (%)",
+   "organisation": "UN-Habitat Urban Indicators Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

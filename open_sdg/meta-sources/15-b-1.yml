@@ -1,0 +1,23 @@
+{
+ "indicator_number": "15.b.1",
+ "indicator_name": "(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: global_indicators.15-b-1-title",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "U.S. federal: (a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments",
+   "organisation": "Organisation for Economic Co-operation and Development (OECD)",
+   "url": "https://sdmx.oecd.org/dcd-public/rest/data/OECD.DCD.FSD,DSD_RIOMRKR@DF_RIOMARKERS,1.8/USA.DPGC.1000.100.2.10.1%2B2.C.Q._T..USD?startPeriod=2006&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+  },
+  {
+   "series": "UN SDG database: Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "This is component (a), the ODA component, of the current indicator. It measures United States donor bilateral-allocable biodiversity-related ODA commitments in constant 2024 USD, using the full values of principal and significant Rio Marker flows. It does not measure the separate biodiversity-relevant economic-instruments component. The legacy U.S. archive used gross disbursements in current USD, so the current series intentionally does not reproduce the archived values."
+}

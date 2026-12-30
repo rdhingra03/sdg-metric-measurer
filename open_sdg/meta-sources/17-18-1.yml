@@ -1,0 +1,28 @@
+{
+ "indicator_number": "17.18.1",
+ "indicator_name": "Statistical capacity indicators",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Data Infrastructure performance index (Statistical Performance Indicators Pillar 5) (Index)",
+   "organisation": "World Bank Development Data Group",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Data Sources performance index (Statistical Performance Indicators Pillar 4) (Index)",
+   "organisation": "World Bank Development Data Group",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Open Data Inventory (ODIN) Coverage Index",
+   "organisation": "Open Data Inventory (ODIN) 2022/2023",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Open Data Inventory (ODIN) Coverage Index",
+   "organisation": "Open Data Inventory (ODIN) 2024/2025",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

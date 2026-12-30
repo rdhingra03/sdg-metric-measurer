@@ -1,0 +1,13 @@
+{
+ "indicator_number": "11.3.2",
+ "indicator_name": "Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically",
+   "organisation": "UN-Habitat Urban Indicators Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

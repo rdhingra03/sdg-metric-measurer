@@ -1,0 +1,23 @@
+{
+ "indicator_number": "3.2.2",
+ "indicator_name": "Neonatal mortality rate",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Neonatal mortality rate",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Neonatal deaths (number)",
+   "organisation": "UN_IGME",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Neonatal mortality rate (deaths per 1,000 live births)",
+   "organisation": "UN_IGME",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

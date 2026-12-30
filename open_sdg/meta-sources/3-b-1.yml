@@ -1,0 +1,28 @@
+{
+ "indicator_number": "3.b.1",
+ "indicator_name": "Proportion of the target population covered by all vaccines included in their national programme",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%)",
+   "organisation": "WHO/UNICEF coverage estimates 2024 revision, July 2025",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%)",
+   "organisation": "WHO/UNICEF coverage estimates 2024 revision, July 2025",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%)",
+   "organisation": "WHO/UNICEF coverage estimates 2024 revision, July 2025",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%)",
+   "organisation": "WHO/UNICEF coverage estimates 2024 revision, July 2025",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

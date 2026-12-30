@@ -1,0 +1,33 @@
+{
+ "indicator_number": "12.b.1",
+ "indicator_name": "Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism sustainability",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (SEEA tables)",
+   "organisation": "U.S. Department of Commerce",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (Tourism Satellite Account tables)",
+   "organisation": "Bureau of Economic Analysis",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (Tourism Satellite Account tables)",
+   "organisation": "U.S. Department of Commerce",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (number of tables)",
+   "organisation": "Bureau of Economic Analysis",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (number of tables)",
+   "organisation": "U.S. Department of Commerce",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,13 @@
+{
+ "indicator_number": "5.2.2",
+ "indicator_name": "Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Rate of sexual victimizations for females age 12 or older by persons other than an intimate partner per 1,000 population",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,13 @@
+{
+ "indicator_number": "16.10.2",
+ "indicator_name": "Number of countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",
+   "organisation": "UNESCO Report on Public Access to Information; Global Right to Information Rating (Access Info & Center for Law and Democracy) https://www.rti-rating.org/country-data/",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

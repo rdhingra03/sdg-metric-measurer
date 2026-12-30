@@ -1,0 +1,133 @@
+{
+ "indicator_number": "2.2.2",
+ "indicator_name": "Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percent of children under 5 years with weight-for-height/length <2 standard deviations below (wasting) or >2 standard deviations above (overweight) the median weight-for-length/height",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely overweight (thousands)",
+   "organisation": "Joint Child Malnutrition Estimates (2025 Edition), United Nations Children's Fund (UNICEF), World Health Organisation (WHO) and the World Bank Group.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2003-04]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2005-06]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2007-08]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2009-10]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2011-12]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2013-14]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "United States National Health and Nutrition Examination Survey 1999-2000. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "United States National Health and Nutrition Examination Survey 2001-2002. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "United States National Health and Nutrition Examination Survey 2015-2016. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "United States National Health and Nutrition Examination Survey 2017-2018. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Children moderately or severely wasted (thousands)",
+   "organisation": "United States National Health and Nutrition Examination Survey August 2021- August 2023. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely overweight (%)",
+   "organisation": "Joint Child Malnutrition Estimates (2025 Edition), United Nations Children's Fund (UNICEF), World Health Organisation (WHO) and the World Bank Group.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2003-04]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2005-06]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2007-08]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2009-10]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2011-12]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "National Health and Nutrition Examination Survey Data. Hyattsville, MD: U.S. Department of Health and Human Services, CDC, [2013-14]",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "United States National Health and Nutrition Examination Survey 1999-2000. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "United States National Health and Nutrition Examination Survey 2001-2002. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "United States National Health and Nutrition Examination Survey 2015-2016. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "United States National Health and Nutrition Examination Survey 2017-2018. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children moderately or severely wasted (%)",
+   "organisation": "United States National Health and Nutrition Examination Survey August 2021- August 2023. Hyattsville, United States: National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention (CDC)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

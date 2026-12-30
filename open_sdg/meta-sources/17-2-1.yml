@@ -1,0 +1,68 @@
+{
+ "indicator_number": "17.2.1",
+ "indicator_name": "Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "U.S. federal: Net official development assistance, total and to least developed countries, as a proportion of OECD Development Assistance Committee donors' gross national income (GNI)",
+   "organisation": "Organisation for Economic Co-operation and Development (OECD)",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,1.7/USA._Z.1%2B5%2B1010..1140.USD.V?startPeriod=2000&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+  },
+  {
+   "series": "U.S. federal: Net official development assistance, total and to least developed countries, as a proportion of OECD Development Assistance Committee donors' gross national income (GNI)",
+   "organisation": "Organisation for Economic Co-operation and Development (OECD)",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,1.7/USA._Z.1%2B5%2B1010..1140.USD.V?startPeriod=2000&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels | https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC2@DF_DAC2A,1.6/USA.LDC.106%2B206.USD.V?startPeriod=2000&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) to LDCs from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) to landlocked developing countries from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Official development assistance (ODA) from OECD-DAC countries on grant equivalent basis, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "The canonical calculation uses formal net ODA flows. OECD also publishes post-2018 headline ODA on a grant-equivalent basis; that series is kept only as an audit comparison and is not substituted for net ODA. The archived 2015 zero is a placeholder and is not validation data."
+}

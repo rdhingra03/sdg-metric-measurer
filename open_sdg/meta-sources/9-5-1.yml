@@ -1,0 +1,18 @@
+{
+ "indicator_number": "9.5.1",
+ "indicator_name": "Research and development expenditure as a proportion of GDP",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Research and development expenditure as a proportion of GDP",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Research and development expenditure as a proportion of GDP (%)",
+   "organisation": "UNESCO Institute for Statistics.  Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

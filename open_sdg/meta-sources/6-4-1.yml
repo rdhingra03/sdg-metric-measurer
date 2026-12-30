@@ -1,0 +1,13 @@
+{
+ "indicator_number": "6.4.1",
+ "indicator_name": "Change in water-use efficiency over time",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Water Use Efficiency (United States dollars per cubic meter)",
+   "organisation": "Food and Agriculture Organisation of United Nations (FAO)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

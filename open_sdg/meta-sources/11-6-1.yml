@@ -1,0 +1,13 @@
+{
+ "indicator_number": "11.6.1",
+ "indicator_name": "Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Municipal Solid Waste collection coverage, by cities (%)",
+   "organisation": "United Nations Human Settlements Programme (UN-Habitat).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

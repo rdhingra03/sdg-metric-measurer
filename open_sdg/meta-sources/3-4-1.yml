@@ -1,0 +1,18 @@
+{
+ "indicator_number": "3.4.1",
+ "indicator_name": "Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Mortality rate (per 100,000) due to cardiovascular disease, malignant neoplasms, diabetes and chronic lower respiratory disease",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",
+   "organisation": "Global Health Estimates 2021: Deaths by Cause, Age, Sex, by Country and by Region, 2000-2021. Geneva, World Health Organization, 2024",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,28 @@
+{
+ "indicator_number": "4.1.1",
+ "indicator_name": "Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percentage of 4th and 8th grade students at or above \"Basic\" proficiency in reading and mathematics National Assessment of Educational Progress (NAEP) assessments",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%)",
+   "organisation": "Programme for International Student Assessment (PISA). Students achieving at least proficiency Level 2. Modal grade for PISA: http://dx.doi.org/10.1787/888934038799 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%)",
+   "organisation": "Progress in International Reading Literacy Study (PIRLS). Students achieving at least low International Benchmark. Grade 4 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%)",
+   "organisation": "Trends in International Mathematics and Science Study (TIMSS). Students achieving at least Intermediate International Benchmark. Grade 4 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

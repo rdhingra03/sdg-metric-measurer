@@ -1,0 +1,18 @@
+{
+ "indicator_number": "8.1.1",
+ "indicator_name": "Annual growth rate of real GDP per capita",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Annual growth rate of per capita GDP in chained 2009 dollars",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Annual growth rate of real GDP per capita (%)",
+   "organisation": "United Nations, Department of Economic and Social Affairs, Statistics Division (AMA)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

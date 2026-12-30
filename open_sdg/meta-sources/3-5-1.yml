@@ -1,0 +1,18 @@
+{
+ "indicator_number": "3.5.1",
+ "indicator_name": "Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Alcohol use disorders, 12-month prevalence (%)",
+   "organisation": "WHO",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders (%)",
+   "organisation": "Institute for Health Metrics and Evaluation/TEDS",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

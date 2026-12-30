@@ -1,0 +1,13 @@
+{
+ "indicator_number": "10.7.4",
+ "indicator_name": "Proportion of the population who are refugees, by country of origin",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Number of refugees per 100,000 population, by country of origin (per 100,000 population)",
+   "organisation": "UNHCR based on National data on refugee populations, available at UNHCR refugee statistics (https://www.unhcr.org/refugee-statistics/), and National population estimates, available in the World Population Prospects (https://population.un.org/wpp/).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

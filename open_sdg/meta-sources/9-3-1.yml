@@ -1,0 +1,28 @@
+{
+ "indicator_number": "9.3.1",
+ "indicator_name": "Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of small-scale industries in total industry value added based on national classification (%)",
+   "organisation": "OECD Structural and Demographic Business Statistics (SDBS) database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of small-scale industries in total industry value added based on national classification (%)",
+   "organisation": "U.S. Bureau of Economic Analysis",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%)",
+   "organisation": "OECD Structural and Demographic Business Statistics (SDBS) database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%)",
+   "organisation": "U.S. Bureau of Economic Analysis",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

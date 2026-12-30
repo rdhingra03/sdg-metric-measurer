@@ -1,0 +1,28 @@
+{
+ "indicator_number": "1.b.1",
+ "indicator_name": "Pro-poor public social spending",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of government spending on education which benefits the poorest 20 percent (%)",
+   "organisation": "World Bank/CEQ",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of government spending on health which benefits the poorest 20 percent (%)",
+   "organisation": "World Bank/CEQ",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of government spending on social transfers which benefits the poorest 20 percent (%)",
+   "organisation": "World Bank/CEQ",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of government spending which benefits the poorest 20 percent (%)",
+   "organisation": "World Bank/CEQ",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

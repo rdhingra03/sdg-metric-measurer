@@ -1,0 +1,88 @@
+{
+ "indicator_number": "4.a.1",
+ "indicator_name": "Proportion of schools offering basic services, by type of service",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percentage of public schools with Internet access for student use. Estimated percentage of public schools with basic drinking water, sanitation facilities, and hand washing facilities.",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to basic drinking water, by education level (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to single-sex basic sanitation, by education level (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PISA 2012 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PISA 2018 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PISA 2022 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PIRLS 2016 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PISA 2012 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PISA 2018 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on PISA 2022 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on TIMSS 2023 G4 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to computers for pedagogical purposes, by education level (%)",
+   "organisation": "UIS based on TIMSS 2023 G8 Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with access to electricity, by education level (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of schools with basic handwashing facilities, by education level (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

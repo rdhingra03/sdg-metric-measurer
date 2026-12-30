@@ -1,0 +1,28 @@
+{
+ "indicator_number": "8.a.1",
+ "indicator_name": "Aid for Trade commitments and disbursements",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Total ODA commitments and disbursements in support of Aid for Trade",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "U.S. federal: Aid for Trade commitments and disbursements",
+   "organisation": "Organisation for Economic Co-operation and Development (OECD)",
+   "url": "https://sdmx.oecd.org/dcd-public/rest/data/OECD.DCD.FSD,DSD_CRS@DF_CRS,1.8/USA.DPGC.210%2B220%2B230%2B240%2B250%2B310%2B320%2B331%2B332.100._T._T.C%2BD.Q._T..USD?startPeriod=2002&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+  },
+  {
+   "series": "UN SDG database: Total official flows (commitments) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Total official flows (disbursement) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "The current OECD/UN method uses commitments and gross disbursements in constant 2024 USD. The legacy U.S. archive uses current USD, so archive differences are a price-basis diagnostic and are not validation failures."
+}

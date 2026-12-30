@@ -1,0 +1,13 @@
+{
+ "indicator_number": "14.7.1",
+ "indicator_name": "Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Sustainable fisheries as a proportion of GDP",
+   "organisation": "Official country reported data (UNSD and OECD national accounts). FAO Yearbook of Fishery Statistics and Review of the State of World Marine Fishery Resources.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,28 @@
+{
+ "indicator_number": "9.4.1",
+ "indicator_name": "CO2 emission per unit of value added",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Carbon dioxide emissions from fuel combustion (millions of tonnes)",
+   "organisation": "IEA (2025), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars)",
+   "organisation": "UNIDO National Accounts Database. Available at https://stat.unido.org. IEA (2025), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Carbon dioxide emissions per unit of GDP PPP (kilogrammes of CO2 per constant 2021 United States dollars)",
+   "organisation": "IEA (2025), Greenhouse gas emissions from energy. https://www.iea.org/data-and-statistics",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

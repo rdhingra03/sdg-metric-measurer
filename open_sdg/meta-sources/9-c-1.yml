@@ -1,0 +1,63 @@
+{
+ "indicator_number": "9.c.1",
+ "indicator_name": "Proportion of population covered by a mobile network, by technology",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percentage of the U.S. population covered by at least a 3G mobile network.  Percentage of the U.S. population covered by at least a 2G mobile network.",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 2G mobile network (%)",
+   "organisation": "Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 2G mobile network (%)",
+   "organisation": "Federal Communications Commission (FCC).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 2G mobile network (%)",
+   "organisation": "U.S. Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 3G mobile network (%)",
+   "organisation": "Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 3G mobile network (%)",
+   "organisation": "ITU estimate",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 3G mobile network (%)",
+   "organisation": "U.S. Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 4G mobile network (%)",
+   "organisation": "Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 4G mobile network (%)",
+   "organisation": "ITU estimate.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 4G mobile network (%)",
+   "organisation": "U.S. Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of population covered by at least a 5G mobile network (%)",
+   "organisation": "U.S. Federal Communications Commission",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

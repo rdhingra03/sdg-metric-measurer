@@ -1,0 +1,13 @@
+{
+ "indicator_number": "2.b.1",
+ "indicator_name": "Agricultural export subsidies",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Agricultural export subsidies (millions of current United States dollars)",
+   "organisation": "World Trade Organization",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

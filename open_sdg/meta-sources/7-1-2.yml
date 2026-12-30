@@ -1,0 +1,13 @@
+{
+ "indicator_number": "7.1.2",
+ "indicator_name": "Proportion of population with primary reliance on clean fuels and technology",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of population with primary reliance on clean fuels and technology (%)",
+   "organisation": "Global Health Observatory (GHO), World Health Organisation (WHO).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

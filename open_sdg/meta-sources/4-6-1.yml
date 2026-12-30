@@ -1,0 +1,13 @@
+{
+ "indicator_number": "4.6.1",
+ "indicator_name": "Youth/adult literacy rate",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percentage of 16- to 65-year-olds performing at PIAAC literacy or numeracy level 3 or higher, by sex, age group, and high/low income quartile",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  }
+ ],
+ "data_footnote": ""
+}

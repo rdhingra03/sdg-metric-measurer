@@ -1,0 +1,6 @@
+Year,Series,Units,Policy instruments,Value
+2023,UN SDG database: Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),Number,"Macro policies (e.g. national strategies/action plans, new institutions/entities)",3
+2023,UN SDG database: Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),Number,"Regulatory and legal instruments (e.g. laws, standards, enforcement measures)",2
+2023,UN SDG database: Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),Number,"Voluntary and self-regulation schemes (e.g. sectoral partnerships, codes of conduct, CSR initiatives)",1
+2023,UN SDG database: Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),Number,,1
+2023,"UN SDG database: Number of policies, instruments and mechanism in place for sustainable consumption and production (Number)",Number,,6

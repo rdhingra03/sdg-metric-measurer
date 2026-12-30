@@ -1,0 +1,23 @@
+{
+ "indicator_number": "2.a.1",
+ "indicator_name": "The agriculture orientation index for government expenditures",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Agriculture orientation index for government expenditures",
+   "organisation": "FAO questionnaires combined with secondary sources (IMF. EUROSTAT.ECLAC ) where applicable and /or derived from official country publications (e.g. MoF. Stat Yearbook. Central Bank reports. and UNSD national accounts estimates). FAO imputation for missing values.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Agriculture share of Government Expenditure (%)",
+   "organisation": "FAO questionnaires combined with secondary sources (IMF. EUROSTAT.ECLAC )where applicable and /or derived from official country publications (e.g. MoF. Stat Yearbook. Central Bank reports). FAO imputation for missing values",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Agriculture value added share of GDP (%)",
+   "organisation": "UNSD national account estimates",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

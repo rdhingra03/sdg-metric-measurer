@@ -1,0 +1,23 @@
+{
+ "indicator_number": "3.9.3",
+ "indicator_name": "Mortality rate attributed to unintentional poisoning",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Crude and age-adjusted rates of death due to unintentional poisoning",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "U.S. federal: Mortality rate attributed to unintentional poisoning",
+   "organisation": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+   "url": "https://wonder.cdc.gov/ucd-icd10-expanded.html"
+  },
+  {
+   "series": "UN SDG database: Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",
+   "organisation": "Global Health Estimates 2021: Deaths by Cause, Age, Sex, by Country and by Region, 2000-2021. Geneva, World Health Organization, 2024",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "Current methodology: crude national rate using ICD-10 X40, X43, and X46-X49 (sent to WONDER as four explicit categories). The archived U.S. series is age-adjusted and used broader X40-X49, so archive differences are diagnostic only."
+}

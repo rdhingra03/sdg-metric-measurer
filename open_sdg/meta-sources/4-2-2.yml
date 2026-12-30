@@ -1,0 +1,53 @@
+{
+ "indicator_number": "4.2.2",
+ "indicator_name": "Participation rate in organized learning (one year before the official primary entry age), by sex",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percentage of 5 years olds enrolled in organized learning (prekindergarten, kindergarten, or first or higher grade) by sex, and household income quantile.",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2018/supp/oct18pub.zip"
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2019/supp/oct19pub.zip"
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2020/supp/oct20pub.zip"
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2021/supp/oct21pub.zip"
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2022/supp/oct22pub.zip"
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2023/supp/oct23pub.zip"
+  },
+  {
+   "series": "U.S. federal: Percentage of 5-year-olds enrolled in organized learning",
+   "organisation": "U.S. Census Bureau / National Center for Education Statistics",
+   "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/supp/oct24pub.zip"
+  },
+  {
+   "series": "UN SDG database: Participation rate in organized learning (one year before the official primary entry age), by sex (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "Age five means age at last birthday at the October CPS interview. Age five means age at last birthday at the October CPS interview. Census notes that pandemic-era response and enrollment classification issues may affect the 2020 estimate."
+}

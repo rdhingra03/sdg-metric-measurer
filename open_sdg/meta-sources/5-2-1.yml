@@ -1,0 +1,18 @@
+{
+ "indicator_number": "5.2.1",
+ "indicator_name": "Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",
+   "organisation": "All Surveys and studies that are population-based, representative at the national or sub-national level, conducted between 2000 and 2023 and measured IPV using act-specific questions.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

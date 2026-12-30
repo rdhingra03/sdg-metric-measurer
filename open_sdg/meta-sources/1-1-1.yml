@@ -1,0 +1,13 @@
+{
+ "indicator_number": "1.1.1",
+ "indicator_name": "Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of population below international poverty line (%)",
+   "organisation": "Poverty and Inequality Portal, World Bank",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

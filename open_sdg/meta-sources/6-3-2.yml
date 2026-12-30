@@ -1,0 +1,53 @@
+{
+ "indicator_number": "6.3.2",
+ "indicator_name": "Proportion of bodies of water with good ambient water quality",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: global_indicators.6-3-2-title",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "Former sdg.data.gov: global_indicators.6-3-2-title – Lakes",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "Former sdg.data.gov: global_indicators.6-3-2-title – Rivers",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Proportion of bodies of water with good ambient water quality (%)",
+   "organisation": "U.S. Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of bodies of water with good ambient water quality (%)",
+   "organisation": "United State Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of open water bodies with good ambient water quality (%)",
+   "organisation": "U.S. Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of open water bodies with good ambient water quality (%)",
+   "organisation": "United State Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of river water bodies with good ambient water quality (%)",
+   "organisation": "U.S. Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of river water bodies with good ambient water quality (%)",
+   "organisation": "United State Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

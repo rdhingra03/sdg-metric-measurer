@@ -1,0 +1,13 @@
+{
+ "indicator_number": "11.3.1",
+ "indicator_name": "Ratio of land consumption rate to population growth rate",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Ratio of land consumption rate to population growth rate",
+   "organisation": "UN-Habitat Urban Indicators Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

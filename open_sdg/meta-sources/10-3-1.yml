@@ -1,0 +1,13 @@
+{
+ "indicator_number": "10.3.1",
+ "indicator_name": "Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",
+   "organisation": "National Statistical Office - Survey of Household Economics and Decisionmaking (SHED), 2020",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

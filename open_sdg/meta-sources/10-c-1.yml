@@ -1,0 +1,23 @@
+{
+ "indicator_number": "10.c.1",
+ "indicator_name": "Remittance costs as a proportion of the amount remitted",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%)",
+   "organisation": "World Development Indicators database, World Bank.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%)",
+   "organisation": "Remittance Prices Worldwide database, World Bank.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%)",
+   "organisation": "Remittance Prices Worldwide database, World Bank.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

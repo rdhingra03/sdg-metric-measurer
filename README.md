@@ -27,3 +27,23 @@ secrets are optional: `CENSUS_API_KEY` lets the SDG 4.2.2 pipeline prefer the
 Census Microdata API, and `BLS_API_KEY` raises the BLS request limit. The public
 fallbacks remain available when they are absent. The workflow run is marked
 failed, after deployment, when any source did not refresh.
+
+## All indicators in Open SDG format
+
+`open_sdg/` holds data and metadata for the full UN indicator framework, and
+`metadata/indicator_registry.csv` lists every indicator with the latest year
+available from each source. Indicators without data have no data file.
+
+Fetching and analysis are separate. The first two commands only download and
+save source files under `source_data/`; the third reads saved files only.
+
+```
+python scripts/fetch_sdg_framework.py
+python scripts/fetch_unsd_all.py
+python scripts/build_open_sdg.py
+```
+
+Each value belongs to a series naming its source (U.S. federal pipeline, UN SDG
+database, or the former sdg.data.gov). Series from different sources are not
+spliced. These three commands are not yet part of the weekly workflow, and the
+output has not yet been built with `sdg-build`.

@@ -1,0 +1,33 @@
+{
+ "indicator_number": "3.2.1",
+ "indicator_name": "Under‑5 mortality rate",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Mortality rate (per 1,000) for infants and children younger than 5 years old in the United States",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Infant deaths (number)",
+   "organisation": "UN_IGME",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Infant mortality rate (deaths per 1,000 live births)",
+   "organisation": "UN_IGME",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Under-five deaths (number)",
+   "organisation": "UN_IGME",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Under-five mortality rate, by sex (deaths per 1,000 live births)",
+   "organisation": "UN_IGME",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

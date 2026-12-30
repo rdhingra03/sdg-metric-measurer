@@ -1,0 +1,38 @@
+{
+ "indicator_number": "15.2.1",
+ "indicator_name": "Progress towards sustainable forest management",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Above-ground biomass in forest (tonnes per hectare)",
+   "organisation": "FAO. Global Forest Resources Assessment",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Annual forest area change rate (%)",
+   "organisation": "FAO. Global Forest Resources Assessment",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Forest area certified under an independently verified certification scheme (thousands of hectares)",
+   "organisation": "FSC and PEFC (forest certification organizations)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Forest area certified under an independently verified certification scheme (thousands of hectares)",
+   "organisation": "No data on certified forest area as the FSC and PEFC certifying bodies were established after 1990",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of forest area with a long-term management plan (%)",
+   "organisation": "FAO. Global Forest Resources Assessment",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of forest area within legally established protected areas (%)",
+   "organisation": "FAO. Global Forest Resources Assessment",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

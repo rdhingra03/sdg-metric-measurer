@@ -1,0 +1,18 @@
+{
+ "indicator_number": "14.5.1",
+ "indicator_name": "Coverage of protected areas in relation to marine areas",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percent of U.S waters in an marine protected area",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%)",
+   "organisation": "BirdLife International, IUCN and UNEP-WCMC (2026). Based on spatial overlap between polygons for Key Biodiversity Areas from the World Database of Key Biodiveristy Areas (www.keybiodiversityareas.org) and polygons for protected areas from the World Database on Protected Areas and (where available) for Other Effective area-based Conservation Measures and from the World Database on OECMs (www.protectedplanet.net)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

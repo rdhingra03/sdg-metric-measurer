@@ -1,0 +1,18 @@
+{
+ "indicator_number": "9.5.2",
+ "indicator_name": "Researchers (in full-time equivalent) per million inhabitants",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: global_indicators.9-5-2-title",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Researchers (in full-time equivalent) per million inhabitants (per 1,000,000 population)",
+   "organisation": "UNESCO Institute for Statistics.  Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

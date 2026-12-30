@@ -1,0 +1,63 @@
+{
+ "indicator_number": "16.2.2",
+ "indicator_name": "Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Number of Human Trafficking Offenses Reported to the FBI UCR Program.",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for other purposes, by age and sex (number)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for other purposes, by age and sex (per 100,000 population)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for removal of organ, by age and sex (number)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for removal of organ, by age and sex (per 100,000 population)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for sexual exploitation, by age and sex (number)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking for sexual exploitation, by age and sex (per 100,000 population)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking, by age and sex (number)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Detected victims of human trafficking, by age and sex (per 100,000 population)",
+   "organisation": "GLOTIP Database",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

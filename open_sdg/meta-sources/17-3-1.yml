@@ -1,0 +1,13 @@
+{
+ "indicator_number": "17.3.1",
+ "indicator_name": "Additional financial resources mobilized for developing countries from multiple sources",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Foreign direct investment (FDI) inflows (millions of United States dollars)",
+   "organisation": "UNCTAD",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,23 @@
+{
+ "indicator_number": "3.9.1",
+ "indicator_name": "Mortality rate attributed to household and ambient air pollution",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)",
+   "organisation": "Global Health Observatory (GHO), World Health Organisation (WHO)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",
+   "organisation": "Global Health Observatory (GHO), World Health Organisation (WHO)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)",
+   "organisation": "Global Health Observatory (GHO), World Health Organisation (WHO)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

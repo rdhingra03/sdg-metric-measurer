@@ -1,0 +1,33 @@
+{
+ "indicator_number": "1.a.2",
+ "indicator_name": "Proportion of total government spending on essential services (education, health and social protection)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of total government spending on essential services (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of total government spending on essential services, education (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of total government spending on essential services, education [UIS methodology] (%)",
+   "organisation": "SOURCE: Country's submission to UNESCO OECD Eurostat (UOE) joint data collection Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of total government spending on essential services, health (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of total government spending on essential services, social protection (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

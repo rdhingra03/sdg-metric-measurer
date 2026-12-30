@@ -1,0 +1,33 @@
+{
+ "indicator_number": "12.3.1",
+ "indicator_name": "(a) Food loss index and (b) food waste index",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: global_indicators.12-3-1-title",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Food waste (Tonnes)",
+   "organisation": "Food Waste Index Report 2024",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Food waste (Tonnes)",
+   "organisation": "U.S. Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Food waste per capita (KG)",
+   "organisation": "Food Waste Index Report 2024",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Food waste per capita (KG)",
+   "organisation": "U.S. Environmental Protection Agency",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

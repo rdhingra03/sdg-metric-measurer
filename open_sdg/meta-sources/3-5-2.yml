@@ -1,0 +1,18 @@
+{
+ "indicator_number": "3.5.2",
+ "indicator_name": "Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Percent of persons 12 years of age and older reporting current heavy alcohol consumption.",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Alcohol consumption per capita (aged 15 years and older) within a calendar year (litres of pure alcohol)",
+   "organisation": "WHO Global Information System on Alcohol and Health (GISAH)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

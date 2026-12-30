@@ -1,0 +1,18 @@
+{
+ "indicator_number": "10.b.1",
+ "indicator_name": "Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "U.S. federal: Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",
+   "organisation": "Organisation for Economic Co-operation and Development (OECD)",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC1,1.7/USA._Z.1%2B5%2B1010..1140.USD.V?startPeriod=2000&endPeriod=2025&dimensionAtObservation=AllDimensions&format=csvfilewithlabels"
+  },
+  {
+   "series": "UN SDG database: Total assistance for development, by donor countries (millions of current United States dollars)",
+   "organisation": "The Organisation for Economic Co-operation and Development (OECD).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "This is the current OECD donor-flow implementation: official and private flows on a net-disbursement, current-price basis. The archived 2015 zero is a placeholder and is not validation data."
+}

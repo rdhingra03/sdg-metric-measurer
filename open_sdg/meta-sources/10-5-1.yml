@@ -1,0 +1,38 @@
+{
+ "indicator_number": "10.5.1",
+ "indicator_name": "Financial Soundness Indicators",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Liquid assets to short term liabilities (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Non-performing loans net of provisions to capital (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Non-performing loans to total gross loans (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Regulatory Tier 1 capital to risk-weighted assets (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Regulatory capital to assets (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Return on assets (%)",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

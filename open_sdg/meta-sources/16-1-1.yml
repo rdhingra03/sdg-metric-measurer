@@ -1,0 +1,53 @@
+{
+ "indicator_number": "16.1.1",
+ "indicator_name": "Number of victims of intentional homicide per 100,000 population, by sex and age",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Rate of intentional homicide per 100,000 population, Number of victims of intentional homicide by sex",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide per 100,000 population, by sex (victims per 100,000 population)",
+   "organisation": "Adhoc Collection of National Criminal Justice Data as collected in 2013 by UNODC, referred to as UNODC Special Data Collection",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide per 100,000 population, by sex (victims per 100,000 population)",
+   "organisation": "Data revised by national authorities in response to the Pre-Publication of the Global Study on Homicide 2019",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide per 100,000 population, by sex (victims per 100,000 population)",
+   "organisation": "National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide per 100,000 population, by sex (victims per 100,000 population)",
+   "organisation": "National Police",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide, by sex (number)",
+   "organisation": "Adhoc Collection of National Criminal Justice Data as collected in 2013 by UNODC, referred to as UNODC Special Data Collection",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide, by sex (number)",
+   "organisation": "Data revised by national authorities in response to the Pre-Publication of the Global Study on Homicide 2019",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide, by sex (number)",
+   "organisation": "National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of victims of intentional homicide, by sex (number)",
+   "organisation": "National Police",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,13 @@
+{
+ "indicator_number": "6.4.2",
+ "indicator_name": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%)",
+   "organisation": "Food and Agriculture Organisation of United Nations (FAO)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

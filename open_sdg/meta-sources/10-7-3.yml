@@ -1,0 +1,13 @@
+{
+ "indicator_number": "10.7.3",
+ "indicator_name": "Number of people who died or disappeared in the process of migration towards an international destination",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Total deaths and disappearances recorded during migration (number)",
+   "organisation": "IOM Missing Migrant Project",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

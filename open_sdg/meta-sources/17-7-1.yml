@@ -1,0 +1,28 @@
+{
+ "indicator_number": "17.7.1",
+ "indicator_name": "Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Amount of tracked exported Environmentally Sound Technologies (current United States dollars)",
+   "organisation": "WESR / UN COMTRADE",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Amount of tracked imported Environmentally Sound Technologies (current United States dollars)",
+   "organisation": "WESR / UN COMTRADE",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Amount of tracked re-exported Environmentally Sound Technologies (current United States dollars)",
+   "organisation": "WESR / UN COMTRADE",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Total trade of tracked Environmentally Sound Technologies (current United States dollars)",
+   "organisation": "World Environment Situation Room",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

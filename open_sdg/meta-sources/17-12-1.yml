@@ -1,0 +1,18 @@
+{
+ "indicator_number": "17.12.1",
+ "indicator_name": "Weighted average tariffs faced by developing countries, least developed countries and small island developing States",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Average tariff applied by developed countries, most-favored nation status, by type of product (%)",
+   "organisation": "International Trade Centre (ITC), United Nations Conference on Trade and Development (UNCTAD) and World Trade Organisation (WTO).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Average tariff applied by developed countries, preferential status, by type of product (%)",
+   "organisation": "International Trade Centre (ITC), United Nations Conference on Trade and Development (UNCTAD) and World Trade Organisation (WTO).",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

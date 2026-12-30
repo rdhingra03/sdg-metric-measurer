@@ -1,0 +1,38 @@
+{
+ "indicator_number": "8.5.2",
+ "indicator_name": "Unemployment rate, by sex, age and persons with disabilities",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Unemployment rate by disability status, sex, and age, 2009-16 annual averages",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "U.S. federal: Unemployment rate, by sex, age and persons with disabilities",
+   "organisation": "U.S. Bureau of Labor Statistics",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+  },
+  {
+   "series": "UN SDG database: Unemployment rate, by sex and age - 13th ICLS (%)",
+   "organisation": "LFS - Current Population Survey",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Unemployment rate, by sex and age - 19th ICLS (%)",
+   "organisation": "LFS - Current Population Survey",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Unemployment rate, by sex and disability - 13th ICLS (%)",
+   "organisation": "LFS - Current Population Survey",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Unemployment rate, by sex and disability - 19th ICLS (%)",
+   "organisation": "LFS - Current Population Survey",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "The U.S. Current Population Survey labor-force universe begins at age 16. The global SDG framework generally begins at age 15; this is a U.S. age-coverage qualification, not a calculation error. The U.S. Current Population Survey labor-force universe begins at age 16. The global SDG framework generally begins at age 15; this is a U.S. age-coverage qualification, not a calculation error. BLS 2025 CPS annual estimates are 11-month averages that exclude October because data were not collected during the federal government shutdown; they are not strictly comparable with full-year annual averages."
+}

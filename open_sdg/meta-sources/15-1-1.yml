@@ -1,0 +1,33 @@
+{
+ "indicator_number": "15.1.1",
+ "indicator_name": "Forest area as a proportion of total land area",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Forest area as a percentage of total land area",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Forest area (thousands of hectares)",
+   "organisation": "FAO. Global Forest Resources Assessment",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Forest area as a proportion of total land area (%)",
+   "organisation": "FAO. Global Forest Resources Assessment and FAOSTAT",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Land area (thousands of hectares)",
+   "organisation": "FAO estimate based on FAOSTAT data for the year 2023",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Land area (thousands of hectares)",
+   "organisation": "FAO. FAOSTAT",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

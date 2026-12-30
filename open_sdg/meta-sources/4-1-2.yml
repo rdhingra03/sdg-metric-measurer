@@ -1,0 +1,93 @@
+{
+ "indicator_number": "4.1.2",
+ "indicator_name": "Completion rate (primary education, lower secondary education, upper secondary education)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America ACS 2017 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America ACS 2020 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2015 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2016 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2017 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2020 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2021 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 0 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2022 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 3 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2023 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 3 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey (ACS) 2024 (IPUMS version). The survey collected data on school attendance for age 0-95 and educational attainment for age 3 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America American Community Survey 2010. IPUMS-USA, University of Minnesota. The survey collected data on school attendance and educational attainment for age 3 and above. Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America CPS-ASEC 2013 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America CPS-ASEC 2016 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America CPS-ASEC 2017 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America CPS-ASEC 2018 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America CPS-ASEC 2019 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Completion rate, by sex, location, wealth quintile and education level (%)",
+   "organisation": "United States of America CPS-ASEC 2020 (GEMR). Data extracted on 26 February 2026.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

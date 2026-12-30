@@ -1,0 +1,411 @@
+Year,Series,Units,Age,Education level,Income,Location,Quantile,Sex,Type of skill,Value
+2000,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.99792
+2003,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.9853
+2006,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.97826
+2009,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.92819
+2012,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,1.0179
+2015,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.97887
+2018,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.97885
+2022,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.9595
+2000,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.11341
+2003,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.11587
+2009,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.08996
+2012,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.12727
+2015,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.08633
+2018,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.08784
+2022,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.09153
+2003,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.96377
+2007,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.98052
+2011,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.97643
+2015,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.97829
+2019,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.95855
+2023,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.91282
+2001,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.046
+2006,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.02413
+2011,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.01237
+2016,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.01443
+2021,UN SDG database: Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.01598
+2010,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00758
+2013,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00233
+2015,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00407
+2016,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00334
+2017,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00347
+2018,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00041
+2019,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00788
+2020,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00384
+2021,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00319
+2022,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00273
+2023,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00584
+2024,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,,,1.00265
+2010,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00059
+2013,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,0.9999
+2015,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00058
+2016,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00064
+2017,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.0007
+2018,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,0.99919
+2019,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,0.99698
+2020,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00147
+2021,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00076
+2022,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00048
+2023,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.00053
+2024,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,,,1.0003
+2010,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.04238
+2013,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.03118
+2015,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.02719
+2016,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.02649
+2017,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.01862
+2018,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.02578
+2019,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.01656
+2020,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.01584
+2021,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.02231
+2022,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.02945
+2023,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.02779
+2024,"UN SDG database: Adjusted gender parity index for completion rate, by location, wealth quintile and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,,,1.03334
+2000,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.03153
+2001,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.02437
+2002,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.03597
+2003,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05123
+2004,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05912
+2005,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.0416
+2006,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05652
+2007,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.0555
+2008,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.06269
+2009,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05269
+2010,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05382
+2011,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05678
+2012,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05267
+2013,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05555
+2014,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.04992
+2015,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.04813
+2016,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05615
+2017,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05628
+2018,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.06564
+2019,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.05967
+2020,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.06986
+2021,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.08409
+2022,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.08891
+2023,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.08175
+2024,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 24 years old,,,,,,,1.08222
+2000,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.00976
+2001,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.00483
+2002,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.01219
+2003,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.02624
+2004,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.03998
+2005,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.02335
+2006,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.03212
+2007,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.04169
+2008,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.04339
+2009,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.04108
+2010,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.03935
+2011,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.02392
+2012,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.02658
+2013,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.07807
+2014,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.07432
+2015,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.07055
+2016,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.06728
+2017,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.07191
+2018,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.07742
+2019,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.07916
+2020,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.08874
+2021,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.10802
+2022,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.117
+2023,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.11794
+2024,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,15 to 64 years old,,,,,,,1.11547
+2000,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.27599
+2001,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.26502
+2002,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.23694
+2003,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.20002
+2004,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.28815
+2005,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.27733
+2006,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.22964
+2007,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.35383
+2008,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.27685
+2009,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.29953
+2010,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.25322
+2011,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.20509
+2012,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.22692
+2013,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.27317
+2014,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.27912
+2015,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.27511
+2016,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.24405
+2017,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.26179
+2018,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.23952
+2019,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.2642
+2020,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.26641
+2021,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.28612
+2022,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.29175
+2023,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.31573
+2024,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,25 to 54 years old,,,,,,,1.31775
+2000,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.28879
+2001,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.07022
+2002,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.33769
+2003,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.24471
+2004,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.28434
+2005,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.62427
+2006,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.36456
+2007,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.57041
+2008,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.12424
+2009,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.37454
+2010,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.17449
+2011,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.30943
+2012,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.45993
+2013,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.37226
+2014,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.33921
+2015,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.12547
+2016,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,0.96134
+2017,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,0.73581
+2019,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,0.92645
+2020,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,0.97006
+2021,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.08873
+2022,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.17488
+2023,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,0.98987
+2024,UN SDG database: Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),Ratio,55 to 64 years old,,,,,,,1.34757
+2005,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,0.99067
+2013,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,1.0111
+2014,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,0.98848
+2015,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,0.9825
+2016,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,1.02073
+2017,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,1.00943
+2018,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,1.03804
+2019,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,1.00365
+2020,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,0.97056
+2021,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,0.98249
+2022,"UN SDG database: Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",Ratio,,,,,,,,1.0197
+2013,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2014,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2015,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2016,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2017,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2018,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2019,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2020,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2021,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2022,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2023,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Lower secondary,,,,,,1
+2013,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2014,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2015,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2016,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2017,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2018,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2019,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2020,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2021,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2022,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2023,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Pre-primary,,,,,,1
+2013,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2014,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2015,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2016,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2017,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2018,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2019,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2020,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2021,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2022,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2023,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Primary,,,,,,1
+2013,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2014,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2015,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2016,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2017,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2018,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2019,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2020,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2021,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2022,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2023,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Secondary,,,,,,1
+2013,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2014,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2015,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2016,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2017,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2018,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2019,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2020,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2021,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2022,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2023,"UN SDG database: Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",Ratio,,Upper secondary,,,,,,1
+2000,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.84527
+2003,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.83856
+2006,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.85323
+2009,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.88778
+2012,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.91806
+2015,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.85503
+2018,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.9815
+2022,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.76886
+2000,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.86507
+2003,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.85152
+2009,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.94415
+2012,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.97425
+2015,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.90817
+2018,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.97903
+2022,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.8148
+2003,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.44278
+2007,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.3937
+2015,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.20498
+2019,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.77211
+2001,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.11357
+2006,UN SDG database: Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.04597
+2000,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.67873
+2003,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.75253
+2006,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.78812
+2009,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.87518
+2012,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.82554
+2015,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.78465
+2018,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.86547
+2022,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.76179
+2000,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.72858
+2003,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.76198
+2009,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.90213
+2012,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.90995
+2015,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.84065
+2018,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.92595
+2022,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.84563
+2003,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.342
+2007,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.63683
+2011,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.84988
+2015,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.67823
+2019,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.67333
+2023,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.67495
+2001,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.62938
+2006,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.95123
+2011,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.93228
+2016,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.95137
+2021,UN SDG database: Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.98918
+2000,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.55308
+2003,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.54601
+2006,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.57422
+2009,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.62757
+2012,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.63089
+2015,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.61741
+2018,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.61561
+2022,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.5524
+2000,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.68462
+2003,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.6454
+2009,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.71692
+2012,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.78136
+2015,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.78185
+2018,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.76004
+2022,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.7472
+2003,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.62571
+2007,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.70882
+2011,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.80327
+2015,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.71165
+2019,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.7392
+2023,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,0.6406
+2001,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.88787
+2006,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.94068
+2011,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.96027
+2016,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.95775
+2021,UN SDG database: Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.9179
+2000,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.95765
+2003,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,1.07078
+2006,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,1.03228
+2009,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,1.0137
+2012,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.96344
+2018,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in mathematics,0.86593
+2000,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.94938
+2003,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,1.06191
+2009,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.99964
+2012,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.953
+2018,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Lower secondary,,,,,Skill: Minimum proficiency in reading,0.90326
+2003,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.18727
+2007,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.03727
+2011,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.05368
+2015,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.08532
+2019,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in mathematics,1.23689
+2001,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.05899
+2006,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.9969
+2011,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,0.99724
+2016,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.04279
+2021,UN SDG database: Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),Ratio,,Primary,,,,,Skill: Minimum proficiency in reading,1.13832
+2013,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.98014
+2016,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.98871
+2018,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.9866
+2019,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Lower secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.99424
+2013,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,Both sexes,,0.9939
+2016,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,Both sexes,,0.99178
+2018,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,Both sexes,,0.99646
+2019,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Primary,,All areas,Total (national average) or no breakdown,Both sexes,,1.00484
+2013,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.8788
+2016,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.89816
+2018,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.91276
+2019,"UN SDG database: Adjusted wealth parity index for completion rate, by sex, location and education level",Ratio,,Upper secondary,,All areas,Total (national average) or no breakdown,Both sexes,,0.91994
+2015,"UN SDG database: Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",Ratio,,,,,,,Doing a formal online course,1.098
+2015,"UN SDG database: Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",Ratio,,,,,,,Participating in social networks,1.138
+2015,"UN SDG database: Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",Ratio,,,,,,,"Seeking health information (on injury, disease, nutrition, etc.)",1.22
+2015,"UN SDG database: Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",Ratio,,,,,,,Telephoning over the Internet/VoIP,0.981
+2015,"UN SDG database: Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",Ratio,,,,,,,Using Internet banking,1.015
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,92.390
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,90.980
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,91.533
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,92.377
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,92.576
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,89.798
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,90.260
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,90.714
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,,,90.955
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,95.048
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,92.784
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,94.306
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,95.479
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,96.354
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,94.151
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,92.862
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,91.117
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,high,,,,,92.512
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,86.476
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,88.067
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,89.575
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,89.393
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,91.571
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,84.552
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,91.234
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,91.377
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,low,,,,,88.737
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,94.729
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,91.561
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,91.739
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,89.684
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,92.094
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,90.211
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,89.121
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,91.457
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle,,,,,91.413
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,92.919
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,92.437
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,91.871
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,94.620
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,91.141
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,88.854
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,88.574
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,91.344
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle high,,,,,88.191
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,91.646
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,89.098
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,89.559
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,91.404
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,90.569
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,90.220
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,89.202
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,87.880
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,middle low,,,,,92.879
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,93.731
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,90.782
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,92.687
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,92.949
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,92.533
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,90.210
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,89.862
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,89.852
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,female,,91.961
+2007,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,91.097
+2008,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,91.168
+2009,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,90.435
+2010,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,91.833
+2011,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,92.616
+2012,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,89.392
+2013,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,90.622
+2014,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,91.555
+2015,"Former sdg.data.gov: Data are based on indicators 4-1-1, 4-2-1, 4-2-2, 4-3-1, 4-4-1, 4-6-1, 4-7-1.  Description of indicators are contained in meta data for those indicators.",,,,,,,male,,90.002

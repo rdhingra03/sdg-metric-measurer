@@ -1,0 +1,38 @@
+{
+ "indicator_number": "8.8.1",
+ "indicator_name": "Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Incidence rate of nonfatal cases of injuries and illnesses involving days away from work by sex, Incidence rate of fatal occupational injuries by sex – Incidence rate of fatal occupational injuries",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "Former sdg.data.gov: Incidence rate of nonfatal cases of injuries and illnesses involving days away from work by sex, Incidence rate of fatal occupational injuries by sex – Incidence rate of nonfatal cases of injuries and illnesses involving days away from work",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",
+   "organisation": "ADM - Census of Fatal Occupational Injuries",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",
+   "organisation": "EC - Labour-related Establishment Survey",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",
+   "organisation": "ADM - Census of Fatal Occupational Injuries",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",
+   "organisation": "ES - Survey of Occupational Injuries and Illnesses",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

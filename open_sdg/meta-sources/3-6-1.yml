@@ -1,0 +1,28 @@
+{
+ "indicator_number": "3.6.1",
+ "indicator_name": "Death rate due to road traffic injuries",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Death rate due to road traffic injuries",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "U.S. federal: Death rate due to road traffic injuries",
+   "organisation": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+   "url": "https://wonder.cdc.gov/ucd-icd10-expanded.html"
+  },
+  {
+   "series": "UN SDG database: Death rate due to road traffic injuries, by sex (per 100,000 population)",
+   "organisation": "Global Status Report on Road Safety 2023 ( Data come from different sources police data, Ministry of health and Ministry of transport, studies and Survey)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of deaths rate due to road traffic injuries",
+   "organisation": "Global Status Report on Road Safety 2023 ( Data come from different sources police data, Ministry of health and Ministry of transport, studies and Survey)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": "Current methodology: crude national rate using the current UN four-character road-traffic ICD-10 selection. UN-listed X59.4 is not a valid selectable code in CDC WONDER D158 and contributes no U.S. records. The archived U.S. series is age-adjusted, so archive differences are diagnostic only."
+}

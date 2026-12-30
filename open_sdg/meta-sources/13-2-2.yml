@@ -1,0 +1,18 @@
+{
+ "indicator_number": "13.2.2",
+ "indicator_name": "Total greenhouse gas emissions per year",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent)",
+   "organisation": "UNFCCC",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent)",
+   "organisation": "UNFCCC",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

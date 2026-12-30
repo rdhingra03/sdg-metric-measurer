@@ -1,0 +1,13 @@
+{
+ "indicator_number": "10.2.1",
+ "indicator_name": "Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of people living below 50 percent of median income (%)",
+   "organisation": "World Bank's Poverty and Inequality Platform",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

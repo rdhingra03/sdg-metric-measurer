@@ -1,0 +1,13 @@
+{
+ "indicator_number": "4.b.1",
+ "indicator_name": "Volume of official development assistance flows for scholarships",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: USAID assistance for education development assistance",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  }
+ ],
+ "data_footnote": ""
+}

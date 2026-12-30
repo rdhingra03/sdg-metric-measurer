@@ -1,0 +1,33 @@
+{
+ "indicator_number": "9.2.1",
+ "indicator_name": "Manufacturing value added as a proportion of GDP and per capita",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Manufacturing value added as a percentage of GDP and per capita – pct_GDP",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "Former sdg.data.gov: Manufacturing value added as a percentage of GDP and per capita – per_capita",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Manufacturing value added (constant 2020 United States dollars) as a proportion of GDP (%)",
+   "organisation": "UNIDO National Accounts Database. \n                        Available at https://stat.unido.org",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Manufacturing value added (current United States dollars) as a proportion of GDP (%)",
+   "organisation": "UNIDO National Accounts Database. \n                        Available at https://stat.unido.org",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Manufacturing value added per capita (constant 2020 United States dollars)",
+   "organisation": "UNIDO National Accounts Database. \n                        Available at https://stat.unido.org",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

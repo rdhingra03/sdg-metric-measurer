@@ -1,0 +1,28 @@
+{
+ "indicator_number": "17.15.1",
+ "indicator_name": "Extent of use of country-owned results frameworks and planning tools by providers of development cooperation",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by provider (%)",
+   "organisation": "OECD and UNDP.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%)",
+   "organisation": "OECD and UNDP.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of results indicators drawn from country-led results frameworks - data by provider (%)",
+   "organisation": "OECD and UNDP.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of results indicators which will be monitored using government sources and monitoring systems - data by provider (%)",
+   "organisation": "OECD and UNDP.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

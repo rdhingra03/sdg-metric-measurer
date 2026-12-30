@@ -1,0 +1,13 @@
+{
+ "indicator_number": "2.c.1",
+ "indicator_name": "Indicator of food price anomalies",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",
+   "organisation": "FAOSTAT Data/ Consumer Price Indices: http://www.fao.org/faostat/en/#data/CP.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

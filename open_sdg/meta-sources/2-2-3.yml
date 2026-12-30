@@ -1,0 +1,23 @@
+{
+ "indicator_number": "2.2.3",
+ "indicator_name": "Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of women aged 15-49 years with anaemia (%)",
+   "organisation": "WHO Global Health Observatory (https://www.who.int/data/gho/)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of women aged 15-49 years with anaemia, non-pregnant (%)",
+   "organisation": "WHO Global Health Observatory (https://www.who.int/data/gho/)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Proportion of women aged 15-49 years with anaemia, pregnant (%)",
+   "organisation": "WHO Global Health Observatory (https://www.who.int/data/gho/)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

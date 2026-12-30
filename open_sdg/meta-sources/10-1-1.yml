@@ -1,0 +1,18 @@
+{
+ "indicator_number": "10.1.1",
+ "indicator_name": "Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Growth rate of income per capita for the total population.",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Growth rates of household expenditure or income per capita (%)",
+   "organisation": "World Bank",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

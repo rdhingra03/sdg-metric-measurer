@@ -1,0 +1,13 @@
+{
+ "indicator_number": "14.3.1",
+ "indicator_name": "Average marine acidity (pH) measured at agreed suite of representative sampling stations",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Average marine acidity (pH) measured at agreed suite of representative sampling stations",
+   "organisation": "Intergovernmental Oceanographic Commission (IOC) of UNESCO",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

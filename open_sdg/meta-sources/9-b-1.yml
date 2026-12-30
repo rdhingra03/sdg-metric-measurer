@@ -1,0 +1,13 @@
+{
+ "indicator_number": "9.b.1",
+ "indicator_name": "Proportion of medium and high-tech industry value added in total value added",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Proportion of medium and high-tech manufacturing value added in total value added (%)",
+   "organisation": "UNIDO INDSTAT Database. Available at https://stat.unido.org",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

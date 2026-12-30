@@ -1,0 +1,13 @@
+{
+ "indicator_number": "3.3.5",
+ "indicator_name": "Number of people requiring interventions against neglected tropical diseases",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Number of people requiring interventions against neglected tropical diseases (number)",
+   "organisation": "WHO Global Health Observatory",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

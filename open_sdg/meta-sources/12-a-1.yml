@@ -1,0 +1,13 @@
+{
+ "indicator_number": "12.a.1",
+ "indicator_name": "Installed renewable energy-generating capacity in developing and developed countries (in watts per capita)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Installed renewable electricity-generating capacity (watts per capita)",
+   "organisation": "Renewable electricity generating capacity from IRENA's electricity capacity database. Population data from the United Nations World Population Prospects.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

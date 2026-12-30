@@ -1,0 +1,13 @@
+{
+ "indicator_number": "17.4.1",
+ "indicator_name": "Debt service as a proportion of exports of goods, services and primary income",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Net U.S. acquisition of debt securities (outflow) as a percentage of exports (goods and services)",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  }
+ ],
+ "data_footnote": ""
+}

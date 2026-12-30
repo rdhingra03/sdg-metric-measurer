@@ -1,0 +1,13 @@
+{
+ "indicator_number": "16.5.2",
+ "indicator_name": "Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Bribery incidence (% of firms experiencing at least one bribe payment request)",
+   "organisation": "WDI",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

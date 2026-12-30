@@ -1,0 +1,43 @@
+{
+ "indicator_number": "1.5.2",
+ "indicator_name": "Direct economic loss attributed to disasters in relation to global gross domestic product (GDP)",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Disaster losses as a percentage of GDP",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Direct agriculture loss attributed to disasters (current United States dollars)",
+   "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Direct economic loss attributed to disasters (current United States dollars)",
+   "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Direct economic loss attributed to disasters relative to GDP (%)",
+   "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Direct economic loss in the housing sector attributed to disasters (current United States dollars)",
+   "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars)",
+   "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars)",
+   "organisation": "United Nations Office for Disaster Risk Reduction (2026)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

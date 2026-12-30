@@ -1,0 +1,13 @@
+{
+ "indicator_number": "3.1.1",
+ "indicator_name": "Maternal mortality ratio",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Maternal mortality ratio",
+   "organisation": "MMEIG estimates available at https://www.who.int/publications/i/item/9789240108462",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

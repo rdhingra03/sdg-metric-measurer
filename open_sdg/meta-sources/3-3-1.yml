@@ -1,0 +1,13 @@
+{
+ "indicator_number": "3.3.1",
+ "indicator_name": "Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Number of new HIV diagnoses of HIV infection per 100,000 population by year of diagnosis, sex, age, race and ethnicity, from 2008-2015",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,23 @@
+{
+ "indicator_number": "12.1.1",
+ "indicator_name": "Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO)",
+   "organisation": "US Environmental Protection Authority (EPA)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO)",
+   "organisation": "US Environmental Protection Authority (EPA)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of policies, instruments and mechanism in place for sustainable consumption and production (Number)",
+   "organisation": "US Environmental Protection Authority (EPA)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

@@ -1,0 +1,13 @@
+{
+ "indicator_number": "15.4.1",
+ "indicator_name": "Coverage by protected areas of important sites for mountain biodiversity",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Average proportion of Mountain Key Biodiversity Areas (KBAs) covered by protected areas (%)",
+   "organisation": "BirdLife International, IUCN and UNEP-WCMC (2026). Based on spatial overlap between polygons for Key Biodiversity Areas from the World Database of Key Biodiveristy Areas (www.keybiodiversityareas.org) and polygons for protected areas from the World Database on Protected Areas and (where available) for Other Effective area-based Conservation Measures and from the World Database on OECMs (www.protectedplanet.net)",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

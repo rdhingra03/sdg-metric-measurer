@@ -1,0 +1,23 @@
+{
+ "indicator_number": "8.10.1",
+ "indicator_name": "(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "Former sdg.data.gov: Number of commercial banking establishments",
+   "organisation": "Former sdg.data.gov",
+   "url": ""
+  },
+  {
+   "series": "UN SDG database: Number of automated teller machines (ATMs) per 100,000 adults",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  },
+  {
+   "series": "UN SDG database: Number of commercial bank branches per 100,000 adults",
+   "organisation": "IMF",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}

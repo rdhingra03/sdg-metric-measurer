@@ -1,0 +1,13 @@
+{
+ "indicator_number": "15.5.1",
+ "indicator_name": "Red List Index",
+ "reporting_status": "complete",
+ "data_sources": [
+  {
+   "series": "UN SDG database: Red List Index",
+   "organisation": "BirdLife International and IUCN (2020), based on global estimates of the extinction risk (IUCN Red List categories) of all mammals, birds, amphibians, corals and cycads, derived from local and national data, disaggregated to the national scale and weighted by the proportion of each species's distribution in the country or region.",
+   "url": "https://unstats.un.org/sdgs/dataportal"
+  }
+ ],
+ "data_footnote": ""
+}
