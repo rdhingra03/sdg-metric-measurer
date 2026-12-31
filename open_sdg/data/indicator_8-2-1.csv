@@ -25,32 +25,58 @@ Year,Series,Units,Age,Value
 2023,"U.S. federal: Bureau of Labor Statistics, business sector labor productivity, annual change",percent,,1.4
 2024,"U.S. federal: Bureau of Labor Statistics, business sector labor productivity, annual change",percent,,2.4
 2025,"U.S. federal: Bureau of Labor Statistics, business sector labor productivity, annual change",percent,,2.5
-2000,Alternative (World Bank): growth of GDP per person employed,percent,,2.379118
-2001,Alternative (World Bank): growth of GDP per person employed,percent,,1.002689
-2002,Alternative (World Bank): growth of GDP per person employed,percent,,2.127518
-2003,Alternative (World Bank): growth of GDP per person employed,percent,,2.505118
-2004,Alternative (World Bank): growth of GDP per person employed,percent,,2.504605
-2005,Alternative (World Bank): growth of GDP per person employed,percent,,1.718362
-2006,Alternative (World Bank): growth of GDP per person employed,percent,,0.873763
-2007,Alternative (World Bank): growth of GDP per person employed,percent,,1.141713
-2008,Alternative (World Bank): growth of GDP per person employed,percent,,0.270521
-2009,Alternative (World Bank): growth of GDP per person employed,percent,,1.096054
-2010,Alternative (World Bank): growth of GDP per person employed,percent,,3.143207
-2011,Alternative (World Bank): growth of GDP per person employed,percent,,0.667502
-2012,Alternative (World Bank): growth of GDP per person employed,percent,,0.585377
-2013,Alternative (World Bank): growth of GDP per person employed,percent,,1.06744
-2014,Alternative (World Bank): growth of GDP per person employed,percent,,0.73701
-2015,Alternative (World Bank): growth of GDP per person employed,percent,,1.318525
-2016,Alternative (World Bank): growth of GDP per person employed,percent,,0.167583
-2017,Alternative (World Bank): growth of GDP per person employed,percent,,0.853824
-2018,Alternative (World Bank): growth of GDP per person employed,percent,,1.613435
-2019,Alternative (World Bank): growth of GDP per person employed,percent,,1.177554
-2020,Alternative (World Bank): growth of GDP per person employed,percent,,4.041132
-2021,Alternative (World Bank): growth of GDP per person employed,percent,,2.737723
-2022,Alternative (World Bank): growth of GDP per person employed,percent,,-0.650726
-2023,Alternative (World Bank): growth of GDP per person employed,percent,,1.254028
-2024,Alternative (World Bank): growth of GDP per person employed,percent,,2.082518
-2025,Alternative (World Bank): growth of GDP per person employed,percent,,1.957755
+2000,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.532
+2001,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,1.004
+2002,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.072
+2003,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.382
+2004,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.44
+2005,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,1.644
+2006,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.824
+2007,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,1.054
+2008,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.186
+2009,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.976
+2010,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,3.002
+2011,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.487
+2012,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.428
+2013,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.882
+2014,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.598
+2015,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,1.188
+2016,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.021
+2017,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.63
+2018,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,1.341
+2019,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,0.878
+2020,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,3.961
+2021,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.791
+2022,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,-0.577
+2023,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,1.498
+2024,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.644
+2025,"Alternative source: International Labour Organization, growth of output per worker (modelled)",percent,,2.341
+2000,Alternative source: growth of GDP per person employed,percent,,2.379118
+2001,Alternative source: growth of GDP per person employed,percent,,1.002689
+2002,Alternative source: growth of GDP per person employed,percent,,2.127518
+2003,Alternative source: growth of GDP per person employed,percent,,2.505118
+2004,Alternative source: growth of GDP per person employed,percent,,2.504605
+2005,Alternative source: growth of GDP per person employed,percent,,1.718362
+2006,Alternative source: growth of GDP per person employed,percent,,0.873763
+2007,Alternative source: growth of GDP per person employed,percent,,1.141713
+2008,Alternative source: growth of GDP per person employed,percent,,0.270521
+2009,Alternative source: growth of GDP per person employed,percent,,1.096054
+2010,Alternative source: growth of GDP per person employed,percent,,3.143207
+2011,Alternative source: growth of GDP per person employed,percent,,0.667502
+2012,Alternative source: growth of GDP per person employed,percent,,0.585377
+2013,Alternative source: growth of GDP per person employed,percent,,1.06744
+2014,Alternative source: growth of GDP per person employed,percent,,0.73701
+2015,Alternative source: growth of GDP per person employed,percent,,1.318525
+2016,Alternative source: growth of GDP per person employed,percent,,0.167583
+2017,Alternative source: growth of GDP per person employed,percent,,0.853824
+2018,Alternative source: growth of GDP per person employed,percent,,1.613435
+2019,Alternative source: growth of GDP per person employed,percent,,1.177554
+2020,Alternative source: growth of GDP per person employed,percent,,4.041132
+2021,Alternative source: growth of GDP per person employed,percent,,2.737723
+2022,Alternative source: growth of GDP per person employed,percent,,-0.650726
+2023,Alternative source: growth of GDP per person employed,percent,,1.254028
+2024,Alternative source: growth of GDP per person employed,percent,,2.082518
+2025,Alternative source: growth of GDP per person employed,percent,,1.957755
 2000,Former sdg.data.gov: Annual growth rate of business sector output per job,Percent,,2.8
 2001,Former sdg.data.gov: Annual growth rate of business sector output per job,Percent,,1.4
 2002,Former sdg.data.gov: Annual growth rate of business sector output per job,Percent,,3.9

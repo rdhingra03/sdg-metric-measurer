@@ -9,6 +9,17 @@ Year,Series,Units,Age,Sex,Value
 2013,Former sdg.data.gov: Percent of children under 5 years with weight-for-height/length <2 standard deviations below (wasting) or >2 standard deviations above (overweight) the median weight-for-length/height,,,,0.3
 2015,Former sdg.data.gov: Percent of children under 5 years with weight-for-height/length <2 standard deviations below (wasting) or >2 standard deviations above (overweight) the median weight-for-length/height,,,,0.4
 2017,Former sdg.data.gov: Percent of children under 5 years with weight-for-height/length <2 standard deviations below (wasting) or >2 standard deviations above (overweight) the median weight-for-length/height,,,,0.1
+2000,"Alternative source: World Bank, wasting in children under 5",percent,,,0.5
+2002,"Alternative source: World Bank, wasting in children under 5",percent,,,0.3
+2004,"Alternative source: World Bank, wasting in children under 5",percent,,,0.7
+2006,"Alternative source: World Bank, wasting in children under 5",percent,,,0.9
+2008,"Alternative source: World Bank, wasting in children under 5",percent,,,0.6
+2010,"Alternative source: World Bank, wasting in children under 5",percent,,,0.1
+2012,"Alternative source: World Bank, wasting in children under 5",percent,,,0.3
+2014,"Alternative source: World Bank, wasting in children under 5",percent,,,0.3
+2016,"Alternative source: World Bank, wasting in children under 5",percent,,,0.4
+2018,"Alternative source: World Bank, wasting in children under 5",percent,,,0.1
+2022,"Alternative source: World Bank, wasting in children under 5",percent,,,0.1
 2000,UN SDG database: Children moderately or severely overweight (thousands),Thousands,under 5 years old,Both sexes,1460.9
 2001,UN SDG database: Children moderately or severely overweight (thousands),Thousands,under 5 years old,Both sexes,1486.9
 2002,UN SDG database: Children moderately or severely overweight (thousands),Thousands,under 5 years old,Both sexes,1513.3

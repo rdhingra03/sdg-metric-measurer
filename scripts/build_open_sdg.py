@@ -17,6 +17,7 @@ import re
 import shutil
 import sys
 from collections import Counter, defaultdict
+from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
@@ -25,13 +26,13 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from sdg_pipeline import connectors, tables  # noqa: E402
+from sdg_pipeline import connectors, series, tables  # noqa: E402
 from sdg_pipeline.metadata import load_us_metadata  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 BASELINE = ROOT / "baseline" / "sdg-data-usa"
 FEDERAL, UN, ARCHIVE = "U.S. federal", "UN SDG database", "Former sdg.data.gov"
-ALTERNATIVE = "Alternative (World Bank)"
+ALTERNATIVE = "Alternative source"
 KINDS = (FEDERAL, ALTERNATIVE, ARCHIVE, UN)
 NAMES = {FEDERAL: "primary", ALTERNATIVE: "alternative", ARCHIVE: "historic", UN: "UN reference"}
 
@@ -240,6 +241,34 @@ def connector_rows(indicator_id: str, specs: list, sources: list) -> tuple[list,
     return rows, results
 
 
+def series_rows(indicator_id: str, specs: list, sources: list, results: dict) -> list:
+    """Return rows for the extra series of one indicator.
+
+    They sit beside the original data. One leads only where there is no
+    original data, or where it is the documented U.S. source.
+    """
+
+    rows = []
+    has_history = bool(archived_values(indicator_id, {}))
+    for spec in (s for s in specs if s["indicator"] == indicator_id):
+        kind = FEDERAL if spec["role"] == "primary" else ALTERNATIVE
+        try:
+            records = series.rows(spec, ROOT / "source_data")
+        except (OSError, KeyError, ValueError):
+            continue
+        if not records:
+            continue
+        label = f"{kind}: {spec['label']}"
+        rows += [
+            row(r["year"], label, r["value"], spec["unit"], r["dimensions"]) for r in records
+        ]
+        sources.append((label, spec["label"], series.PAGES[spec["kind"]]))
+        usable = kind == FEDERAL or not has_history
+        note = "added series" if usable else "added series, not compared with the original"
+        results.setdefault(kind, {"usable": usable, "note": note})
+    return rows
+
+
 def comparable(agree: int, overlap: int) -> bool:
     return overlap >= 3 and agree >= 0.8 * overlap
 
@@ -338,6 +367,44 @@ def source_fields(rows: list, sources: list, selected: str) -> dict:
     return fields
 
 
+# Status statements in the former site's text that are no longer true or dated.
+OUTDATED = re.compile(
+    r"[^.\n]*(?:subgroup has not (?:yet )?identifi?e?d a data source"
+    r"|were last published in \d{4}; a release date"
+    r"|Annual data for \d{4} will be available)[^.\n]*\.?\s*",
+    re.IGNORECASE,
+)
+
+
+def current_text(upstream: dict) -> dict:
+    """Drop dated status sentences from the former site's metadata."""
+
+    cleaned = {}
+    for key, value in upstream.items():
+        if isinstance(value, str) and OUTDATED.search(value):
+            value = OUTDATED.sub("", value).strip()
+            if not value:
+                continue
+        cleaned[key] = value
+    return cleaned
+
+
+def currency_note(rows: list, selected: str) -> str:
+    """Say which source is listed first and how recent it is."""
+
+    mine = [r for r in rows if kind_of(r) == selected]
+    if not mine:
+        return ""
+    newest = max(r["Year"] for r in rows)
+    note = f"Shown first: {selected}, through {max(r['Year'] for r in mine)}."
+    if newest > max(r["Year"] for r in mine):
+        note += f" Another series on this page runs to {newest}."
+    return note + (
+        " Descriptive text was carried over from the former sdg.data.gov"
+        " and may be out of date."
+    )
+
+
 def write_metadata(output: Path, record: dict, rows: list, sources: list,
                    warnings: set, selected: str) -> None:
     """Write one Open SDG metadata file and one indicator-config file."""
@@ -351,7 +418,7 @@ def write_metadata(output: Path, record: dict, rows: list, sources: list,
     common = {"indicator_number": indicator_id, "indicator_name": record["name"],
               "reporting_status": status}
 
-    meta = {k: v for k, v in upstream.items() if not k.startswith("source_")}
+    meta = {k: v for k, v in current_text(upstream).items() if not k.startswith("source_")}
     meta.update(common)
     meta.update({"sdg_goal": str(record["goal"]), "target_id": str(record["target"]),
                  "published": True})
@@ -364,7 +431,7 @@ def write_metadata(output: Path, record: dict, rows: list, sources: list,
         "graph_title": config.get("indicator_available") or record["name"],
         "graph_type": config.get("graph_type") or "line",
         "data_non_statistical": False,
-        "data_footnote": " ".join(sorted(warnings)),
+        "data_footnote": " ".join([*sorted(warnings), currency_note(rows, selected)]).strip(),
     })
     write_json(output / "indicator-config" / f"{stem}.yml", config)
 
@@ -386,6 +453,7 @@ def build(output: Path) -> list:
     copy_site_config(output)
     coverage, skipped, statuses = [], Counter(), []
     specs = json.loads((ROOT / "metadata" / "connectors.json").read_text(encoding="utf-8"))
+    series_specs = json.loads((ROOT / "metadata" / "series_sources.json").read_text(encoding="utf-8"))
     for record in framework:
         indicator_id = record["indicator_id"]
         stem = indicator_id.replace(".", "-")
@@ -394,6 +462,7 @@ def build(output: Path) -> list:
         rows = (
             federal_rows(indicator_id, sources, warnings)
             + extra
+            + series_rows(indicator_id, series_specs, sources, results)
             + un_rows(indicator_id, sources, skipped)
             + archive_rows(indicator_id, sources, skipped)
         )
@@ -415,7 +484,9 @@ def build(output: Path) -> list:
                     "note", "project pipeline" if latest[FEDERAL] else "not connected"
                 ),
                 "alternative_result": results.get(ALTERNATIVE, {}).get("note", "not connected"),
-                "needs_review": "yes" if any(not r["usable"] for r in results.values()) else "",
+                "needs_review": "yes" if any(
+                    not r["usable"] and not r["note"].startswith("added series") for r in results.values()
+                ) else "",
             }
         )
         write_metadata(output, record, rows, sources, warnings, selected)
@@ -443,8 +514,22 @@ def build(output: Path) -> list:
     return coverage
 
 
+def write_gaps(coverage: list, path: Path) -> None:
+    """List indicators with no data, or none newer than three years ago."""
+
+    cutoff = date.today().year - 2
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(["indicator_id", "name", "latest_year"])
+        for item in coverage:
+            years = [v for k, v in item.items() if k.startswith("latest_year_") and v != ""]
+            if not years or max(years) < cutoff:
+                writer.writerow([item["indicator_id"], item["name"], max(years, default="")])
+
+
 def main() -> None:
     coverage = build(ROOT / "open_sdg")
+    write_gaps(coverage, ROOT / "metadata" / "data_gaps.csv")
     have = [c for c in coverage if c["observations"]]
     columns = [k for k in coverage[0] if k.startswith("latest_year_")]
     newest = [max(c[k] for k in columns if c[k] != "") for c in have]

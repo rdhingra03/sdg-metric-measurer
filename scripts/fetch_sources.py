@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from sdg_pipeline import connectors, tables  # noqa: E402
+from sdg_pipeline import connectors, series, tables  # noqa: E402
 
 
 def main() -> None:
@@ -57,6 +57,9 @@ def main() -> None:
         jobs["msti"] = lambda: tables.fetch_msti(target)
     if codes("acs"):
         jobs["acs"] = lambda: tables.fetch_acs(target)
+    for spec in json.loads((ROOT / "metadata" / "series_sources.json").read_text(encoding="utf-8")):
+        name = f"{spec['kind']}:{spec['code']}"
+        jobs.setdefault(name, lambda s=spec: series.fetch(s, target))
     status = {}
     for name, job in jobs.items():
         try:

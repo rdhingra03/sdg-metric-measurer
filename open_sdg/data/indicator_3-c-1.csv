@@ -20,6 +20,13 @@ Year,Series,Units,Sex,Status,Type of occupation,Value
 2014,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.058692532
 2015,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.122013423
 2016,Former sdg.data.gov: Number of health workers per 1000 population and by metropolitan status,,,healthworker_dist_nonmetro,,2.190640186
+2000,"Alternative source: World Bank, physicians","per 1,000 population",,,,2.596
+2004,"Alternative source: World Bank, physicians","per 1,000 population",,,,2.711
+2018,"Alternative source: World Bank, physicians","per 1,000 population",,,,2.548
+2019,"Alternative source: World Bank, physicians","per 1,000 population",,,,3.482
+2020,"Alternative source: World Bank, physicians","per 1,000 population",,,,3.518
+2021,"Alternative source: World Bank, physicians","per 1,000 population",,,,3.575
+2022,"Alternative source: World Bank, physicians","per 1,000 population",,,,3.681
 2000,"UN SDG database: Health worker density, by type of occupation (per 10,000 population)","Per 10,000 population",,,Dentists,4.77
 2001,"UN SDG database: Health worker density, by type of occupation (per 10,000 population)","Per 10,000 population",,,Dentists,5.75
 2002,"UN SDG database: Health worker density, by type of occupation (per 10,000 population)","Per 10,000 population",,,Dentists,5.77

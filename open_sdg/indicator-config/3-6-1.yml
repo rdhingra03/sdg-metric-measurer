@@ -2,7 +2,7 @@
  "composite_breakdown_label": "",
  "computation_units": "",
  "copyright": "",
- "data_footnote": "Current methodology: crude national rate using the current UN four-character road-traffic ICD-10 selection. UN-listed X59.4 is not a valid selectable code in CDC WONDER D158 and contributes no U.S. records. The archived U.S. series is age-adjusted, so archive differences are diagnostic only.",
+ "data_footnote": "Current methodology: crude national rate using the current UN four-character road-traffic ICD-10 selection. UN-listed X59.4 is not a valid selectable code in CDC WONDER D158 and contributes no U.S. records. The archived U.S. series is age-adjusted, so archive differences are diagnostic only. Shown first: U.S. federal, through 2025. Descriptive text was carried over from the former sdg.data.gov and may be out of date.",
  "data_non_statistical": false,
  "data_notice_class": "",
  "data_notice_heading": "",

@@ -1,4 +1,104 @@
 Year,Series,Units,Freight-mode,Mode of transportation,Passenger-mode,Value
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,,,,19809.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,,,,20283.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,,,,20174.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,,,,19303.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,,,,19611.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Air and truck-air,,,6.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Air and truck-air,,,7.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Air and truck-air,,,7.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Air and truck-air,,,6.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Air and truck-air,,,8.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Highway,,,12810.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Highway,,,12883.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Highway,,,12843.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Highway,,,12595.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Highway,,,12641.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Multiple modes,,,689.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Multiple modes,,,727.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Multiple modes,,,704.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Multiple modes,,,684.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Multiple modes,,,624.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Other,,,311.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Other,,,289.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Other,,,237.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Other,,,208.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Other,,,86.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Pipeline,,,3451.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Pipeline,,,3699.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Pipeline,,,3753.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Pipeline,,,3523.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Pipeline,,,3901.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Rail,,,1624.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Rail,,,1649.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Rail,,,1568.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Rail,,,1428.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Rail,,,1567.0
+2017,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Water,,,918.0
+2018,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Water,,,1030.0
+2019,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Water,,,1063.0
+2020,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Water,,,858.0
+2022,"U.S. federal: Bureau of Transportation Statistics, freight shipment weight by mode",millions of tons,Water,,,784.0
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Amtrak,9517.7
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Amtrak,10331.6
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Amtrak,10332.0
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Amtrak,5552.6
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Bus,490872.5
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Bus,469790.1
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Bus,613443.3
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Bus,515314.5
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Commuter rail,17910.4
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Commuter rail,17338.7
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Commuter rail,20449.9
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Commuter rail,9689.7
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Heavy rail,27045.0
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Heavy rail,26404.4
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Heavy rail,27947.9
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Heavy rail,14399.3
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light rail,3534.1
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light rail,3496.7
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light rail,4334.0
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light rail,2951.8
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light-duty vehicle,7089575.5
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light-duty vehicle,7131729.7
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light-duty vehicle,7876749.1
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Light-duty vehicle,6927096.2
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Motorcycle,38885.0
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Motorcycle,34573.1
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Motorcycle,36767.1
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Motorcycle,34178.1
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Truck,463985.1
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Truck,461120.9
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Truck,482883.7
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,Truck,486248.3
+2009,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,"U.S. air carrier, domestic",870162.6
+2010,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,"U.S. air carrier, domestic",892720.0
+2019,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,"U.S. air carrier, domestic",1213933.0
+2020,"U.S. federal: Bureau of Transportation Statistics, passenger travel by mode",millions of passenger-kilometres,,,"U.S. air carrier, domestic",489648.0
+2000,"Alternative source: World Bank, air passengers carried",passengers,,,,665327414
+2001,"Alternative source: World Bank, air passengers carried",passengers,,,,622187846
+2002,"Alternative source: World Bank, air passengers carried",passengers,,,,598410415
+2003,"Alternative source: World Bank, air passengers carried",passengers,,,,588997110
+2004,"Alternative source: World Bank, air passengers carried",passengers,,,,678110608
+2005,"Alternative source: World Bank, air passengers carried",passengers,,,,720547738
+2006,"Alternative source: World Bank, air passengers carried",passengers,,,,725530965
+2007,"Alternative source: World Bank, air passengers carried",passengers,,,,744302310
+2008,"Alternative source: World Bank, air passengers carried",passengers,,,,701779551
+2009,"Alternative source: World Bank, air passengers carried",passengers,,,,679423408
+2010,"Alternative source: World Bank, air passengers carried",passengers,,,,720497000
+2011,"Alternative source: World Bank, air passengers carried",passengers,,,,730796000
+2012,"Alternative source: World Bank, air passengers carried",passengers,,,,736699000
+2013,"Alternative source: World Bank, air passengers carried",passengers,,,,743171000
+2014,"Alternative source: World Bank, air passengers carried",passengers,,,,762710000
+2015,"Alternative source: World Bank, air passengers carried",passengers,,,,798222000
+2016,"Alternative source: World Bank, air passengers carried",passengers,,,,824039000
+2017,"Alternative source: World Bank, air passengers carried",passengers,,,,849403000
+2018,"Alternative source: World Bank, air passengers carried",passengers,,,,889024000
+2019,"Alternative source: World Bank, air passengers carried",passengers,,,,926737000
+2020,"Alternative source: World Bank, air passengers carried",passengers,,,,369501000
+2021,"Alternative source: World Bank, air passengers carried",passengers,,,,666153000
+2022,"Alternative source: World Bank, air passengers carried",passengers,,,,852828000
+2023,"Alternative source: World Bank, air passengers carried",passengers,,,,941557000
 2002,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,freight-tonnage,air,,,4.28
 2007,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,freight-tonnage,air,,,4.59
 2012,Former sdg.data.gov: Passenger Data: Passenger-kilometers by mode in millions; Freight Data - Metric tonnage of freight shipments by mode in millions.,freight-tonnage,air,,,5.96

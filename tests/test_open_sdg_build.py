@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_open_sdg as build  # noqa: E402
-from sdg_pipeline import browser, connectors, tables  # noqa: E402
+from sdg_pipeline import browser, connectors, series, tables  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 
@@ -146,6 +146,24 @@ class TableSourceTests(unittest.TestCase):
             (Path(folder) / "naep" / "reading_4.json").write_text(json.dumps(rows), encoding="utf-8")
             spec = {"kind": "naep", "codes": ["reading", "4", "TOTAL", "1"], "calc": "value"}
             self.assertEqual(connectors.compute(spec, Path(folder)), {2022: 62.6})
+
+
+class ExtraSeriesTests(unittest.TestCase):
+    def test_dated_status_sentences_are_removed(self):
+        text = {"a": "The USG SDG 8 subgroup has not yet identified a data source for this indicator. Kept."}
+        self.assertEqual(build.current_text(text), {"a": "Kept."})
+
+    def test_projections_and_totals_are_handled(self):
+        content = ('"sex.label","classif1.label","time","obs_value"\n'
+                   '"Total","Age (Youth, adults): 15+","2025","4.2"\n'
+                   '"Female","Age (Youth, adults): 15-24","2099","9"\n').encode()
+        with tempfile.TemporaryDirectory() as folder:
+            spec = {"kind": "ilostat", "code": "X"}
+            path = series.path_for(spec, Path(folder))
+            path.parent.mkdir(parents=True)
+            path.write_bytes(content)
+            self.assertEqual(series.rows(spec, Path(folder)),
+                             [{"year": 2025, "value": "4.2", "dimensions": {}}])
 
 
 if __name__ == "__main__":

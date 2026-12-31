@@ -9,7 +9,6 @@
  "DATA_COMP": "Source: Current Population Survey (CPS) - a monthly national sample household survey.   Technical Documentation and Methodology: https://www.bls.gov/cps/documentation.htm. Information about the disability data is also available at https://www.bls.gov/cps/cpsdisability_faq.htm",
  "date_of_national_source_publication": "January 2024",
  "periodicity": "Annual",
- "scheduled_update_by_national_source": "Annual data for 2024 will be available in January 2025",
  "date_metadata_updated": "July 2024",
  "disaggregation_categories": "Disability",
  "international_and_national_references": "U.S. Bureau of Labor Statistics - www.bls.gov ",
@@ -26,8 +25,13 @@
  "source_url_text_1": "",
  "source_title_1": "Former sdg.data.gov",
  "source_active_2": true,
- "source_organisation_2": "United Nations SDG database (reference)",
- "source_url_2": "https://unstats.un.org/sdgs/dataportal",
- "source_url_text_2": "https://unstats.un.org/sdgs/dataportal",
- "source_title_2": "UN SDG database"
+ "source_organisation_2": "International Labour Organization, average hourly earnings by sex and occupation",
+ "source_url_2": "https://ilostat.ilo.org/data/",
+ "source_url_text_2": "https://ilostat.ilo.org/data/",
+ "source_title_2": "Alternative source",
+ "source_active_3": true,
+ "source_organisation_3": "United Nations SDG database (reference)",
+ "source_url_3": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_3": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_3": "UN SDG database"
 }

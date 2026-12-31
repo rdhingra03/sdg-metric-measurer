@@ -26,7 +26,7 @@
  "source_organisation_1": "intentional homicides",
  "source_url_1": "https://api.worldbank.org/v2/country/USA/indicator/VC.IHR.PSRC.P5?format=json&per_page=200",
  "source_url_text_1": "https://api.worldbank.org/v2/country/USA/indicator/VC.IHR.PSRC.P5?format=json&per_page=200",
- "source_title_1": "Alternative (World Bank)",
+ "source_title_1": "Alternative source",
  "source_active_2": true,
  "source_organisation_2": "Federal Bureau of Investigation, homicides per 100,000 people covered by reporting agencies",
  "source_url_2": "https://cde.ucr.cjis.gov/",

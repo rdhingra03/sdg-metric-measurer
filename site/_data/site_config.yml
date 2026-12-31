@@ -43,7 +43,8 @@ create_pages:
   folder: /search
   layout: search
   title: search.search
-custom_css: []
+custom_css:
+- /assets/css/custom.css
 custom_js: []
 data_edit_url: data
 data_fields:

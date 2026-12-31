@@ -1,0 +1,466 @@
+[
+ {
+  "indicator": "1.3.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0131_SEX_SOC_RT_A",
+  "label": "International Labour Organization, social protection coverage",
+  "unit": "percent"
+ },
+ {
+  "indicator": "5.5.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_T552_NOC_RT_A",
+  "label": "International Labour Organization, women in managerial positions",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.2.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0821_NOC_RT_A",
+  "label": "International Labour Organization, growth of output per worker (modelled)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.5.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0851_SEX_OCU_NB_A",
+  "label": "International Labour Organization, average hourly earnings by sex and occupation",
+  "unit": "U.S. dollars"
+ },
+ {
+  "indicator": "8.5.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0852_SEX_AGE_RT_A",
+  "label": "International Labour Organization, unemployment rate by sex and age",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.6.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0861_SEX_RT_A",
+  "label": "International Labour Organization, youth not in employment, education or training",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.7.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_A871_SEX_AGE_RT_A",
+  "label": "International Labour Organization, children in economic activity",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.8.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_F881_SEX_MIG_RT_A",
+  "label": "International Labour Organization, fatal occupational injuries",
+  "unit": "per 100,000 workers"
+ },
+ {
+  "indicator": "8.8.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_N881_SEX_MIG_RT_A",
+  "label": "International Labour Organization, non-fatal occupational injuries",
+  "unit": "per 100,000 workers"
+ },
+ {
+  "indicator": "8.8.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0882_NOC_RT_A",
+  "label": "International Labour Organization, national compliance with labour rights",
+  "unit": "score (0 is best, 10 is worst)"
+ },
+ {
+  "indicator": "8.b.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_08B1_NOC_NB_A",
+  "label": "International Labour Organization, youth employment strategy",
+  "unit": "score"
+ },
+ {
+  "indicator": "9.2.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0922_NOC_RT_A",
+  "label": "International Labour Organization, manufacturing share of employment",
+  "unit": "percent"
+ },
+ {
+  "indicator": "10.4.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_1041_NOC_RT_A",
+  "label": "International Labour Organization, labour income share of GDP",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "1.5.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGDISASTER",
+  "label": "World Health Organization, deaths from natural disasters",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "11.5.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGDISASTER",
+  "label": "World Health Organization, deaths from natural disasters",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "13.1.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGDISASTER",
+  "label": "World Health Organization, deaths from natural disasters",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.3.4",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGHEPHBSAGPRV",
+  "label": "World Health Organization, hepatitis B surface antigen prevalence",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.4.2",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGSUICIDE",
+  "label": "World Health Organization, crude suicide rate",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.7.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGFPALL",
+  "label": "World Health Organization, family planning need met by modern methods",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.9.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGAIRBODA",
+  "label": "World Health Organization, deaths attributed to air pollution",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.9.2",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGWSHBOD",
+  "label": "World Health Organization, deaths attributed to unsafe water and sanitation",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.9.3",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGPOISON",
+  "label": "World Health Organization, deaths from unintentional poisoning",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.b.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGHPVRECEIVED",
+  "label": "World Health Organization, HPV vaccine coverage",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.d.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGIHR2021",
+  "label": "World Health Organization, International Health Regulations capacity score",
+  "unit": "score (0-100)"
+ },
+ {
+  "indicator": "5.2.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGIPV12M",
+  "label": "World Health Organization, intimate partner violence in the last 12 months (modelled)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.6.2",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGPM25",
+  "label": "World Health Organization, fine particulate matter concentration",
+  "unit": "micrograms per cubic metre"
+ },
+ {
+  "indicator": "1.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SI.POV.DDAY",
+  "label": "World Bank, population below the international poverty line",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SN.ITK.DEFC.ZS",
+  "label": "World Bank, prevalence of undernourishment (values of 2.5 mean below 2.5)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SN.ITK.MSFI.ZS",
+  "label": "World Bank, moderate or severe food insecurity",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.STA.STNT.ZS",
+  "label": "World Bank, stunting in children under 5",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.2.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.STA.WAST.ZS",
+  "label": "World Bank, wasting in children under 5",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.2.3",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.ANM.ALLW.ZS",
+  "label": "World Bank, anaemia in women aged 15-49",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.DYN.MORT",
+  "label": "World Bank, under-5 mortality rate",
+  "unit": "per 1,000 live births"
+ },
+ {
+  "indicator": "3.3.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.TBS.INCD",
+  "label": "World Bank, tuberculosis incidence",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.a.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.PRV.SMOK",
+  "label": "World Bank, tobacco use, age 15+",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.c.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.MED.PHYS.ZS",
+  "label": "World Bank, physicians",
+  "unit": "per 1,000 population"
+ },
+ {
+  "indicator": "5.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SG.GEN.PARL.ZS",
+  "label": "World Bank, seats held by women in national parliament",
+  "unit": "percent"
+ },
+ {
+  "indicator": "6.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.H2O.SMDW.ZS",
+  "label": "World Bank, safely managed drinking water",
+  "unit": "percent"
+ },
+ {
+  "indicator": "6.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.STA.SMSS.ZS",
+  "label": "World Bank, safely managed sanitation",
+  "unit": "percent"
+ },
+ {
+  "indicator": "6.4.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.GDP.FWTL.M3.KD",
+  "label": "World Bank, water productivity",
+  "unit": "constant 2015 U.S. dollars of GDP per cubic metre"
+ },
+ {
+  "indicator": "6.4.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.H2O.FWST.ZS",
+  "label": "World Bank, freshwater stress",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IS.AIR.PSGR",
+  "label": "World Bank, air passengers carried",
+  "unit": "passengers"
+ },
+ {
+  "indicator": "10.c.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SI.RMT.COST.OB.ZS",
+  "label": "World Bank, cost of sending remittances from the United States",
+  "unit": "percent"
+ },
+ {
+  "indicator": "14.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.MRN.PTMR.ZS",
+  "label": "World Bank, marine protected areas",
+  "unit": "percent of territorial waters"
+ },
+ {
+  "indicator": "15.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "AG.LND.FRST.ZS",
+  "label": "World Bank, forest area",
+  "unit": "percent of land area"
+ },
+ {
+  "indicator": "15.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.PTD.TOTL.ZS",
+  "label": "World Bank, terrestrial and marine protected areas",
+  "unit": "percent of territory"
+ },
+ {
+  "indicator": "16.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "VC.IHR.PSRC.P5",
+  "label": "World Bank, intentional homicides",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "16.5.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IC.FRM.BRIB.ZS",
+  "label": "World Bank, firms experiencing a bribery request",
+  "unit": "percent of firms"
+ },
+ {
+  "indicator": "16.9.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SP.REG.BRTH.ZS",
+  "label": "World Bank, births registered, children under 5",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "NV.IND.MANF.ZS",
+  "label": "World Bank, manufacturing value added",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "11.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "EN.POP.SLUM.UR.ZS",
+  "label": "World Bank, urban population living in slums",
+  "unit": "percent"
+ },
+ {
+  "indicator": "17.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "GC.REV.XGRT.GD.ZS",
+  "label": "World Bank, government revenue excluding grants",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "17.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "GC.TAX.TOTL.GD.ZS",
+  "label": "World Bank, tax revenue",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "17.3.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "BM.TRF.PWKR.CD.DT",
+  "label": "World Bank, personal remittances paid",
+  "unit": "U.S. dollars"
+ },
+ {
+  "indicator": "17.6.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IT.NET.BBND.P2",
+  "label": "World Bank, fixed broadband subscriptions",
+  "unit": "per 100 people"
+ },
+ {
+  "indicator": "17.8.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IT.NET.USER.ZS",
+  "label": "World Bank, individuals using the Internet",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.1.2",
+  "role": "primary",
+  "kind": "bts",
+  "code": "Freight:Weight",
+  "label": "Bureau of Transportation Statistics, freight shipment weight by mode",
+  "unit": "millions of tons"
+ },
+ {
+  "indicator": "9.1.2",
+  "role": "primary",
+  "kind": "bts",
+  "code": "Passenger-Miles",
+  "label": "Bureau of Transportation Statistics, passenger travel by mode",
+  "unit": "millions of passenger-kilometres"
+ }
+]

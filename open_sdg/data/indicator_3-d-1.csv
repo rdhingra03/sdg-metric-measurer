@@ -1,205 +1,410 @@
-Year,Series,Units,Ihr capacity,Value
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,92
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,92
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,80
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,75
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,100
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,100
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,100
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,60
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,92
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,93
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health Service Provision,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health Service Provision,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health Service Provision,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,100
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,100
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,100
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,93
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,93
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,93
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,73
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,60
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,60
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,60
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,80
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,80
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,80
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,90
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,IHR Coordination and National IHR Focal Point Functions,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,IHR Coordination and National IHR Focal Point Functions,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,IHR Coordination and National IHR Focal Point Functions,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",93
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",93
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",93
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",93
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),100
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),100
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),100
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),100
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,77
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,50
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,60
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,50
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,60
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,60
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,60
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,93
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,92
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,92
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,92
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,92
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Legislation and Financing,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Legislation and Financing,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Legislation and Financing,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,National Health Emergency Framework,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,National Health Emergency Framework,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,National Health Emergency Framework,100
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",75
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",75
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",100
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,No breakdown,84
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,93
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,89
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,90
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,93
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,93
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,93
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,93
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",80
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",80
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",80
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",70
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,87
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,80
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,80
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,86
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,92
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,93
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,100
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,84
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,93
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,94
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk Communication,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk Communication,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk Communication,100
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),87
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),87
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),87
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),53
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,96
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,100
-2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,80
-2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,80
-2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,80
-2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,80
-2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,61
-2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,78
-2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,100
-2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,100
-2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,100
-2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,100
-2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,100
-2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,100
-2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events and the human–animal interface,80
-2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events and the human–animal interface,80
-2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events and the human–animal interface,80
+Year,Series,Units,Ihr capacity,Ihrsparcapacitylevel,Ihrsparindicatorscore,Value
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,,,91.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,,,91.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,,,91.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,,,84.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01,70.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_1,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_2,60.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_2,60.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_2,60.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C01,C01_2,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02,93.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02,93.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02,93.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02,93.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_1,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_2,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_3,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_3,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_3,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C02,C02_3,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_1,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C03,C03_2,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04,92.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04,92.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04,92.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04,92.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_1,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_2,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_3,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_3,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_3,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_3,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_4,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_4,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_4,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_4,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_5,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_5,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_5,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C04,C04_5,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_1,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C05,C05_2,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06,90.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_1,60.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_1,60.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_1,60.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_1,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C06,C06_2,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_1,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_2,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_3,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_3,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_3,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C07,C07_3,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08,93.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08,93.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08,93.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08,73.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_1,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_2,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_3,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_3,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_3,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C08,C08_3,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_1,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_2,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_3,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_3,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_3,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C09,C09_3,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10,87.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10,87.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10,87.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10,53.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_1,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_2,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_2,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_2,60.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_3,60.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_3,60.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_3,60.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C10,C10_3,40.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11,93.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11,93.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11,93.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11,93.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_1,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_2,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_2,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_2,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_2,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_3,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_3,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_3,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C11,C11_3,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12_1,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12_1,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12_1,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C12,C12_1,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13_1,100.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13_1,100.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13_1,100.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C13,C13_1,100.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14_1,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14_1,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14_1,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C14,C14_1,80.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15,20.0
+2025,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15,20.0
+2021,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15_1,80.0
+2022,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15_1,80.0
+2023,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15_1,80.0
+2024,"Alternative source: World Health Organization, International Health Regulations capacity score",score (0-100),,C15,C15_1,80.0
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,92
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,92
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Chemical events,,,80
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,75
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Coordination and National Focal Point communications,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,,,100
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,,,100
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,,,100
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Financing,,,60
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,92
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,93
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Food safety,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health Service Provision,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health Service Provision,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health Service Provision,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,,,100
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,,,100
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,,,100
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health emergency management,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,,,93
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,,,93
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,,,93
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Health services provision,,,73
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,60
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,60
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,60
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,80
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,80
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,80
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Human resources,,,90
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,IHR Coordination and National IHR Focal Point Functions,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,IHR Coordination and National IHR Focal Point Functions,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,IHR Coordination and National IHR Focal Point Functions,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",,,93
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",,,93
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",,,93
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"IHR Coordination, National IHR Focal Point functions and advocacy",,,93
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),,,100
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),,,100
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),,,100
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Infection prevention and control (IPC),,,100
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,77
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,50
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,60
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,50
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,60
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,60
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,60
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,93
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,92
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,92
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,92
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Laboratory,,,92
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Legislation and Financing,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Legislation and Financing,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Legislation and Financing,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,National Health Emergency Framework,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,National Health Emergency Framework,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,National Health Emergency Framework,,,100
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,75
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,75
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"National legislation, policy and financing",,,100
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,No breakdown,,,84
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,93
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,89
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,90
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,,,93
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,,,93
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,,,93
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Points of entry (PoEs) and border health,,,93
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",,,80
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",,,80
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",,,80
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,"Policy, Legal and normative Instruments to implement IHR",,,70
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,87
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,80
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Preparedness,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radiation emergencies,,,80
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,86
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,92
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,93
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Radionuclear emergencies,,,100
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,84
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,93
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,94
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Response,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk Communication,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk Communication,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk Communication,,,100
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),,,87
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),,,87
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),,,87
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Risk communication and community engagement (RCCE),,,53
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,96
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Surveillance,,,100
+2021,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,,,80
+2022,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,,,80
+2023,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,,,80
+2024,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic diseases,,,80
+2010,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,61
+2011,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,78
+2012,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,100
+2013,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,100
+2014,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,100
+2015,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,100
+2016,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,100
+2017,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events,,,100
+2018,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events and the human–animal interface,,,80
+2019,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events and the human–animal interface,,,80
+2020,"UN SDG database: International Health Regulations (IHR) capacity, by type of IHR capacity (%)",Percentage,Zoonotic events and the human–animal interface,,,80

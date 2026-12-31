@@ -1,25 +1,27 @@
-Year,Series,Units,Age,Sex,Value
-2000,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,6.7
-2001,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,8.3
-2002,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,6.7
-2003,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,7.4
-2004,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,6.6
-2005,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,4.9
-2007,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,6.1
-2008,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,7.1
-2009,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,7
-2010,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,4.9
-2011,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,4.6
-2012,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,5.1
-2013,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,4.6
-2014,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,3.7
-2015,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,5.4
-2016,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,3.7
-2017,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,4.3
-2018,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,5.3
-2019,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,4.4
-2020,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,2.9
-2021,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,2.8
-2022,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,5.9
-2023,"UN SDG database: Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",Percentage,15 to 49 years old,Female,7.4
-2023,"UN SDG database: Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",Percentage,15 years old and over,Female,6.6
+Year,Series,Units,Age,Agegroup,Sex,Value
+2000,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,6.7
+2001,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,8.3
+2002,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,6.7
+2003,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,7.4
+2004,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,6.6
+2005,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,4.9
+2007,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,6.1
+2008,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,7.1
+2009,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,7
+2010,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,4.9
+2011,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,4.6
+2012,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,5.1
+2013,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,4.6
+2014,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,3.7
+2015,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,5.4
+2016,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,3.7
+2017,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,4.3
+2018,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,5.3
+2019,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,4.4
+2020,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,2.9
+2021,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,2.8
+2022,"Former sdg.data.gov: Rate of violent victimizations for females age 12 or older by an intimate partner per 1,000 population",,,,,5.9
+2023,"Alternative source: World Health Organization, intimate partner violence in the last 12 months (modelled)",percent,,YEARS15-49,Female,7.4
+2023,"Alternative source: World Health Organization, intimate partner violence in the last 12 months (modelled)",percent,,YEARS15PLUS,Female,6.6
+2023,"UN SDG database: Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",Percentage,15 to 49 years old,,Female,7.4
+2023,"UN SDG database: Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",Percentage,15 years old and over,,Female,6.6

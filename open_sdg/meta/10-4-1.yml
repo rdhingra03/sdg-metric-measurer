@@ -20,8 +20,13 @@
  "source_url_text_1": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt",
  "source_title_1": "U.S. federal",
  "source_active_2": true,
- "source_organisation_2": "Former sdg.data.gov",
- "source_url_2": "",
- "source_url_text_2": "",
- "source_title_2": "Former sdg.data.gov"
+ "source_organisation_2": "International Labour Organization, labour income share of GDP",
+ "source_url_2": "https://ilostat.ilo.org/data/",
+ "source_url_text_2": "https://ilostat.ilo.org/data/",
+ "source_title_2": "Alternative source",
+ "source_active_3": true,
+ "source_organisation_3": "Former sdg.data.gov",
+ "source_url_3": "",
+ "source_url_text_3": "",
+ "source_title_3": "Former sdg.data.gov"
 }

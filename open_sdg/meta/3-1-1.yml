@@ -23,7 +23,7 @@
  "source_organisation_1": "maternal mortality ratio (modeled)",
  "source_url_1": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.MMRT?format=json&per_page=200",
  "source_url_text_1": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.MMRT?format=json&per_page=200",
- "source_title_1": "Alternative (World Bank)",
+ "source_title_1": "Alternative source",
  "source_active_2": true,
  "source_organisation_2": "United Nations SDG database (reference)",
  "source_url_2": "https://unstats.un.org/sdgs/dataportal",

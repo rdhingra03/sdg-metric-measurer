@@ -29,7 +29,7 @@
  "source_organisation_3": "researchers per million people",
  "source_url_3": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=200",
  "source_url_text_3": "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=200",
- "source_title_3": "Alternative (World Bank)",
+ "source_title_3": "Alternative source",
  "source_active_4": true,
  "source_organisation_4": "United Nations SDG database (reference)",
  "source_url_4": "https://unstats.un.org/sdgs/dataportal",

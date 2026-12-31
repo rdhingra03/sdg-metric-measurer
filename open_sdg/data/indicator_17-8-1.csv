@@ -10,31 +10,31 @@ Year,Series,Units,Sex,Value
 2013,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.71
 2015,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.75
 2017,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.78
-2000,Alternative (World Bank): individuals using the Internet,share of people,,0.430792
-2001,Alternative (World Bank): individuals using the Internet,share of people,,0.490808
-2002,Alternative (World Bank): individuals using the Internet,share of people,,0.587854
-2003,Alternative (World Bank): individuals using the Internet,share of people,,0.616971
-2004,Alternative (World Bank): individuals using the Internet,share of people,,0.647583
-2005,Alternative (World Bank): individuals using the Internet,share of people,,0.679681
-2006,Alternative (World Bank): individuals using the Internet,share of people,,0.689312
-2007,Alternative (World Bank): individuals using the Internet,share of people,,0.75
-2008,Alternative (World Bank): individuals using the Internet,share of people,,0.74
-2009,Alternative (World Bank): individuals using the Internet,share of people,,0.71
-2010,Alternative (World Bank): individuals using the Internet,share of people,,0.7169
-2011,Alternative (World Bank): individuals using the Internet,share of people,,0.697295
-2012,Alternative (World Bank): individuals using the Internet,share of people,,0.747
-2013,Alternative (World Bank): individuals using the Internet,share of people,,0.714
-2014,Alternative (World Bank): individuals using the Internet,share of people,,0.73
-2015,Alternative (World Bank): individuals using the Internet,share of people,,0.745542
-2016,Alternative (World Bank): individuals using the Internet,share of people,,0.855444
-2017,Alternative (World Bank): individuals using the Internet,share of people,,0.872749
-2018,Alternative (World Bank): individuals using the Internet,share of people,,0.884989
-2019,Alternative (World Bank): individuals using the Internet,share of people,,0.894303
-2020,Alternative (World Bank): individuals using the Internet,share of people,,0.903447
-2021,Alternative (World Bank): individuals using the Internet,share of people,,0.912684
-2022,Alternative (World Bank): individuals using the Internet,share of people,,0.927285
-2023,Alternative (World Bank): individuals using the Internet,share of people,,0.935256
-2024,Alternative (World Bank): individuals using the Internet,share of people,,0.946938
+2000,Alternative source: individuals using the Internet,share of people,,0.430792
+2001,Alternative source: individuals using the Internet,share of people,,0.490808
+2002,Alternative source: individuals using the Internet,share of people,,0.587854
+2003,Alternative source: individuals using the Internet,share of people,,0.616971
+2004,Alternative source: individuals using the Internet,share of people,,0.647583
+2005,Alternative source: individuals using the Internet,share of people,,0.679681
+2006,Alternative source: individuals using the Internet,share of people,,0.689312
+2007,Alternative source: individuals using the Internet,share of people,,0.75
+2008,Alternative source: individuals using the Internet,share of people,,0.74
+2009,Alternative source: individuals using the Internet,share of people,,0.71
+2010,Alternative source: individuals using the Internet,share of people,,0.7169
+2011,Alternative source: individuals using the Internet,share of people,,0.697295
+2012,Alternative source: individuals using the Internet,share of people,,0.747
+2013,Alternative source: individuals using the Internet,share of people,,0.714
+2014,Alternative source: individuals using the Internet,share of people,,0.73
+2015,Alternative source: individuals using the Internet,share of people,,0.745542
+2016,Alternative source: individuals using the Internet,share of people,,0.855444
+2017,Alternative source: individuals using the Internet,share of people,,0.872749
+2018,Alternative source: individuals using the Internet,share of people,,0.884989
+2019,Alternative source: individuals using the Internet,share of people,,0.894303
+2020,Alternative source: individuals using the Internet,share of people,,0.903447
+2021,Alternative source: individuals using the Internet,share of people,,0.912684
+2022,Alternative source: individuals using the Internet,share of people,,0.927285
+2023,Alternative source: individuals using the Internet,share of people,,0.935256
+2024,Alternative source: individuals using the Internet,share of people,,0.946938
 2000,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,43.1
 2001,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,49.1
 2002,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,58.8

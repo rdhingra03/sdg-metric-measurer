@@ -25,7 +25,7 @@
  "source_organisation_2": "manufacturing value added, share of GDP",
  "source_url_2": "https://api.worldbank.org/v2/country/USA/indicator/NV.IND.MANF.ZS?format=json&per_page=200",
  "source_url_text_2": "https://api.worldbank.org/v2/country/USA/indicator/NV.IND.MANF.ZS?format=json&per_page=200",
- "source_title_2": "Alternative (World Bank)",
+ "source_title_2": "Alternative source",
  "source_active_3": true,
  "source_organisation_3": "Former sdg.data.gov",
  "source_url_3": "",

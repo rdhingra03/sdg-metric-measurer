@@ -44,6 +44,14 @@ If a download fails, the last saved copy is used and the failure is recorded in
 In the catalog, "identified, not connected" names a likely substitute that has
 not been downloaded or checked.
 
+## Extra series
+
+`metadata/series_sources.json` lists ILO, WHO, World Bank and BTS series added
+beside the original data. An alternative series is listed first only where there
+is no original data. They are not compared with it, and some measure something
+related, not the same thing. `metadata/data_gaps.csv`, rebuilt on each run,
+lists indicators with no data or none newer than three years ago.
+
 ## Known limits
 
 - EIA refused this project's key from Python and PowerShell (HTTP 403) but

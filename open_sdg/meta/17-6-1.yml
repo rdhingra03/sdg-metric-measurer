@@ -20,7 +20,7 @@
  "source_organisation_1": "fixed broadband subscriptions per 100 people",
  "source_url_1": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.BBND.P2?format=json&per_page=200",
  "source_url_text_1": "https://api.worldbank.org/v2/country/USA/indicator/IT.NET.BBND.P2?format=json&per_page=200",
- "source_title_1": "Alternative (World Bank)",
+ "source_title_1": "Alternative source",
  "source_active_2": true,
  "source_organisation_2": "United Nations SDG database (reference)",
  "source_url_2": "https://unstats.un.org/sdgs/dataportal",

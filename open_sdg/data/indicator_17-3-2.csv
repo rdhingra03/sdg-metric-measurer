@@ -25,32 +25,58 @@ Year,Series,Units,Value
 2023,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.243827
 2024,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.251207
 2025,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.241328
-2000,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.042874
-2001,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.042648
-2002,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.041815
-2003,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.040781
-2004,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.038749
-2005,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.036774
-2006,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.036683
-2007,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.036057
-2008,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.036317
-2009,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.039646
-2010,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.039405
-2011,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.039129
-2012,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.038778
-2013,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.039175
-2014,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.036932
-2015,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.035955
-2016,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.033661
-2017,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.032363
-2018,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.033602
-2019,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.032725
-2020,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.031939
-2021,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.029896
-2022,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.029411
-2023,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.030214
-2024,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.030811
-2025,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.030371
+2000,"Alternative source: World Bank, personal remittances paid",U.S. dollars,34397000000
+2001,"Alternative source: World Bank, personal remittances paid",U.S. dollars,38219000000
+2002,"Alternative source: World Bank, personal remittances paid",U.S. dollars,40109000000
+2003,"Alternative source: World Bank, personal remittances paid",U.S. dollars,40943000000
+2004,"Alternative source: World Bank, personal remittances paid",U.S. dollars,44357000000
+2005,"Alternative source: World Bank, personal remittances paid",U.S. dollars,47751000000
+2006,"Alternative source: World Bank, personal remittances paid",U.S. dollars,50974000000
+2007,"Alternative source: World Bank, personal remittances paid",U.S. dollars,53039000000
+2008,"Alternative source: World Bank, personal remittances paid",U.S. dollars,55679000000
+2009,"Alternative source: World Bank, personal remittances paid",U.S. dollars,50555000000
+2010,"Alternative source: World Bank, personal remittances paid",U.S. dollars,50527000000
+2011,"Alternative source: World Bank, personal remittances paid",U.S. dollars,50854000000
+2012,"Alternative source: World Bank, personal remittances paid",U.S. dollars,52371000000
+2013,"Alternative source: World Bank, personal remittances paid",U.S. dollars,55003000000
+2014,"Alternative source: World Bank, personal remittances paid",U.S. dollars,57239000000
+2015,"Alternative source: World Bank, personal remittances paid",U.S. dollars,60719000000
+2016,"Alternative source: World Bank, personal remittances paid",U.S. dollars,62870000000
+2017,"Alternative source: World Bank, personal remittances paid",U.S. dollars,64114000000
+2018,"Alternative source: World Bank, personal remittances paid",U.S. dollars,66836000000
+2019,"Alternative source: World Bank, personal remittances paid",U.S. dollars,71583000000
+2020,"Alternative source: World Bank, personal remittances paid",U.S. dollars,66126000000
+2021,"Alternative source: World Bank, personal remittances paid",U.S. dollars,73551000000
+2022,"Alternative source: World Bank, personal remittances paid",U.S. dollars,88741000000
+2023,"Alternative source: World Bank, personal remittances paid",U.S. dollars,98356000000
+2024,"Alternative source: World Bank, personal remittances paid",U.S. dollars,105308000000
+2025,"Alternative source: World Bank, personal remittances paid",U.S. dollars,106528000000
+2000,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.042874
+2001,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.042648
+2002,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.041815
+2003,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.040781
+2004,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.038749
+2005,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.036774
+2006,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.036683
+2007,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.036057
+2008,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.036317
+2009,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.039646
+2010,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.039405
+2011,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.039129
+2012,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.038778
+2013,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.039175
+2014,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.036932
+2015,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.035955
+2016,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.033661
+2017,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.032363
+2018,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.033602
+2019,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.032725
+2020,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.031939
+2021,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.029896
+2022,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.029411
+2023,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.030214
+2024,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.030811
+2025,"Alternative source: personal remittances received, share of GDP",percent of GDP,0.030371
 2000,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.229
 2001,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.25
 2002,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.254

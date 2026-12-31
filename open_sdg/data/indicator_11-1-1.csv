@@ -32,6 +32,18 @@ Year,Series,Units,Location,Severity,Value
 2017,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,sv_inadqt_hs,1.081274982
 2019,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,sv_inadqt_hs,1.18209
 2021,Former sdg.data.gov: Percent of occupied housing units in US urban areas that are inadequate,,,sv_inadqt_hs,1.425222
+2000,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2002,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2004,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2006,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2008,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2010,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2012,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2014,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2016,"Alternative source: World Bank, urban population living in slums",percent,,,0.2
+2018,"Alternative source: World Bank, urban population living in slums",percent,,,0.15
+2020,"Alternative source: World Bank, urban population living in slums",percent,,,0.15
+2022,"Alternative source: World Bank, urban population living in slums",percent,,,0.09318
 2000,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
 2002,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23
 2004,UN SDG database: Proportion of urban population living in slums (%),Percentage,Urban,,0.23

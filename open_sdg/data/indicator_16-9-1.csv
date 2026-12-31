@@ -21,4 +21,8 @@ Year,Series,Units,Age,Value
 2019,Former sdg.data.gov: Percent of US births registered in all 50 states and the District of Columbia,,,99
 2021,Former sdg.data.gov: Percent of US births registered in all 50 states and the District of Columbia,,,99
 2022,Former sdg.data.gov: Percent of US births registered in all 50 states and the District of Columbia,,,99
+2009,"Alternative source: World Bank, births registered, children under 5",percent,,100
+2013,"Alternative source: World Bank, births registered, children under 5",percent,,100
+2017,"Alternative source: World Bank, births registered, children under 5",percent,,100
+2022,"Alternative source: World Bank, births registered, children under 5",percent,,100
 2024,UN SDG database: Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),Percentage,under 5 years old,100

@@ -22,31 +22,31 @@ Year,Series,Units,Age,Sex,Value
 2020,"Former sdg.data.gov: Mortality rate (per 1,000) for infants and children younger than 5 years old in the United States",,,,6.4
 2021,"Former sdg.data.gov: Mortality rate (per 1,000) for infants and children younger than 5 years old in the United States",,,,6.48
 2022,"Former sdg.data.gov: Mortality rate (per 1,000) for infants and children younger than 5 years old in the United States",,,,6.74
-2000,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,8.4
-2001,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,8.3
-2002,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,8.2
-2003,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,8.1
-2004,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,8.1
-2005,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,8.0
-2006,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.9
-2007,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.7
-2008,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.6
-2009,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.5
-2010,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.3
-2011,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.2
-2012,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,7.0
-2013,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.9
-2014,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.8
-2015,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.8
-2016,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.7
-2017,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.6
-2018,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
-2019,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
-2020,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
-2021,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
-2022,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
-2023,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
-2024,Alternative (World Bank): under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2000,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,8.4
+2001,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,8.3
+2002,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,8.2
+2003,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,8.1
+2004,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,8.1
+2005,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,8.0
+2006,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.9
+2007,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.7
+2008,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.6
+2009,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.5
+2010,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.3
+2011,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.2
+2012,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,7.0
+2013,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.9
+2014,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.8
+2015,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.8
+2016,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.7
+2017,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.6
+2018,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2019,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2020,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2021,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2022,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2023,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
+2024,Alternative source: under-5 mortality rate,"deaths per 1,000 live births",,,6.5
 2000,UN SDG database: Infant deaths (number),Number,under 1 year old,Both sexes,27838
 2001,UN SDG database: Infant deaths (number),Number,under 1 year old,Both sexes,27696
 2002,UN SDG database: Infant deaths (number),Number,under 1 year old,Both sexes,27305

@@ -20,8 +20,13 @@
  "un_designated_tier": "1",
  "indicator_number": "3.d.1",
  "source_active_1": true,
- "source_organisation_1": "United Nations SDG database (reference)",
- "source_url_1": "https://unstats.un.org/sdgs/dataportal",
- "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
- "source_title_1": "UN SDG database"
+ "source_organisation_1": "World Health Organization, International Health Regulations capacity score",
+ "source_url_1": "https://www.who.int/data/gho",
+ "source_url_text_1": "https://www.who.int/data/gho",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "United Nations SDG database (reference)",
+ "source_url_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_2": "UN SDG database"
 }

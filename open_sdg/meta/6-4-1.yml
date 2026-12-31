@@ -7,8 +7,13 @@
  "target_id": "6.4",
  "published": true,
  "source_active_1": true,
- "source_organisation_1": "United Nations SDG database (reference)",
- "source_url_1": "https://unstats.un.org/sdgs/dataportal",
- "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
- "source_title_1": "UN SDG database"
+ "source_organisation_1": "World Bank, water productivity",
+ "source_url_1": "https://data.worldbank.org/country/united-states",
+ "source_url_text_1": "https://data.worldbank.org/country/united-states",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "United Nations SDG database (reference)",
+ "source_url_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_2": "UN SDG database"
 }

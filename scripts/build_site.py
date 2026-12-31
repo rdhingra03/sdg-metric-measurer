@@ -24,7 +24,8 @@ def main() -> None:
     shutil.rmtree(DATA / "_build", ignore_errors=True)
     subprocess.run([python, "scripts/build_data.py"], cwd=DATA, env=environment, check=True)
     shutil.rmtree(SITE / "data-build", ignore_errors=True)
-    shutil.copytree(DATA / "_build", SITE / "data-build")
+    # OneDrive can hold a folder open, so copy over whatever could not be removed.
+    shutil.copytree(DATA / "_build", SITE / "data-build", dirs_exist_ok=True)
 
     bundle = shutil.which("bundle")
     if not bundle:

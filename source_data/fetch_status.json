@@ -90,10 +90,12 @@
    "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "fbi:nibrs/national/64A": {
-   "result": "ok"
+   "result": "failed",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "fbi:nibrs/national/64B": {
-   "result": "ok"
+   "result": "failed",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "nass": {
    "result": "ok"
@@ -129,6 +131,141 @@
    "result": "ok"
   },
   "acs": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0131_SEX_SOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_T552_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0821_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0851_SEX_OCU_NB_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0852_SEX_AGE_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0861_SEX_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_A871_SEX_AGE_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_F881_SEX_MIG_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_N881_SEX_MIG_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0882_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_08B1_NOC_NB_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0922_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_1041_NOC_RT_A": {
+   "result": "ok"
+  },
+  "who:SDGDISASTER": {
+   "result": "ok"
+  },
+  "who:SDGHEPHBSAGPRV": {
+   "result": "ok"
+  },
+  "who:SDGSUICIDE": {
+   "result": "ok"
+  },
+  "who:SDGFPALL": {
+   "result": "ok"
+  },
+  "who:SDGAIRBODA": {
+   "result": "ok"
+  },
+  "who:SDGWSHBOD": {
+   "result": "ok"
+  },
+  "who:SDGPOISON": {
+   "result": "ok"
+  },
+  "who:SDGHPVRECEIVED": {
+   "result": "ok"
+  },
+  "who:SDGIHR2021": {
+   "result": "ok"
+  },
+  "who:SDGIPV12M": {
+   "result": "ok"
+  },
+  "who:SDGPM25": {
+   "result": "ok"
+  },
+  "worldbank:SI.POV.DDAY": {
+   "result": "ok"
+  },
+  "worldbank:SN.ITK.DEFC.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SN.ITK.MSFI.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.STA.WAST.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.ANM.ALLW.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.PRV.SMOK": {
+   "result": "ok"
+  },
+  "worldbank:SH.MED.PHYS.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.STA.SMSS.ZS": {
+   "result": "ok"
+  },
+  "worldbank:ER.GDP.FWTL.M3.KD": {
+   "result": "ok"
+  },
+  "worldbank:ER.H2O.FWST.ZS": {
+   "result": "ok"
+  },
+  "worldbank:IS.AIR.PSGR": {
+   "result": "ok"
+  },
+  "worldbank:SI.RMT.COST.OB.ZS": {
+   "result": "ok"
+  },
+  "worldbank:ER.PTD.TOTL.ZS": {
+   "result": "ok"
+  },
+  "worldbank:IC.FRM.BRIB.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SP.REG.BRTH.ZS": {
+   "result": "ok"
+  },
+  "worldbank:EN.POP.SLUM.UR.ZS": {
+   "result": "ok"
+  },
+  "worldbank:GC.REV.XGRT.GD.ZS": {
+   "result": "ok"
+  },
+  "worldbank:GC.TAX.TOTL.GD.ZS": {
+   "result": "ok"
+  },
+  "worldbank:BM.TRF.PWKR.CD.DT": {
+   "result": "ok"
+  },
+  "bts:Freight:Weight": {
+   "result": "ok"
+  },
+  "bts:Passenger-Miles": {
    "result": "ok"
   }
  }

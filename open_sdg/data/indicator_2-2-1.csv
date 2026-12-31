@@ -9,17 +9,17 @@ Year,Series,Units,Age,Sex,Value
 2013,Former sdg.data.gov: Percent of US children from birth up to 5 years with height-for-age less than 2 standard deviations of the median of the WHO Child Growth Standards.,,,,2.4
 2015,Former sdg.data.gov: Percent of US children from birth up to 5 years with height-for-age less than 2 standard deviations of the median of the WHO Child Growth Standards.,,,,3.5
 2017,Former sdg.data.gov: Percent of US children from birth up to 5 years with height-for-age less than 2 standard deviations of the median of the WHO Child Growth Standards.,,,,3.4
-2000,"Alternative (World Bank): stunting, children under 5",percent,,,3.2
-2002,"Alternative (World Bank): stunting, children under 5",percent,,,3.1
-2004,"Alternative (World Bank): stunting, children under 5",percent,,,2.9
-2006,"Alternative (World Bank): stunting, children under 5",percent,,,3.1
-2008,"Alternative (World Bank): stunting, children under 5",percent,,,2.3
-2010,"Alternative (World Bank): stunting, children under 5",percent,,,2.8
-2012,"Alternative (World Bank): stunting, children under 5",percent,,,2.2
-2014,"Alternative (World Bank): stunting, children under 5",percent,,,2.4
-2016,"Alternative (World Bank): stunting, children under 5",percent,,,3.5
-2018,"Alternative (World Bank): stunting, children under 5",percent,,,3.4
-2022,"Alternative (World Bank): stunting, children under 5",percent,,,3.8
+2000,"Alternative source: stunting, children under 5",percent,,,3.2
+2002,"Alternative source: stunting, children under 5",percent,,,3.1
+2004,"Alternative source: stunting, children under 5",percent,,,2.9
+2006,"Alternative source: stunting, children under 5",percent,,,3.1
+2008,"Alternative source: stunting, children under 5",percent,,,2.3
+2010,"Alternative source: stunting, children under 5",percent,,,2.8
+2012,"Alternative source: stunting, children under 5",percent,,,2.2
+2014,"Alternative source: stunting, children under 5",percent,,,2.4
+2016,"Alternative source: stunting, children under 5",percent,,,3.5
+2018,"Alternative source: stunting, children under 5",percent,,,3.4
+2022,"Alternative source: stunting, children under 5",percent,,,3.8
 2000,UN SDG database: Children moderately or severely stunted (thousands),Thousands,under 5 years old,Both sexes,582.8
 2001,UN SDG database: Children moderately or severely stunted (thousands),Thousands,under 5 years old,Both sexes,567.9
 2002,UN SDG database: Children moderately or severely stunted (thousands),Thousands,under 5 years old,Both sexes,555.8

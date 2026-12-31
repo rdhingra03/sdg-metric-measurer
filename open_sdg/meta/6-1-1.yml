@@ -28,7 +28,7 @@
  "source_organisation_2": "safely managed drinking water",
  "source_url_2": "https://api.worldbank.org/v2/country/USA/indicator/SH.H2O.SMDW.ZS?format=json&per_page=200",
  "source_url_text_2": "https://api.worldbank.org/v2/country/USA/indicator/SH.H2O.SMDW.ZS?format=json&per_page=200",
- "source_title_2": "Alternative (World Bank)",
+ "source_title_2": "Alternative source",
  "source_active_3": true,
  "source_organisation_3": "United Nations SDG database (reference)",
  "source_url_3": "https://unstats.un.org/sdgs/dataportal",

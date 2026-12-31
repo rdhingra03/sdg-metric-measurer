@@ -18,8 +18,13 @@
  "un_designated_tier": "3",
  "indicator_number": "8.8.2",
  "source_active_1": true,
- "source_organisation_1": "United Nations SDG database (reference)",
- "source_url_1": "https://unstats.un.org/sdgs/dataportal",
- "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
- "source_title_1": "UN SDG database"
+ "source_organisation_1": "International Labour Organization, national compliance with labour rights",
+ "source_url_1": "https://ilostat.ilo.org/data/",
+ "source_url_text_1": "https://ilostat.ilo.org/data/",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "United Nations SDG database (reference)",
+ "source_url_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_2": "UN SDG database"
 }

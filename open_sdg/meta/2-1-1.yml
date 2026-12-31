@@ -9,12 +9,17 @@
  "indicator_sort_order": "02-01-01",
  "national_geographical_coverage": "United States",
  "published": true,
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "2",
  "target": "By 2030, end hunger and ensure access by all people, in particular the poor and people in vulnerable situations, including infants, to safe, nutritious and sufficient food all year round.",
  "target_id": "2.1",
  "title": "Prevalence of undernourishment",
  "un_custodial_agency": "FAO",
  "un_designated_tier": "1",
- "indicator_number": "2.1.1"
+ "indicator_number": "2.1.1",
+ "source_active_1": true,
+ "source_organisation_1": "World Bank, prevalence of undernourishment (values of 2.5 mean below 2.5)",
+ "source_url_1": "https://data.worldbank.org/country/united-states",
+ "source_url_text_1": "https://data.worldbank.org/country/united-states",
+ "source_title_1": "Alternative source"
 }

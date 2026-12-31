@@ -24,6 +24,8 @@ def main() -> None:
     read = lambda name: (ROOT / "metadata" / name).read_text(encoding="utf-8")
     review = json.loads(read("method_review.json"))
     connectors = json.loads(read("connectors.json"))
+    # Extra series count as connected sources; connectors take precedence.
+    connectors = json.loads(read("series_sources.json")) + connectors
     framework = list(csv.DictReader(read("indicator_registry.csv").splitlines()))
     rows = []
     for record in framework:

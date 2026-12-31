@@ -40,7 +40,7 @@
  "source_organisation_1": "forest area, share of land",
  "source_url_1": "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.FRST.ZS?format=json&per_page=200",
  "source_url_text_1": "https://api.worldbank.org/v2/country/USA/indicator/AG.LND.FRST.ZS?format=json&per_page=200",
- "source_title_1": "Alternative (World Bank)",
+ "source_title_1": "Alternative source",
  "source_active_2": true,
  "source_organisation_2": "Former sdg.data.gov",
  "source_url_2": "",
