@@ -54,8 +54,8 @@ not been downloaded or checked.
 - `BEA_API_KEY` is needed for the international-transactions and GDP-by-industry
   series; other BEA figures come from its open NIPA file. `CENSUS_API_KEY` is
   needed for the ACS managers series.
-- NAEP assessment years are listed in `src/sdg_pipeline/tables.py`; add new ones
-  when NCES releases them.
+- New NAEP results are picked up automatically: each update asks for every year
+  after the last listed one, up to the current year.
 - The GitHub workflow `refresh-and-deploy.yml` is manual and covers only the
   original pipelines and data cards, not this full update.
 - `open_sdg/` passed `sdg-build` 2.3.1's check and build on 31 December 2026

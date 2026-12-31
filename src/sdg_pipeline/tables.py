@@ -26,7 +26,7 @@ POVERTY_URL = (
 )
 NAEP_URL = "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx"
 NAEP_SCALES = {"reading": "RRPCM", "mathematics": "MRPCM"}
-# National main-assessment years; add new ones as NCES releases them.
+# National main-assessment years already released. Later ones are found by asking.
 NAEP_YEARS = "2000,2002,2003,2005,2007,2009,2011,2013,2015,2017,2019,2022,2024"
 BEA_API_URL = "https://apps.bea.gov/api/data"
 MSTI_URL = (
@@ -72,22 +72,46 @@ def _naep_years(subject: str, grade: str) -> str:
     return ",".join(y for y in NAEP_YEARS.split(",") if y not in skip)
 
 
+def _naep_request(subject: str, grade: str, variable: str, years: str) -> tuple[list, str]:
+    query = {
+        "type": "data", "subject": subject, "grade": grade,
+        "subscale": NAEP_SCALES[subject], "variable": variable,
+        "jurisdiction": "NT", "stattype": "ALC:BB", "Year": years,
+    }
+    url = f"{NAEP_URL}?{urllib.parse.urlencode(query)}"
+    result = json.loads(download(url)).get("result")
+    if not isinstance(result, list) or not result:
+        raise ValueError("NAEP returned no results")
+    return [
+        {"variable": variable, "year": r["year"], "group": r["varValue"], "below_basic": r["value"]}
+        for r in result
+    ], url
+
+
+def _later_naep_rows(subject: str, grade: str, variable: str) -> list:
+    """Ask for each year after the listed ones, one at a time.
+
+    NAEP answers "bad request" for a year it has no results for.
+    """
+
+    rows = []
+    last = max(int(y) for y in NAEP_YEARS.split(","))
+    for year in range(last + 1, date.today().year + 1):
+        try:
+            found, _ = _naep_request(subject, grade, variable, str(year))
+        except urllib.error.HTTPError as error:
+            if error.code == 400:
+                continue
+            raise
+        rows += [r for r in found if r["year"] == year and 0 <= r["below_basic"] <= 100]
+    return rows
+
+
 def fetch_naep(subject: str, grade: str, root: Path) -> None:
     rows, url = [], ""
     for variable in ("TOTAL", "GENDER"):
-        query = {
-            "type": "data", "subject": subject, "grade": grade,
-            "subscale": NAEP_SCALES[subject], "variable": variable,
-            "jurisdiction": "NT", "stattype": "ALC:BB", "Year": _naep_years(subject, grade),
-        }
-        url = f"{NAEP_URL}?{urllib.parse.urlencode(query)}"
-        result = json.loads(download(url)).get("result")
-        if not isinstance(result, list) or not result:
-            raise ValueError("NAEP returned no results")
-        rows += [
-            {"variable": variable, "year": r["year"], "group": r["varValue"], "below_basic": r["value"]}
-            for r in result
-        ]
+        found, url = _naep_request(subject, grade, variable, _naep_years(subject, grade))
+        rows += found + _later_naep_rows(subject, grade, variable)
     content = json.dumps(rows, indent=0, sort_keys=True).encode()
     save_snapshot(root / "naep", f"{subject}_{grade}.json", content, url)
 

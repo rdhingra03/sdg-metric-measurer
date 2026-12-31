@@ -5,6 +5,7 @@ import json
 import sys
 import tempfile
 import unittest
+import urllib.error
 from collections import Counter
 from pathlib import Path
 from unittest import mock
@@ -122,6 +123,20 @@ class TableSourceTests(unittest.TestCase):
         rows = [{"A": "All Races"}, {"A": "2024 (2)", "D": "10.7"}, {"A": "2017 (4)", "D": "12.3"},
                 {"A": "2017", "D": "12.9"}, {"A": "White Alone"}, {"A": "2016", "D": "1.0"}]
         self.assertEqual(tables.first_block(rows, "D"), {2024: 10.7, 2017: 12.3})
+
+    def test_new_naep_years_are_found_without_editing_the_list(self):
+        def reply(url):
+            year = url.rsplit("Year=", 1)[1]
+            if year == "2025":
+                raise urllib.error.HTTPError(url, 400, "Bad Request", {}, None)
+            return json.dumps({"result": [{"year": int(year), "varValue": "1", "value": 40}]}).encode()
+
+        with mock.patch.object(tables, "download", side_effect=reply), \
+                mock.patch.object(tables, "NAEP_YEARS", "2024"), \
+                mock.patch.object(tables, "date") as today:
+            today.today.return_value.year = 2026
+            rows = tables._later_naep_rows("reading", "4", "TOTAL")
+        self.assertEqual([r["year"] for r in rows], [2026])
 
     def test_suppressed_naep_years_are_dropped(self):
         rows = [{"variable": "TOTAL", "year": 2002, "group": "1", "below_basic": -899},
