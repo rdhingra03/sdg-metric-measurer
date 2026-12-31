@@ -1,10 +1,13 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "sources": {
   "bea": {
    "result": "ok"
   },
   "bls": {
+   "result": "ok"
+  },
+  "eia": {
    "result": "ok"
   },
   "worldbank:SH.STA.STNT.ZS": {

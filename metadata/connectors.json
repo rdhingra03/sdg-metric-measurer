@@ -1,5 +1,67 @@
 [
  {
+  "indicator": "9.4.1",
+  "role": "primary",
+  "kind": "eia",
+  "codes": [
+   "TETCEUS"
+  ],
+  "bea_codes": [
+   "A191RX"
+  ],
+  "calc": "ratio",
+  "scale": 1000000,
+  "label": "Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",
+  "unit": "metric tons CO2 per million chained 2017 dollars",
+  "history": {}
+ },
+ {
+  "indicator": "7.2.1",
+  "role": "primary",
+  "kind": "eia",
+  "codes": [
+   "RETCBUS",
+   "TETCBUS"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Energy Information Administration, renewable share of primary energy consumption",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "7.3.1",
+  "role": "primary",
+  "kind": "eia",
+  "codes": [
+   "TETCBUS"
+  ],
+  "bea_codes": [
+   "A191RX"
+  ],
+  "calc": "ratio",
+  "scale": 1000,
+  "label": "Energy Information Administration and Bureau of Economic Analysis, energy consumption per dollar of real GDP",
+  "unit": "thousand Btu per chained 2017 dollar",
+  "history": {}
+ },
+ {
+  "indicator": "7.b.1",
+  "role": "primary",
+  "kind": "eia",
+  "codes": [
+   "REGBPUS"
+  ],
+  "bea_codes": [
+   "B230RC"
+  ],
+  "calc": "ratio",
+  "scale": 1000000,
+  "label": "Energy Information Administration and Bureau of Economic Analysis, renewable net summer capacity per resident",
+  "unit": "watts per capita",
+  "history": {}
+ },
+ {
   "indicator": "1.5.2",
   "role": "primary",
   "kind": "bea",

@@ -21,6 +21,8 @@ def main() -> None:
     specs = json.loads((ROOT / "metadata" / "connectors.json").read_text(encoding="utf-8"))
     target = ROOT / "source_data"
     bea = {c for s in specs if s["kind"] == "bea" for c in s["codes"]}
+    bea |= {c for s in specs for c in s.get("bea_codes", [])}
+    eia = sorted({c for s in specs if s["kind"] == "eia" for c in s["codes"]})
     bls = [s for s in specs if s["kind"] == "bls"]
     jobs = {
         "bea": lambda: connectors.fetch_bea(bea, target),
@@ -29,6 +31,7 @@ def main() -> None:
             min(s["start_year"] for s in bls),
             target,
         ),
+        "eia": lambda: connectors.fetch_eia(eia, target),
     }
     for spec in specs:
         if spec["kind"] == "worldbank":

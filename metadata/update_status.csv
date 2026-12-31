@@ -94,10 +94,10 @@ indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_r
 6.b.1,none,,,not connected,not connected,
 7.1.1,alternative,2024,2021,not connected,agrees with history (11 of 11 years),
 7.1.2,UN reference,2024,,not connected,not connected,
-7.2.1,historic,2023,2023,not connected,differs from history (0 of 22 years agree),yes
-7.3.1,historic,2023,2023,not connected,differs from history (9 of 23 years agree),yes
+7.2.1,primary,2025,2023,agrees with history (24 of 24 years),differs from history (0 of 22 years agree),yes
+7.3.1,primary,2025,2023,agrees with history (24 of 24 years),differs from history (9 of 23 years agree),yes
 7.a.1,none,,,not connected,not connected,
-7.b.1,historic,2023,2023,not connected,not connected,
+7.b.1,primary,2025,2023,agrees with history (24 of 24 years),not connected,
 8.1.1,primary,2025,2023,agrees with history (22 of 24 years),agrees with history (21 of 24 years),
 8.2.1,primary,2025,2023,agrees with history (21 of 24 years),differs from history (7 of 24 years agree),yes
 8.3.1,none,,,not connected,not connected,
@@ -121,7 +121,7 @@ indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_r
 9.2.2,historic,2023,2023,not connected,not connected,
 9.3.1,UN reference,2016,,not connected,not connected,
 9.3.2,UN reference,2024,,not connected,not connected,
-9.4.1,historic,2023,2023,not connected,differs from history (0 of 24 years agree),yes
+9.4.1,primary,2025,2023,agrees with history (24 of 24 years),differs from history (0 of 24 years agree),yes
 9.5.1,alternative,2023,2022,not connected,agrees with history (22 of 23 years),
 9.5.2,historic,2021,2021,not connected,differs from history (9 of 22 years agree),yes
 9.a.1,historic,2022,2022,not connected,not connected,

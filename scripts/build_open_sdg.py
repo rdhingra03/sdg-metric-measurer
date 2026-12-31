@@ -58,7 +58,7 @@ def row(year, series, value, unit="", dimensions=None):
         "Year": int(year),
         "Series": series,
         "Units": unit,
-        "dims": {k: v for k, v in (dimensions or {}).items() if v},
+        "dims": {k: str(v).strip() for k, v in (dimensions or {}).items() if str(v or "").strip()},
         "Value": value,
     }
 
@@ -225,6 +225,7 @@ def connector_rows(indicator_id: str, specs: list, sources: list) -> tuple[list,
         rows += [row(year, series, str(value), spec["unit"]) for year, value in values.items()]
         url = {
             "bea": connectors.BEA_URL,
+            "eia": "https://www.eia.gov/totalenergy/data/monthly/",
             "bls": connectors.BLS_URL.format(2),
             "worldbank": connectors.WORLD_BANK_URL.format(spec["codes"][0]),
             "fbi": "https://cde.ucr.cjis.gov/",

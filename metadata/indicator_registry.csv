@@ -94,10 +94,10 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 6.b.1,6,6.b,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,C060b01,,0,,,,
 7.1.1,7,7.1,Proportion of population with access to electricity,C070101,,111,,2024,2024,2021
 7.1.2,7,7.1,Proportion of population with primary reliance on clean fuels and technology,C070102,,75,,,2024,
-7.2.1,7,7.2,Renewable energy share in the total final energy consumption,C070201,,80,,2021,2023,2023
-7.3.1,7,7.3,Energy intensity measured in terms of primary energy and GDP,C070301,,81,,2022,2023,2023
+7.2.1,7,7.2,Renewable energy share in the total final energy consumption,C070201,,106,2025,2021,2023,2023
+7.3.1,7,7.3,Energy intensity measured in terms of primary energy and GDP,C070301,,107,2025,2022,2023,2023
 7.a.1,7,7.a,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",C070a01,,0,,,,
-7.b.1,7,7.b,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),C200208,,199,,,2024,2023
+7.b.1,7,7.b,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),C200208,,225,2025,,2024,2023
 8.1.1,8,8.1,Annual growth rate of real GDP per capita,C080101,,101,2025,2025,2024,2023
 8.2.1,8,8.2,Annual growth rate of real GDP per employed person,C080201,,102,2025,2025,2025,2023
 8.3.1,8,8.3,"Proportion of informal employment in total employment, by sector and sex",C080302,,0,,,,
@@ -121,7 +121,7 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 9.2.2,9,9.2,Manufacturing employment as a proportion of total employment,C090202,,59,,,2025,2023
 9.3.1,9,9.3,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",C090301,,6,,,2016,
 9.3.2,9,9.3,Proportion of small-scale industries with a loan or line of credit,C090302,,1,,,2024,
-9.4.1,9,9.4,CO2 emission per unit of value added,C090401,,145,,2024,2023,2023
+9.4.1,9,9.4,CO2 emission per unit of value added,C090401,,171,2025,2024,2023,2023
 9.5.1,9,9.5,Research and development expenditure as a proportion of GDP,C090501,,90,,2023,2023,2022
 9.5.2,9,9.5,Researchers (in full-time equivalent) per million inhabitants,C090502,,87,,2022,2022,2021
 9.a.1,9,9.a,Total official international support (official development assistance plus other official flows) to infrastructure,C090a01,,23,,,,2022

@@ -2,14 +2,17 @@
 
 import csv
 import sys
+import tempfile
 import unittest
 from collections import Counter
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_open_sdg as build  # noqa: E402
+from sdg_pipeline import browser, connectors  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 
@@ -37,6 +40,10 @@ class BuildHelperTests(unittest.TestCase):
         rows = build.archive_rows("1.5.1", [], skipped)
         self.assertEqual({"1"}, {r["Value"] for r in rows})
         self.assertTrue(skipped["marked not available (archive)"])
+
+    def test_breakdown_values_have_no_surrounding_space(self):
+        item = build.row(2020, "s", "1", dimensions={"Group": " Zoonotic events ", "Sex": "  "})
+        self.assertEqual(item["dims"], {"Group": "Zoonotic events"})
 
     def test_conflicting_duplicates_are_withheld(self):
         skipped = Counter()
@@ -84,6 +91,29 @@ class OpenSdgOutputTests(unittest.TestCase):
         for path in (ROOT / "open_sdg" / "data").glob("indicator_*.csv"):
             header = next(csv.reader(path.read_text(encoding="utf-8").splitlines()))
             self.assertEqual(("Year", "Value"), (header[0], header[-1]), path.name)
+
+
+class EiaBrowserTests(unittest.TestCase):
+    def test_json_is_read_from_the_rendered_page(self):
+        page = '<html><body><pre>{"response": {"data": [{"v": "a &lt; b"}]}}</pre></body></html>'
+        self.assertEqual(browser.parse_page(page)["response"]["data"][0]["v"], "a < b")
+
+    def test_a_refusal_page_is_not_data(self):
+        with self.assertRaises(ValueError):
+            browser.parse_page("<html><body>Access Denied</body></html>")
+
+    def test_saved_eia_file_holds_rows_only(self):
+        reply = {"request": {"params": {"api_key": "secret"}},
+                 "response": {"data": [{"msn": "A", "period": "2024", "value": "1"}]}}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with mock.patch.object(connectors, "get_json", return_value=reply), \
+                    mock.patch.dict("os.environ", {"EIA_API_KEY": "secret"}):
+                connectors.fetch_eia(["A"], root)
+            for path in (root / "eia").iterdir():
+                self.assertNotIn(b"secret", path.read_bytes())
+            spec = {"kind": "eia", "codes": ["A"], "calc": "value"}
+            self.assertEqual(connectors.compute(spec, root), {2024: 1.0})
 
 
 if __name__ == "__main__":

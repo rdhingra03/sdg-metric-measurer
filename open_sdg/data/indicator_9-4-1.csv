@@ -1,28 +1,30 @@
 Year,Series,Units,Activity,Value
-2000,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,418
-2001,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,406
-2002,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,402
-2003,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,396
-2004,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,388
-2005,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,376
-2006,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,361
-2007,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,359
-2008,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,347
-2009,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,331
-2010,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,333
-2011,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,320
-2012,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,300
-2013,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,301
-2014,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,296
-2015,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,280
-2016,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,270
-2017,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,262
-2018,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,261
-2019,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,249
-2020,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,227
-2021,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,229
-2022,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,226
-2023,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,214
+2000,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,417.757677
+2001,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,406.047098
+2002,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,402.136517
+2003,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,395.700783
+2004,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,387.967267
+2005,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,375.754451
+2006,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,360.850155
+2007,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,358.853497
+2008,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,347.009696
+2009,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,330.535913
+2010,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,333.168511
+2011,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,319.887394
+2012,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,300.209273
+2013,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,300.862719
+2014,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,296.468776
+2015,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,279.909883
+2016,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,270.041405
+2017,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,261.634525
+2018,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,261.377101
+2019,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,248.458908
+2020,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,226.046834
+2021,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,227.589049
+2022,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,223.970941
+2023,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,211.167554
+2024,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,204.750165
+2025,"U.S. federal: Energy Information Administration and Bureau of Economic Analysis, energy CO2 emissions per real GDP",metric tons CO2 per million chained 2017 dollars,,206.20946
 2000,Alternative (World Bank): CO2 emissions per unit of GDP (PPP),kg CO2 per constant PPP dollar,,0.381717
 2001,Alternative (World Bank): CO2 emissions per unit of GDP (PPP),kg CO2 per constant PPP dollar,,0.374843
 2002,Alternative (World Bank): CO2 emissions per unit of GDP (PPP),kg CO2 per constant PPP dollar,,0.359113
@@ -48,6 +50,30 @@ Year,Series,Units,Activity,Value
 2022,Alternative (World Bank): CO2 emissions per unit of GDP (PPP),kg CO2 per constant PPP dollar,,0.19798
 2023,Alternative (World Bank): CO2 emissions per unit of GDP (PPP),kg CO2 per constant PPP dollar,,0.184448
 2024,Alternative (World Bank): CO2 emissions per unit of GDP (PPP),kg CO2 per constant PPP dollar,,0.179976
+2000,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,418
+2001,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,406
+2002,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,402
+2003,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,396
+2004,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,388
+2005,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,376
+2006,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,361
+2007,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,359
+2008,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,347
+2009,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,331
+2010,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,333
+2011,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,320
+2012,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,300
+2013,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,301
+2014,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,296
+2015,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,280
+2016,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,270
+2017,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,262
+2018,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,261
+2019,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,249
+2020,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,227
+2021,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,229
+2022,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,226
+2023,Former sdg.data.gov: Total Energy CO2 Emissions per Real Dollar of GDP,,,214
 2000,UN SDG database: Carbon dioxide emissions from fuel combustion (millions of tonnes),Millions of tonnes,Manufacturing excl. coke and refined petroleum products and repair and installation of machinery and equipment,565.49
 2001,UN SDG database: Carbon dioxide emissions from fuel combustion (millions of tonnes),Millions of tonnes,Manufacturing excl. coke and refined petroleum products and repair and installation of machinery and equipment,535.69
 2002,UN SDG database: Carbon dioxide emissions from fuel combustion (millions of tonnes),Millions of tonnes,Manufacturing excl. coke and refined petroleum products and repair and installation of machinery and equipment,468.09

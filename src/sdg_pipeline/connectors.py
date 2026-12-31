@@ -10,11 +10,13 @@ import csv
 import io
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 from datetime import date
 from pathlib import Path
 
+from .browser import get_json
 from .snapshot import USER_AGENT, download, save_snapshot
 
 BEA_URL = "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
@@ -22,6 +24,7 @@ BLS_URL = "https://api.bls.gov/publicAPI/v{}/timeseries/data/"
 WORLD_BANK_URL = "https://api.worldbank.org/v2/country/USA/indicator/{}?format=json&per_page=200"
 FBI_URL = "https://api.usa.gov/crime/fbi/cde/{}?from=01-2000&to=12-{}"
 NASS_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
+EIA_URL = "https://api.eia.gov/v2/total-energy/data/"
 
 
 def fetch_bea(codes: set[str], root: Path) -> None:
@@ -102,6 +105,23 @@ def fetch_nass(description: str, root: Path) -> None:
     save_snapshot(root / "nass", "irrigation_water.json", content, url)
 
 
+def fetch_eia(codes: list[str], root: Path) -> None:
+    """Save annual Monthly Energy Review series. Needs EIA_API_KEY and a browser."""
+
+    query = [("frequency", "annual"), ("data[0]", "value"), ("length", "5000")]
+    query += [("facets[msn][]", code) for code in codes]
+    url = f"{EIA_URL}?{urllib.parse.urlencode(query)}"
+    reply = get_json(f"{url}&api_key={_required_key('EIA_API_KEY')}")
+    # Only the rows are kept: the reply's "request" block repeats the key.
+    rows = (reply.get("response") or {}).get("data") or []
+    missing = set(codes) - {r.get("msn") for r in rows}
+    if missing:
+        raise ValueError(f"EIA returned no rows for {sorted(missing)}")
+    rows.sort(key=lambda r: (r["msn"], r["period"]))
+    content = json.dumps(rows, indent=0, sort_keys=True).encode()
+    save_snapshot(root / "eia", "total_energy_annual.json", content, url)
+
+
 def fetch_world_bank(code: str, root: Path) -> None:
     url = WORLD_BANK_URL.format(code)
     content = download(url)
@@ -133,6 +153,17 @@ def _annual_bls(values: dict[str, str]) -> dict[int, float]:
 
 def _series(spec: dict, root: Path) -> list[dict[int, float]]:
     kind = spec["kind"]
+    if kind == "eia":
+        saved = json.loads((root / "eia" / "total_energy_annual.json").read_bytes())
+        table = {code: {} for code in spec["codes"]}
+        for item in saved:
+            # Years without a figure carry text such as "Not Available".
+            if item["msn"] in table and re.fullmatch(r"-?\d+(\.\d+)?", str(item["value"])):
+                table[item["msn"]][int(item["period"])] = float(item["value"])
+        series = [table[code] for code in spec["codes"]]
+        if "bea_codes" in spec:
+            series += _series({"kind": "bea", "codes": spec["bea_codes"]}, root)
+        return series
     if kind == "bea":
         path = root / "bea" / "nipa_annual_extract.csv"
         table = {code: {} for code in spec["codes"]}

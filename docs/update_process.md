@@ -9,7 +9,7 @@ python scripts/update_data.py
 `--offline` rebuilds `open_sdg/` from the files already saved.
 Keys are read from environment variables: `CENSUS_API_KEY` and `BLS_API_KEY`
 (optional), `GSA_API_KEY` (an api.data.gov key, for FBI data) and
-`NASS_API_KEY`. Without the last two, those sources keep their saved copies.
+`NASS_API_KEY`, plus `EIA_API_KEY` for EIA. Without the last two, those sources keep their saved copies.
 Afterwards, review the changes and commit the ones you accept.
 
 ## Which source is listed first
@@ -46,14 +46,20 @@ not been downloaded or checked.
 
 ## Known limits
 
-- EIA rejects requests from the command line (HTTP 403, before the key is read).
+- EIA refused this project's key from Python and PowerShell (HTTP 403) but
+  answered it from headless Edge, so EIA is read through an installed Edge or
+  Chrome (`SDG_BROWSER` overrides the choice). The cause of the refusal is not
+  known. The key is briefly visible in the local process list during a request.
 - FBI figures cover only agencies that reported, and exclude the current year.
-- `BEA_API_KEY` is not used yet.
+- `BEA_API_KEY` is not used yet; BEA figures come from its open NIPA file.
 - The GitHub workflow `refresh-and-deploy.yml` is manual and covers only the
   original pipelines and data cards, not this full update.
-- `open_sdg/` follows the Open SDG layout but has not been checked or built with
-  `sdg-build`. To do so: `pip install -r open_sdg/requirements.txt`, then in
-  `open_sdg/` run `python scripts/check_data.py` and `python scripts/build_data.py`.
+- `open_sdg/` passed `sdg-build` 2.3.1's check and build on 31 December 2026
+  under Python 3.13. `sdg-build` requires pandas 1.x, which has no build for
+  3.13, so it ran with pandas 2 and two removed pandas functions restored in the
+  scratch environment. To repeat it on a Python that supports pandas 1.x:
+  `pip install -r open_sdg/requirements.txt`, then in `open_sdg/` run
+  `python scripts/check_data.py` and `python scripts/build_data.py`.
 
 After changing `method_review.json` or the connectors, rebuild the catalog with
 `python scripts/build_source_catalog.py`.
