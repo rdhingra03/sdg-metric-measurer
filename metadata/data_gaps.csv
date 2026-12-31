@@ -9,13 +9,10 @@ indicator_id,name,latest_year
 1.b.1,Pro-poor public social spending,2016
 2.2.3,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",2023
 2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",
-2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,
-2.3.2,"Average income of small-scale food producers, by sex and indigenous status",
 2.a.2,Total official flows (official development assistance plus other official flows) to the agriculture sector,2022
 2.b.1,Agricultural export subsidies,2015
 3.1.1,Maternal mortality ratio,2023
 3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",2022
-3.3.3,"Malaria incidence per 1,000 population",
 3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",2022
 3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",2022
 3.7.1,Proportion of women of reproductive age (aged 15–49 years) who have their need for family planning satisfied with modern methods,2018
@@ -35,7 +32,6 @@ indicator_id,name,latest_year
 4.c.1,"Proportion of teachers with the minimum required qualifications, by education level",2023
 5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",2023
 5.2.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",2022
-5.3.1,Proportion of women aged 20–24 years who were married or in a union before age 15 and before age 18,
 5.3.2,"Proportion of girls and women aged 15–49 years who have undergone female genital mutilation, by age",
 5.4.1,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",2023
 5.6.1,"Proportion of women aged 15–49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",
@@ -48,14 +44,11 @@ indicator_id,name,latest_year
 6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,2023
 6.5.1,Degree of integrated water resources management,2023
 6.5.2,Proportion of transboundary basin area with an operational arrangement for water cooperation,2023
-6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,
 6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,
-7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",
 8.3.1,"Proportion of informal employment in total employment, by sector and sex",
-8.4.1,"Material footprint, material footprint per capita, and material footprint per GDP",
 8.7.1,"Proportion and number of children aged 5–17 years engaged in child labour, by sex and age",2023
 8.9.1,Tourism direct GDP as a proportion of total GDP and in growth rate,2023
-8.9.2,Employed persons in the tourism industries,
+8.9.2,Employed persons in the tourism industries,2023
 9.1.1,Proportion of the rural population who live within 2 km of an all-season road,
 9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",2016
 9.5.2,Researchers (in full-time equivalent) per million inhabitants,2023
@@ -64,7 +57,6 @@ indicator_id,name,latest_year
 10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,2020
 10.7.1,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,
 10.7.2,"Proportion of countries with migration policies that facilitate orderly, safe, regular and responsible migration and mobility of people",
-11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",
 11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",2021
 11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",2021
 11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",2015
@@ -75,7 +67,6 @@ indicator_id,name,latest_year
 11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,2021
 11.c.1,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",
 12.1.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",2023
-12.2.1,"Material footprint, material footprint per capita, and material footprint per GDP",
 12.3.1,(a) Food loss index and (b) food waste index,2022
 12.4.2,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",2021
 12.5.1,"National recycling rate, tons of material recycled",2018
@@ -106,7 +97,7 @@ indicator_id,name,latest_year
 16.1.3,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",2023
 16.1.4,Proportion of population that feel safe walking alone around the area they live after dark,2023
 16.2.1,Proportion of children aged 1–17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,
-16.2.3,Proportion of young women and men aged 18–29 years who experienced sexual violence by age 18,
+16.2.3,Proportion of young women and men aged 18–29 years who experienced sexual violence by age 18,2017
 16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",2023
 16.3.2,Unsentenced detainees as a proportion of overall prison population,2023
 16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",
@@ -116,7 +107,6 @@ indicator_id,name,latest_year
 16.6.1,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",
 16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",
 16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,2020
-17.9.1,Dollar value of official development assistance committed to developing countries,
 17.14.1,Number of countries with mechanisms in place to enhance policy coherence of sustainable development,
 17.17.1,Amount in United States dollars committed to public-private partnerships for infrastructure,
 17.18.3,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",2020

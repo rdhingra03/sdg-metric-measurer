@@ -6,8 +6,13 @@
  },
  "nipa_annual_extract.csv": {
   "retrieved": "2026-12-31",
-  "sha256": "6fb3757a70da4c694a4f0368c997ed83e3d0672bc2c689e9addeaa7ff84ce073",
+  "sha256": "d3ba53d8eb04a3c513912b276fe93184fc2464f1b2705f0a8bee59ac67872b30",
   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
+ },
+ "tourism_employment.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "ac8fea06a61a0c4465c78a44161bdb236b118468d6b41b546286c5e002c56719",
+  "url": "https://www.bea.gov/tourism-satellite-accounts-data-sheets"
  },
  "value_added_share.json": {
   "retrieved": "2026-12-31",

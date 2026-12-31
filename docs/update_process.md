@@ -52,6 +52,11 @@ is no original data. They are not compared with it, and some measure something
 related, not the same thing. `metadata/data_gaps.csv`, rebuilt on each run,
 lists indicators with no data or none newer than three years ago.
 
+Series for formerly empty indicators are in `src/sdg_pipeline/federal.py`
+(USDA, CDC, Census, BEA and OECD). `GSA_API_KEY` is also used for USDA.
+`metadata/gap_research.json` records what was checked for the indicators still
+empty. It is written by hand and does not update itself.
+
 ## Known limits
 
 - EIA refused this project's key from Python and PowerShell (HTTP 403) but

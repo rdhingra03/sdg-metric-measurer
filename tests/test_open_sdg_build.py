@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_open_sdg as build  # noqa: E402
-from sdg_pipeline import browser, connectors, series, tables  # noqa: E402
+from sdg_pipeline import browser, connectors, federal, series, tables  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 
@@ -164,6 +164,30 @@ class ExtraSeriesTests(unittest.TestCase):
             path.write_bytes(content)
             self.assertEqual(series.rows(spec, Path(folder)),
                              [{"year": 2025, "value": "4.2", "dimensions": {}}])
+
+
+class FederalSeriesTests(unittest.TestCase):
+    def test_malaria_uses_the_last_week_of_a_finished_year(self):
+        reports = [{"year": "2024", "week": "51", "m3": "10"}, {"year": "2024", "week": "52", "m3": "20"},
+                   {"year": "2999", "week": "1", "m3": "5"}]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "cdc").mkdir()
+            (root / "bea").mkdir()
+            (root / "cdc" / "nndss_malaria.json").write_text(json.dumps(reports), encoding="utf-8")
+            (root / "bea" / "nipa_annual_extract.csv").write_text('B230RC,2024,"1,000"\n', encoding="utf-8")
+            rows = federal.rows({"kind": "nndss_malaria", "code": "malaria"}, root)
+        self.assertEqual(rows, [{"year": 2024, "value": "0.02", "dimensions": {}}])
+
+    def test_ever_married_share(self):
+        row = {column: "0" for column in federal.EVER_MARRIED}
+        row |= {federal.EVER_MARRIED[0]: "1", federal.NEVER_MARRIED: "99"}
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "census").mkdir()
+            (Path(folder) / "census" / "acs_marriage_15_17.json").write_text(
+                json.dumps({"2024": row}), encoding="utf-8")
+            rows = federal.rows({"kind": "acs_marriage", "code": "female_15_17"}, Path(folder))
+        self.assertEqual(rows[0]["value"], "1.0")
 
 
 if __name__ == "__main__":

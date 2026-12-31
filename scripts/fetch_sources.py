@@ -22,6 +22,9 @@ def main() -> None:
     target = ROOT / "source_data"
     bea = {c for s in specs if s["kind"] == "bea" for c in s["codes"]}
     bea |= {c for s in specs for c in s.get("bea_codes", [])}
+    extra = json.loads((ROOT / "metadata" / "series_sources.json").read_text(encoding="utf-8"))
+    if any(s["kind"] in ("nipa_per_capita", "nndss_malaria") for s in extra):
+        bea |= {"B230RC"} | {s["code"] for s in extra if s["kind"] == "nipa_per_capita"}
     eia = sorted({c for s in specs if s["kind"] == "eia" for c in s["codes"]})
     bls = [s for s in specs if s["kind"] == "bls"]
     jobs = {
@@ -58,7 +61,8 @@ def main() -> None:
     if codes("acs"):
         jobs["acs"] = lambda: tables.fetch_acs(target)
     for spec in json.loads((ROOT / "metadata" / "series_sources.json").read_text(encoding="utf-8")):
-        name = f"{spec['kind']}:{spec['code']}"
+        shared = ("ers_farm", "oecd_material", "oecd_aid", "nipa_per_capita")
+        name = spec["kind"] if spec["kind"] in shared else f"{spec['kind']}:{spec['code']}"
         jobs.setdefault(name, lambda s=spec: series.fetch(s, target))
     status = {}
     for name, job in jobs.items():

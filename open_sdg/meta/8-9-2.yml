@@ -1,8 +1,13 @@
 {
  "indicator_number": "8.9.2",
  "indicator_name": "Employed persons in the tourism industries",
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "8",
  "target_id": "8.9",
- "published": true
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "Bureau of Economic Analysis, direct tourism employment",
+ "source_url_1": "https://www.bea.gov/tourism-satellite-accounts-data-sheets",
+ "source_url_text_1": "https://www.bea.gov/tourism-satellite-accounts-data-sheets",
+ "source_title_1": "U.S. federal"
 }

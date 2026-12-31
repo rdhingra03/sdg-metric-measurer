@@ -12,12 +12,17 @@
  "national_geographical_coverage": "United States",
  "published": true,
  "rationale_interpretation": "Protecting and safeguarding the world's cultural and natural heritage require public investment at different level of governmental including at city level. This indicator would allow insight whether countries are maintaining, expanding or decreasing their efforts for safeguarding their cultural natural heritage.",
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "11",
  "target": "Strengthen efforts to protect and safeguard the world's cultural and natural heritage.",
  "target_id": "11.4",
  "title": "Total expenditure (public and private) per capita spent on the preservation, protection and conservation of all cultural and natural heritage, by type of heritage (cultural, natural, mixed and World Heritage Centre designation), level of government (national, regional and local/municipal), type of expenditure (operating expenditure/investment) and type of private funding (donations in kind, private nonprofit sector and sponsorship)",
  "un_custodial_agency": "UNESCO-UIS (Partnering Agencies:  IUCN)",
  "un_designated_tier": "3",
- "indicator_number": "11.4.1"
+ "indicator_number": "11.4.1",
+ "source_active_1": true,
+ "source_organisation_1": "Bureau of Economic Analysis, government current spending on recreation and culture per resident",
+ "source_url_1": "https://apps.bea.gov/iTable/?reqid=19",
+ "source_url_text_1": "https://apps.bea.gov/iTable/?reqid=19",
+ "source_title_1": "U.S. federal"
 }

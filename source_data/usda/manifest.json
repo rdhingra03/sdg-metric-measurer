@@ -1,0 +1,7 @@
+{
+ "arms_farms.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "870a65e8e646fe6ef6096ab855a8b8c2babe17535436fed73e1490b64791a11d",
+  "url": "https://api.ers.usda.gov/data/arms/surveydata"
+ }
+}

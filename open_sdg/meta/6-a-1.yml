@@ -12,12 +12,17 @@
  "national_geographical_coverage": "United States",
  "published": true,
  "rationale_interpretation": "Target 6.a includes many elements. The amount of water and sanitation-related Official Development Assistance (ODA) is a quantifiable measurement as a proxy for \"international cooperation and capacity development support\" in financial terms, because this data are readily available from the Creditor Reporting System (CRS) of the Organisation for Economic Co-operation and Development (OECD). \nIt is essential to be able to assess ODA in proportion with information about the government coordinated spending plan in proportion of ODA to gain a better understanding of how much countries depend/rely on ODA and highlighting countries total water and sanitation budgets over time.",
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "6",
  "target": "By 2030, expand international cooperation and capacity-building support to developing countries in water- and sanitation-related activities and programmes, including water harvesting, desalination, water efficiency, wastewater treatment, recycling and reuse technologies.",
  "target_id": "6.a",
  "title": "Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan",
  "un_custodial_agency": "WHO, UNEP, OECD (Partnering Agencies: UN Water)",
  "un_designated_tier": "1",
- "indicator_number": "6.a.1"
+ "indicator_number": "6.a.1",
+ "source_active_1": true,
+ "source_organisation_1": "OECD, U.S. bilateral aid committed for water supply and sanitation",
+ "source_url_1": "https://data-explorer.oecd.org/",
+ "source_url_text_1": "https://data-explorer.oecd.org/",
+ "source_title_1": "Alternative source"
 }

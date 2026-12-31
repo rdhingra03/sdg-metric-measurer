@@ -181,8 +181,8 @@ def fetch_acs(root: Path, first_year: int = 2010) -> None:
     save_snapshot(root / "census", "acs_managers.json", content, ACS_URL.format("YEAR"))
 
 
-def sheet_rows(content: bytes) -> list[dict[str, str]]:
-    """Return the first worksheet of an .xlsx file as {column letter: text} rows."""
+def sheet_rows(content: bytes, number: int = 1) -> list[dict[str, str]]:
+    """Return one worksheet of an .xlsx file as {column letter: text} rows."""
 
     with zipfile.ZipFile(io.BytesIO(content)) as book:
         shared = ElementTree.fromstring(book.read("xl/sharedStrings.xml"))
@@ -190,7 +190,7 @@ def sheet_rows(content: bytes) -> list[dict[str, str]]:
             "".join(t.text or "" for t in item.iter(f"{SHEET}t"))
             for item in shared.iter(f"{SHEET}si")
         ]
-        sheet = ElementTree.fromstring(book.read("xl/worksheets/sheet1.xml"))
+        sheet = ElementTree.fromstring(book.read(f"xl/worksheets/sheet{number}.xml"))
     rows = []
     for row in sheet.iter(f"{SHEET}row"):
         cells = {}

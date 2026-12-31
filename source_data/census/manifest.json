@@ -4,6 +4,11 @@
   "sha256": "6f2f4dd3634eeff41a1ea4b0ef6fb57c964b28bd4ac852dd59d3205eaaad96a3",
   "url": "https://api.census.gov/data/YEAR/acs/acs1?get=B24020_005E,B24020_156E&for=us:1"
  },
+ "acs_marriage_15_17.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "83f2daeb871fb1a961d2198f2ba2b812962f39fac313a711d853a106b261e965",
+  "url": "https://api.census.gov/data/YEAR/acs/acs1"
+ },
  "hstpov2.xlsx": {
   "retrieved": "2026-12-31",
   "sha256": "291be705f17706b9d9ce34467afd7a65e65a4745d8d7ca969c0206f24b8d438b",

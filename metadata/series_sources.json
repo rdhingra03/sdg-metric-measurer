@@ -462,5 +462,117 @@
   "code": "Passenger-Miles",
   "label": "Bureau of Transportation Statistics, passenger travel by mode",
   "unit": "millions of passenger-kilometres"
+ },
+ {
+  "indicator": "2.3.1",
+  "role": "primary",
+  "kind": "ers_farm",
+  "code": "vprodtot_per_farm",
+  "label": "USDA Economic Research Service, value of production per small farm (sales under $100,000)",
+  "unit": "dollars per farm"
+ },
+ {
+  "indicator": "2.3.2",
+  "role": "primary",
+  "kind": "ers_farm",
+  "code": "infi",
+  "label": "USDA Economic Research Service, average net farm income of small farms (sales under $100,000)",
+  "unit": "dollars per farm"
+ },
+ {
+  "indicator": "3.3.3",
+  "role": "primary",
+  "kind": "nndss_malaria",
+  "code": "malaria",
+  "label": "CDC, reported malaria cases, mostly acquired abroad (provisional)",
+  "unit": "per 1,000 residents"
+ },
+ {
+  "indicator": "5.3.1",
+  "role": "primary",
+  "kind": "acs_marriage",
+  "code": "female_15_17",
+  "label": "Census Bureau ACS, girls aged 15-17 who have ever married",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.9.2",
+  "role": "primary",
+  "kind": "bea_tourism",
+  "code": "direct",
+  "label": "Bureau of Economic Analysis, direct tourism employment",
+  "unit": "thousands of employees"
+ },
+ {
+  "indicator": "11.4.1",
+  "role": "primary",
+  "kind": "nipa_per_capita",
+  "code": "G16028",
+  "label": "Bureau of Economic Analysis, government current spending on recreation and culture per resident",
+  "unit": "dollars per person"
+ },
+ {
+  "indicator": "16.2.3",
+  "role": "primary",
+  "kind": "yrbs",
+  "code": "forced_sex",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever physically forced to have sex",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.4.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T",
+  "label": "OECD, material footprint",
+  "unit": "tonnes"
+ },
+ {
+  "indicator": "8.4.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T_PS",
+  "label": "OECD, material footprint per person",
+  "unit": "tonnes per person"
+ },
+ {
+  "indicator": "12.2.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T",
+  "label": "OECD, material footprint",
+  "unit": "tonnes"
+ },
+ {
+  "indicator": "12.2.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T_PS",
+  "label": "OECD, material footprint per person",
+  "unit": "tonnes per person"
+ },
+ {
+  "indicator": "6.a.1",
+  "role": "alternative",
+  "kind": "oecd_aid",
+  "code": "140",
+  "label": "OECD, U.S. bilateral aid committed for water supply and sanitation",
+  "unit": "current U.S. dollars"
+ },
+ {
+  "indicator": "7.a.1",
+  "role": "alternative",
+  "kind": "oecd_aid",
+  "code": "230",
+  "label": "OECD, U.S. bilateral aid committed for all energy (not only clean energy)",
+  "unit": "current U.S. dollars"
+ },
+ {
+  "indicator": "17.9.1",
+  "role": "alternative",
+  "kind": "oecd_aid",
+  "code": "1000",
+  "label": "OECD, U.S. bilateral official development assistance committed, all sectors",
+  "unit": "current U.S. dollars"
  }
 ]

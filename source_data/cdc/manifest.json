@@ -1,0 +1,12 @@
+{
+ "nndss_malaria.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "b6feb8965ebbd4b7ea4176db6c635180dcca1ad5a571dc9b250dd1bdb627475f",
+  "url": "https://data.cdc.gov/resource/x9gk-5huc.json?%24where=label%3D%27Malaria%27+AND+states%3D%27US+RESIDENTS%27&%24limit=5000"
+ },
+ "yrbs_forced_sex.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "c26289b398cb05dd2c609a6279d4bf91da95fe56410ed7c3983d9ec8512996b4",
+  "url": "https://data.cdc.gov/resource/svam-8dhg.json?%24where=locationabbr%3D%27XX%27+AND+greater_risk_question%3D%27Were+ever+physically+forced+to+have+sexual+intercourse%27+AND+race%3D%27Total%27+AND+grade%3D%27Total%27&%24limit=500"
+ }
+}

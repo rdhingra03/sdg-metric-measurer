@@ -8,12 +8,17 @@
  "indicator_sort_order": "02-03-02",
  "national_geographical_coverage": "United States",
  "published": true,
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "2",
  "target": "By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets and opportunities for value addition and nonfarm employment.",
  "target_id": "2.3",
  "title": "Average income of small-scale food producers, by sex and indigenous status",
  "un_custodial_agency": "FAO (Partnering Agencies: World Bank)",
  "un_designated_tier": "3",
- "indicator_number": "2.3.2"
+ "indicator_number": "2.3.2",
+ "source_active_1": true,
+ "source_organisation_1": "USDA Economic Research Service, average net farm income of small farms (sales under $100,000)",
+ "source_url_1": "https://www.ers.usda.gov/data-products/arms-farm-financial-and-crop-production-practices",
+ "source_url_text_1": "https://www.ers.usda.gov/data-products/arms-farm-financial-and-crop-production-practices",
+ "source_title_1": "U.S. federal"
 }

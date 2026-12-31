@@ -86,16 +86,14 @@
    "result": "ok"
   },
   "fbi:summarized/national/HOM": {
-   "result": "failed",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "result": "ok"
   },
   "fbi:nibrs/national/64A": {
-   "result": "failed",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "result": "ok"
   },
   "fbi:nibrs/national/64B": {
    "result": "failed",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "nass": {
    "result": "ok"
@@ -266,6 +264,27 @@
    "result": "ok"
   },
   "bts:Passenger-Miles": {
+   "result": "ok"
+  },
+  "ers_farm": {
+   "result": "ok"
+  },
+  "nndss_malaria:malaria": {
+   "result": "ok"
+  },
+  "acs_marriage:female_15_17": {
+   "result": "ok"
+  },
+  "bea_tourism:direct": {
+   "result": "ok"
+  },
+  "nipa_per_capita": {
+   "result": "ok"
+  },
+  "yrbs:forced_sex": {
+   "result": "ok"
+  },
+  "oecd_material": {
    "result": "ok"
   }
  }

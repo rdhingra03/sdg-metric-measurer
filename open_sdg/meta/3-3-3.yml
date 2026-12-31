@@ -8,8 +8,13 @@
  "date_metadata_updated": "August, 2, 2024",
  "indicator_number": "3.3.3",
  "indicator_name": "Malaria incidence per 1,000 population",
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "3",
  "target_id": "3.3",
- "published": true
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "CDC, reported malaria cases, mostly acquired abroad (provisional)",
+ "source_url_1": "https://data.cdc.gov/d/x9gk-5huc",
+ "source_url_text_1": "https://data.cdc.gov/d/x9gk-5huc",
+ "source_title_1": "U.S. federal"
 }
