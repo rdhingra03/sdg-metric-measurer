@@ -51,8 +51,8 @@ data_fields:
   series: ''
 date_formats: []
 disclaimer:
-  phase: Unofficial preview
-  message: A local test build. This is not a U.S. government website.
+  phase: US SDG Indicators Recovered
+  message: This is not a U.S. government website.
   hidden: false
 email_contacts:
   questions: ''
