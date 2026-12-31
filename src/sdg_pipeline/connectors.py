@@ -16,6 +16,7 @@ import urllib.request
 from datetime import date
 from pathlib import Path
 
+from . import tables
 from .browser import get_json
 from .snapshot import USER_AGENT, download, save_snapshot
 
@@ -153,6 +154,10 @@ def _annual_bls(values: dict[str, str]) -> dict[int, float]:
 
 def _series(spec: dict, root: Path) -> list[dict[int, float]]:
     kind = spec["kind"]
+    if (series := tables.read(spec, root)) is not None:
+        if "bea_codes" in spec:
+            series += _series({"kind": "bea", "codes": spec["bea_codes"]}, root)
+        return series
     if kind == "eia":
         saved = json.loads((root / "eia" / "total_energy_annual.json").read_bytes())
         table = {code: {} for code in spec["codes"]}

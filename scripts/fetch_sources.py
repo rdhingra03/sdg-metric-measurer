@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from sdg_pipeline import connectors  # noqa: E402
+from sdg_pipeline import connectors, tables  # noqa: E402
 
 
 def main() -> None:
@@ -43,6 +43,20 @@ def main() -> None:
         elif spec["kind"] == "nass":
             item = spec["codes"][0]
             jobs["nass"] = lambda item=item: connectors.fetch_nass(item, target)
+    def codes(kind):
+        return [s["codes"] for s in specs if s["kind"] == kind]
+
+    for table in sorted({c[0] for c in codes("census_poverty")}):
+        jobs[f"census_poverty:{table}"] = lambda t=table: tables.fetch_census_poverty(t, target)
+    for subject, grade in sorted({(c[0], c[1]) for c in codes("naep")}):
+        jobs[f"naep:{subject}:{grade}"] = lambda s=subject, g=grade: tables.fetch_naep(s, g, target)
+    for kind, fetch in (("bea_ita", tables.fetch_bea_ita), ("bea_industry", tables.fetch_bea_industry)):
+        if wanted := sorted({c for group in codes(kind) for c in group}):
+            jobs[kind] = lambda f=fetch, w=wanted: f(w, target)
+    if codes("msti"):
+        jobs["msti"] = lambda: tables.fetch_msti(target)
+    if codes("acs"):
+        jobs["acs"] = lambda: tables.fetch_acs(target)
     status = {}
     for name, job in jobs.items():
         try:

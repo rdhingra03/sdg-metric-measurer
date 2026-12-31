@@ -1,23 +1,30 @@
 Year,Series,Units,Value
-2000,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.229
-2001,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.25
-2002,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.254
-2003,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.245
-2004,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.249
-2005,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.24
-2006,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.249
-2007,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.256
-2008,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.261
-2009,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.251
-2010,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.246
-2011,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.234
-2012,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.233
-2013,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.236
-2014,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.239
-2015,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.243
-2016,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.246
-2017,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.248
-2018,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.248
+2000,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.228681
+2001,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.250484
+2002,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.253873
+2003,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.244709
+2004,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.248699
+2005,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.240391
+2006,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.248488
+2007,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.255136
+2008,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.260429
+2009,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.253114
+2010,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.245857
+2011,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.236645
+2012,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.234177
+2013,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.235731
+2014,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.234505
+2015,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.240645
+2016,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.242245
+2017,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.240479
+2018,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.240181
+2019,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.244545
+2020,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.241845
+2021,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.232782
+2022,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.23884
+2023,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.243827
+2024,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.251207
+2025,"U.S. federal: Bureau of Economic Analysis, personal transfers paid as a share of GDP",percent of GDP,0.241328
 2000,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.042874
 2001,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.042648
 2002,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.041815
@@ -44,6 +51,25 @@ Year,Series,Units,Value
 2023,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.030214
 2024,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.030811
 2025,"Alternative (World Bank): personal remittances received, share of GDP",percent of GDP,0.030371
+2000,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.229
+2001,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.25
+2002,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.254
+2003,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.245
+2004,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.249
+2005,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.24
+2006,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.249
+2007,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.256
+2008,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.261
+2009,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.251
+2010,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.246
+2011,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.234
+2012,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.233
+2013,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.236
+2014,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.239
+2015,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.243
+2016,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.246
+2017,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.248
+2018,Former sdg.data.gov: Personal transfers as a percentage of GDP,Share,0.248
 2000,UN SDG database: Volume of remittances (in United States dollars) as a proportion of total GDP (%),Percentage,0.04287
 2001,UN SDG database: Volume of remittances (in United States dollars) as a proportion of total GDP (%),Percentage,0.04265
 2002,UN SDG database: Volume of remittances (in United States dollars) as a proportion of total GDP (%),Percentage,0.04181

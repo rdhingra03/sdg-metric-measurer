@@ -18,8 +18,13 @@
  "target_id": "17.4",
  "published": true,
  "source_active_1": true,
- "source_organisation_1": "Former sdg.data.gov",
- "source_url_1": "",
- "source_url_text_1": "",
- "source_title_1": "Former sdg.data.gov"
+ "source_organisation_1": "Bureau of Economic Analysis, net U.S. acquisition of debt securities over exports",
+ "source_url_1": "https://apps.bea.gov/iTable/?reqid=62",
+ "source_url_text_1": "https://apps.bea.gov/iTable/?reqid=62",
+ "source_title_1": "U.S. federal",
+ "source_active_2": true,
+ "source_organisation_2": "Former sdg.data.gov",
+ "source_url_2": "",
+ "source_url_text_2": "",
+ "source_title_2": "Former sdg.data.gov"
 }

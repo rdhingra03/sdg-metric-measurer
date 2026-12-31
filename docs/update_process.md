@@ -51,7 +51,11 @@ not been downloaded or checked.
   Chrome (`SDG_BROWSER` overrides the choice). The cause of the refusal is not
   known. The key is briefly visible in the local process list during a request.
 - FBI figures cover only agencies that reported, and exclude the current year.
-- `BEA_API_KEY` is not used yet; BEA figures come from its open NIPA file.
+- `BEA_API_KEY` is needed for the international-transactions and GDP-by-industry
+  series; other BEA figures come from its open NIPA file. `CENSUS_API_KEY` is
+  needed for the ACS managers series.
+- NAEP assessment years are listed in `src/sdg_pipeline/tables.py`; add new ones
+  when NCES releases them.
 - The GitHub workflow `refresh-and-deploy.yml` is manual and covers only the
   original pipelines and data cards, not this full update.
 - `open_sdg/` passed `sdg-build` 2.3.1's check and build on 31 December 2026

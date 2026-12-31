@@ -1,6 +1,7 @@
 """Checks for the registry parser and the Open SDG build helpers."""
 
 import csv
+import json
 import sys
 import tempfile
 import unittest
@@ -12,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_open_sdg as build  # noqa: E402
-from sdg_pipeline import browser, connectors  # noqa: E402
+from sdg_pipeline import browser, connectors, tables  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 
@@ -114,6 +115,22 @@ class EiaBrowserTests(unittest.TestCase):
                 self.assertNotIn(b"secret", path.read_bytes())
             spec = {"kind": "eia", "codes": ["A"], "calc": "value"}
             self.assertEqual(connectors.compute(spec, root), {2024: 1.0})
+
+
+class TableSourceTests(unittest.TestCase):
+    def test_first_block_keeps_the_revised_year_and_stops_at_the_next_group(self):
+        rows = [{"A": "All Races"}, {"A": "2024 (2)", "D": "10.7"}, {"A": "2017 (4)", "D": "12.3"},
+                {"A": "2017", "D": "12.9"}, {"A": "White Alone"}, {"A": "2016", "D": "1.0"}]
+        self.assertEqual(tables.first_block(rows, "D"), {2024: 10.7, 2017: 12.3})
+
+    def test_suppressed_naep_years_are_dropped(self):
+        rows = [{"variable": "TOTAL", "year": 2002, "group": "1", "below_basic": -899},
+                {"variable": "TOTAL", "year": 2022, "group": "1", "below_basic": 37.4}]
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "naep").mkdir()
+            (Path(folder) / "naep" / "reading_4.json").write_text(json.dumps(rows), encoding="utf-8")
+            spec = {"kind": "naep", "codes": ["reading", "4", "TOTAL", "1"], "calc": "value"}
+            self.assertEqual(connectors.compute(spec, Path(folder)), {2022: 62.6})
 
 
 if __name__ == "__main__":

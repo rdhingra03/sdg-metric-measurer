@@ -1,6 +1,6 @@
 indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_federal,latest_year_alternative,latest_year_un,latest_year_archive
 1.1.1,1,1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",C010101,,62,,,2024,
-1.2.1,1,1.2,"Proportion of population living below the national poverty line, by sex and age",C010201,,138,,,,2022
+1.2.1,1,1.2,"Proportion of population living below the national poverty line, by sex and age",C010201,,294,2025,,,2022
 1.2.2,1,1.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",C010202,,0,,,,
 1.3.1,1,1.3,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",C010301,,449,,,2023,2023
 1.4.1,1,1.4,Proportion of population living in households with access to basic services,C010401,,140,,,2024,
@@ -55,7 +55,7 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 3.c.1,3,3.c,Health worker density and distribution,C030c01,,180,,,2024,2016
 3.d.1,3,3.d,International Health Regulations (IHR) capacity and health emergency preparedness,C030d01,,204,,,2024,
 3.d.2,3,3.d,Percentage of bloodstream infections due to selected antimicrobial-resistant organisms,C030d02,,0,,,,
-4.1.1,4,4.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",C040101,,207,,,2023,2022
+4.1.1,4,4.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",C040101,,354,2024,,2023,2022
 4.1.2,4,4.1,"Completion rate (primary education, lower secondary education, upper secondary education)",C040102,,378,,,2024,
 4.2.1,4,4.2,"Proportion of children aged 24–59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",C040201,,1,,,,2010
 4.2.2,4,4.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",C040202,,238,2024,,2022,2022
@@ -74,7 +74,7 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 5.3.2,5,5.3,"Proportion of girls and women aged 15–49 years who have undergone female genital mutilation, by age",C050302,,0,,,,
 5.4.1,5,5.4,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",C050401,,2120,,,2023,2023
 5.5.1,5,5.5,Proportion of seats held by women in (a) national parliaments and (b) local governments,C050501,,105,,2025,2026,2020
-5.5.2,5,5.5,Proportion of women in managerial positions,C050502,,85,,,2025,2022
+5.5.2,5,5.5,Proportion of women in managerial positions,C050502,,100,2025,,2025,2022
 5.6.1,5,5.6,"Proportion of women aged 15–49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",C050601,,0,,,,
 5.6.2,5,5.6,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",C050602,,0,,,,
 5.a.1,5,5.a,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",C050a01,,0,,,,
@@ -117,13 +117,13 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 8.b.1,8,8.b,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",C080b01,,1,,,2025,
 9.1.1,9,9.1,Proportion of the rural population who live within 2 km of an all-season road,C090101,,0,,,,
 9.1.2,9,9.1,"Passenger and freight volumes, by mode of transport",C090102,,129,,,2024,2017
-9.2.1,9,9.2,Manufacturing value added as a proportion of GDP and per capita,C090201,,150,,2024,2025,2023
+9.2.1,9,9.2,Manufacturing value added as a proportion of GDP and per capita,C090201,,176,2025,2024,2025,2023
 9.2.2,9,9.2,Manufacturing employment as a proportion of total employment,C090202,,59,,,2025,2023
 9.3.1,9,9.3,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",C090301,,6,,,2016,
 9.3.2,9,9.3,Proportion of small-scale industries with a loan or line of credit,C090302,,1,,,2024,
 9.4.1,9,9.4,CO2 emission per unit of value added,C090401,,171,2025,2024,2023,2023
-9.5.1,9,9.5,Research and development expenditure as a proportion of GDP,C090501,,90,,2023,2023,2022
-9.5.2,9,9.5,Researchers (in full-time equivalent) per million inhabitants,C090502,,87,,2022,2022,2021
+9.5.1,9,9.5,Research and development expenditure as a proportion of GDP,C090501,,115,2024,2023,2023,2022
+9.5.2,9,9.5,Researchers (in full-time equivalent) per million inhabitants,C090502,,111,2023,2022,2022,2021
 9.a.1,9,9.a,Total official international support (official development assistance plus other official flows) to infrastructure,C090a01,,23,,,,2022
 9.b.1,9,9.b,Proportion of medium and high-tech industry value added in total value added,C090b01,,24,,,2023,
 9.c.1,9,9.c,"Proportion of population covered by a mobile network, by technology",C090c01,,66,,,2024,2016
@@ -230,8 +230,8 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 17.1.2,17,17.1,Proportion of domestic budget funded by domestic taxes,C170102,,24,,,2023,
 17.2.1,17,17.2,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",C170201,,260,2024,,2025,
 17.3.1,17,17.3,Additional financial resources mobilized for developing countries from multiple sources,C170304,,35,,,2024,
-17.3.2,17,17.3,Volume of remittances (in United States dollars) as a proportion of total GDP,C170302,,70,,2025,2024,2018
-17.4.1,17,17.4,"Debt service as a proportion of exports of goods, services and primary income",C170401,,24,,,,2023
+17.3.2,17,17.3,Volume of remittances (in United States dollars) as a proportion of total GDP,C170302,,96,2025,2025,2024,2018
+17.4.1,17,17.4,"Debt service as a proportion of exports of goods, services and primary income",C170401,,50,2025,,,2023
 17.5.1,17,17.5,"Number of countries that adopt and implement investment promotion regimes for developing countries, including the least developed countries",C170502,,15,,,2025,
 17.6.1,17,17.6,"Fixed broadband subscriptions per 100 inhabitants, by speed4",C170602,,172,,2025,2024,
 17.7.1,17,17.7,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",C170701,,60,,,2024,

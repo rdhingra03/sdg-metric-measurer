@@ -25,7 +25,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from sdg_pipeline import connectors  # noqa: E402
+from sdg_pipeline import connectors, tables  # noqa: E402
 from sdg_pipeline.metadata import load_us_metadata  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
@@ -220,17 +220,22 @@ def connector_rows(indicator_id: str, specs: list, sources: list) -> tuple[list,
             usable, note = True, f"agrees with history ({agree} of {overlap} years)"
         else:
             usable, note = False, f"differs from history ({agree} of {overlap} years agree)"
+        if (seen := results.get(kind)) and not seen["usable"]:
+            usable, note = False, seen["note"]
+        elif seen and seen["usable"] and not usable:
+            note = f"{spec.get('dimensions', {})}: {note}"
         results[kind] = {"usable": usable, "note": note}
         series = f"{kind}: {spec['label']}"
-        rows += [row(year, series, str(value), spec["unit"]) for year, value in values.items()]
-        url = {
+        dims = spec.get("dimensions")
+        rows += [row(y, series, str(v), spec["unit"], dims) for y, v in values.items()]
+        url = tables.SOURCE_PAGES.get(spec["kind"]) or {
             "bea": connectors.BEA_URL,
             "eia": "https://www.eia.gov/totalenergy/data/monthly/",
             "bls": connectors.BLS_URL.format(2),
-            "worldbank": connectors.WORLD_BANK_URL.format(spec["codes"][0]),
+            "worldbank": connectors.WORLD_BANK_URL.format(spec["codes"][0]) if spec["kind"] == "worldbank" else "",
             "fbi": "https://cde.ucr.cjis.gov/",
             "nass": "https://quickstats.nass.usda.gov/",
-        }[spec["kind"]]
+        }.get(spec["kind"])
         sources.append((series, spec["label"], url))
     return rows, results
 

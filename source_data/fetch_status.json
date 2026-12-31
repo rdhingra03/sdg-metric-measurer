@@ -86,7 +86,8 @@
    "result": "ok"
   },
   "fbi:summarized/national/HOM": {
-   "result": "ok"
+   "result": "failed",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "fbi:nibrs/national/64A": {
    "result": "ok"
@@ -95,6 +96,39 @@
    "result": "ok"
   },
   "nass": {
+   "result": "ok"
+  },
+  "census_poverty:2": {
+   "result": "ok"
+  },
+  "census_poverty:3": {
+   "result": "ok"
+  },
+  "census_poverty:7": {
+   "result": "ok"
+  },
+  "naep:mathematics:4": {
+   "result": "ok"
+  },
+  "naep:mathematics:8": {
+   "result": "ok"
+  },
+  "naep:reading:4": {
+   "result": "ok"
+  },
+  "naep:reading:8": {
+   "result": "ok"
+  },
+  "bea_ita": {
+   "result": "ok"
+  },
+  "bea_industry": {
+   "result": "ok"
+  },
+  "msti": {
+   "result": "ok"
+  },
+  "acs": {
    "result": "ok"
   }
  }

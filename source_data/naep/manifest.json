@@ -1,0 +1,22 @@
+{
+ "mathematics_4.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "410041ebed4f971bd9b01b2ed2d5c48255062b77fd64bf30483d78b891315600",
+  "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=mathematics&grade=4&subscale=MRPCM&variable=GENDER&jurisdiction=NT&stattype=ALC%3ABB&Year=2000%2C2002%2C2003%2C2005%2C2007%2C2009%2C2011%2C2013%2C2015%2C2017%2C2019%2C2022%2C2024"
+ },
+ "mathematics_8.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "4136ba871548b3d7ec83108b77cc65b65998fc46d89528c7616e06fc913e8817",
+  "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=mathematics&grade=8&subscale=MRPCM&variable=GENDER&jurisdiction=NT&stattype=ALC%3ABB&Year=2000%2C2002%2C2003%2C2005%2C2007%2C2009%2C2011%2C2013%2C2015%2C2017%2C2019%2C2022%2C2024"
+ },
+ "reading_4.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "ffc2df32f72c0c6913a62c3bb45fa7c567517a0910d62bf100b94085de4ab1c7",
+  "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=reading&grade=4&subscale=RRPCM&variable=GENDER&jurisdiction=NT&stattype=ALC%3ABB&Year=2000%2C2002%2C2003%2C2005%2C2007%2C2009%2C2011%2C2013%2C2015%2C2017%2C2019%2C2022%2C2024"
+ },
+ "reading_8.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "7586798d89ce3abeb0377991fc9fb4e9dff372c1348f8eb1f6f0ec7c0bd803bf",
+  "url": "https://www.nationsreportcard.gov/Dataservice/GetAdhocData.aspx?type=data&subject=reading&grade=8&subscale=RRPCM&variable=GENDER&jurisdiction=NT&stattype=ALC%3ABB&Year=2002%2C2003%2C2005%2C2007%2C2009%2C2011%2C2013%2C2015%2C2017%2C2019%2C2022%2C2024"
+ }
+}

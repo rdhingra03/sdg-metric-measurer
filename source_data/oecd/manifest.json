@@ -1,0 +1,7 @@
+{
+ "msti_usa.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "f2a0f0eadce22ce4d1433e121a2a89fc9218b7ce8eaa54963c04c8bcec3d5abc",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,/USA.A.G+T_RS......?startPeriod=2000&format=csvfile"
+ }
+}

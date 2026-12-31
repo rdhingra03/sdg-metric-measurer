@@ -1,0 +1,236 @@
+[
+{
+"below_basic": 40.538642570845,
+"group": "1",
+"variable": "TOTAL",
+"year": 2000
+},
+{
+"below_basic": 36.1152499085919,
+"group": "1",
+"variable": "TOTAL",
+"year": 2002
+},
+{
+"below_basic": 36.5963956272516,
+"group": "1",
+"variable": "TOTAL",
+"year": 2003
+},
+{
+"below_basic": 35.796545029238,
+"group": "1",
+"variable": "TOTAL",
+"year": 2005
+},
+{
+"below_basic": 32.8414644789045,
+"group": "1",
+"variable": "TOTAL",
+"year": 2007
+},
+{
+"below_basic": 33.0356960861575,
+"group": "1",
+"variable": "TOTAL",
+"year": 2009
+},
+{
+"below_basic": 32.5302852325181,
+"group": "1",
+"variable": "TOTAL",
+"year": 2011
+},
+{
+"below_basic": 31.647686487777,
+"group": "1",
+"variable": "TOTAL",
+"year": 2013
+},
+{
+"below_basic": 31.1556914744102,
+"group": "1",
+"variable": "TOTAL",
+"year": 2015
+},
+{
+"below_basic": 32.2859165411053,
+"group": "1",
+"variable": "TOTAL",
+"year": 2017
+},
+{
+"below_basic": 33.6672377275468,
+"group": "1",
+"variable": "TOTAL",
+"year": 2019
+},
+{
+"below_basic": 37.3879319017141,
+"group": "1",
+"variable": "TOTAL",
+"year": 2022
+},
+{
+"below_basic": 39.7547062665552,
+"group": "1",
+"variable": "TOTAL",
+"year": 2024
+},
+{
+"below_basic": 45.4655787725113,
+"group": "1",
+"variable": "GENDER",
+"year": 2000
+},
+{
+"below_basic": 35.5474642111622,
+"group": "2",
+"variable": "GENDER",
+"year": 2000
+},
+{
+"below_basic": 39.3879552086556,
+"group": "1",
+"variable": "GENDER",
+"year": 2002
+},
+{
+"below_basic": 32.762398828567,
+"group": "2",
+"variable": "GENDER",
+"year": 2002
+},
+{
+"below_basic": 40.1409064407349,
+"group": "1",
+"variable": "GENDER",
+"year": 2003
+},
+{
+"below_basic": 32.9709239418433,
+"group": "2",
+"variable": "GENDER",
+"year": 2003
+},
+{
+"below_basic": 38.804757338523,
+"group": "1",
+"variable": "GENDER",
+"year": 2005
+},
+{
+"below_basic": 32.7538205221964,
+"group": "2",
+"variable": "GENDER",
+"year": 2005
+},
+{
+"below_basic": 36.1528774585365,
+"group": "1",
+"variable": "GENDER",
+"year": 2007
+},
+{
+"below_basic": 29.5037808845674,
+"group": "2",
+"variable": "GENDER",
+"year": 2007
+},
+{
+"below_basic": 36.4860460282223,
+"group": "1",
+"variable": "GENDER",
+"year": 2009
+},
+{
+"below_basic": 29.5198549079145,
+"group": "2",
+"variable": "GENDER",
+"year": 2009
+},
+{
+"below_basic": 35.7518010067409,
+"group": "1",
+"variable": "GENDER",
+"year": 2011
+},
+{
+"below_basic": 29.2274764964204,
+"group": "2",
+"variable": "GENDER",
+"year": 2011
+},
+{
+"below_basic": 34.8202210608137,
+"group": "1",
+"variable": "GENDER",
+"year": 2013
+},
+{
+"below_basic": 28.3858495215265,
+"group": "2",
+"variable": "GENDER",
+"year": 2013
+},
+{
+"below_basic": 34.3948267248287,
+"group": "1",
+"variable": "GENDER",
+"year": 2015
+},
+{
+"below_basic": 27.8269918195946,
+"group": "2",
+"variable": "GENDER",
+"year": 2015
+},
+{
+"below_basic": 35.2972496872319,
+"group": "1",
+"variable": "GENDER",
+"year": 2017
+},
+{
+"below_basic": 29.1712882471989,
+"group": "2",
+"variable": "GENDER",
+"year": 2017
+},
+{
+"below_basic": 37.1647514335565,
+"group": "1",
+"variable": "GENDER",
+"year": 2019
+},
+{
+"below_basic": 30.0397141564571,
+"group": "2",
+"variable": "GENDER",
+"year": 2019
+},
+{
+"below_basic": 40.2159028434819,
+"group": "1",
+"variable": "GENDER",
+"year": 2022
+},
+{
+"below_basic": 34.4941293023539,
+"group": "2",
+"variable": "GENDER",
+"year": 2022
+},
+{
+"below_basic": 43.5117907269835,
+"group": "1",
+"variable": "GENDER",
+"year": 2024
+},
+{
+"below_basic": 35.8634043754061,
+"group": "2",
+"variable": "GENDER",
+"year": 2024
+}
+]

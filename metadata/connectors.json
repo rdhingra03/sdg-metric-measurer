@@ -1,5 +1,506 @@
 [
  {
+  "indicator": "1.2.1",
+  "role": "primary",
+  "kind": "census_poverty",
+  "codes": [
+   "2",
+   "D"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Census Bureau, CPS ASEC official poverty rate",
+  "unit": "percent",
+  "history": {
+   "sex": "",
+   "age": ""
+  }
+ },
+ {
+  "indicator": "1.2.1",
+  "role": "primary",
+  "kind": "census_poverty",
+  "codes": [
+   "7",
+   "E"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Census Bureau, CPS ASEC official poverty rate",
+  "unit": "percent",
+  "history": {
+   "sex": "male",
+   "age": ""
+  },
+  "dimensions": {
+   "Sex": "male"
+  }
+ },
+ {
+  "indicator": "1.2.1",
+  "role": "primary",
+  "kind": "census_poverty",
+  "codes": [
+   "7",
+   "Q"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Census Bureau, CPS ASEC official poverty rate",
+  "unit": "percent",
+  "history": {
+   "sex": "female",
+   "age": ""
+  },
+  "dimensions": {
+   "Sex": "female"
+  }
+ },
+ {
+  "indicator": "1.2.1",
+  "role": "primary",
+  "kind": "census_poverty",
+  "codes": [
+   "3",
+   "E"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Census Bureau, CPS ASEC official poverty rate",
+  "unit": "percent",
+  "history": {
+   "sex": "",
+   "age": "under_18_years"
+  },
+  "dimensions": {
+   "Age": "under_18_years"
+  }
+ },
+ {
+  "indicator": "1.2.1",
+  "role": "primary",
+  "kind": "census_poverty",
+  "codes": [
+   "3",
+   "M"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Census Bureau, CPS ASEC official poverty rate",
+  "unit": "percent",
+  "history": {
+   "sex": "",
+   "age": "18_to_64_years"
+  },
+  "dimensions": {
+   "Age": "18_to_64_years"
+  }
+ },
+ {
+  "indicator": "1.2.1",
+  "role": "primary",
+  "kind": "census_poverty",
+  "codes": [
+   "3",
+   "Q"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Census Bureau, CPS ASEC official poverty rate",
+  "unit": "percent",
+  "history": {
+   "sex": "",
+   "age": "65_and_over"
+  },
+  "dimensions": {
+   "Age": "65_and_over"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "reading",
+   "4",
+   "TOTAL",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "reading",
+   "grade": "4th",
+   "sex": ""
+  },
+  "dimensions": {
+   "Subject": "reading",
+   "Grade": "4th"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "reading",
+   "4",
+   "GENDER",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "reading",
+   "grade": "4th",
+   "sex": "male"
+  },
+  "dimensions": {
+   "Subject": "reading",
+   "Grade": "4th",
+   "Sex": "male"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "reading",
+   "4",
+   "GENDER",
+   "2"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "reading",
+   "grade": "4th",
+   "sex": "female"
+  },
+  "dimensions": {
+   "Subject": "reading",
+   "Grade": "4th",
+   "Sex": "female"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "reading",
+   "8",
+   "TOTAL",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "reading",
+   "grade": "8th",
+   "sex": ""
+  },
+  "dimensions": {
+   "Subject": "reading",
+   "Grade": "8th"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "reading",
+   "8",
+   "GENDER",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "reading",
+   "grade": "8th",
+   "sex": "male"
+  },
+  "dimensions": {
+   "Subject": "reading",
+   "Grade": "8th",
+   "Sex": "male"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "reading",
+   "8",
+   "GENDER",
+   "2"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "reading",
+   "grade": "8th",
+   "sex": "female"
+  },
+  "dimensions": {
+   "Subject": "reading",
+   "Grade": "8th",
+   "Sex": "female"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "mathematics",
+   "4",
+   "TOTAL",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "math",
+   "grade": "4th",
+   "sex": ""
+  },
+  "dimensions": {
+   "Subject": "math",
+   "Grade": "4th"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "mathematics",
+   "4",
+   "GENDER",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "math",
+   "grade": "4th",
+   "sex": "male"
+  },
+  "dimensions": {
+   "Subject": "math",
+   "Grade": "4th",
+   "Sex": "male"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "mathematics",
+   "4",
+   "GENDER",
+   "2"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "math",
+   "grade": "4th",
+   "sex": "female"
+  },
+  "dimensions": {
+   "Subject": "math",
+   "Grade": "4th",
+   "Sex": "female"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "mathematics",
+   "8",
+   "TOTAL",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "math",
+   "grade": "8th",
+   "sex": ""
+  },
+  "dimensions": {
+   "Subject": "math",
+   "Grade": "8th"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "mathematics",
+   "8",
+   "GENDER",
+   "1"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "math",
+   "grade": "8th",
+   "sex": "male"
+  },
+  "dimensions": {
+   "Subject": "math",
+   "Grade": "8th",
+   "Sex": "male"
+  }
+ },
+ {
+  "indicator": "4.1.1",
+  "role": "primary",
+  "kind": "naep",
+  "codes": [
+   "mathematics",
+   "8",
+   "GENDER",
+   "2"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "National Assessment of Educational Progress, students at or above Basic",
+  "unit": "percent",
+  "history": {
+   "subject": "math",
+   "grade": "8th",
+   "sex": "female"
+  },
+  "dimensions": {
+   "Subject": "math",
+   "Grade": "8th",
+   "Sex": "female"
+  }
+ },
+ {
+  "indicator": "5.5.2",
+  "role": "primary",
+  "kind": "acs",
+  "codes": [
+   "female",
+   "all"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Census Bureau, ACS women as a share of managers (full-time, year-round)",
+  "unit": "percent",
+  "history": {}
+ },
+ {
+  "indicator": "9.2.1",
+  "role": "primary",
+  "kind": "bea_industry",
+  "codes": [
+   "31G"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, manufacturing value added as a share of GDP",
+  "unit": "percent of GDP",
+  "history": {
+   "Series": "pct_GDP"
+  }
+ },
+ {
+  "indicator": "9.5.1",
+  "role": "primary",
+  "kind": "msti",
+  "codes": [
+   "G:PT_B1GQ"
+  ],
+  "calc": "value",
+  "scale": 1,
+  "label": "OECD Main Science and Technology Indicators, R&D as a share of GDP",
+  "unit": "percent of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "9.5.2",
+  "role": "primary",
+  "kind": "msti",
+  "codes": [
+   "T_RS:FTE"
+  ],
+  "bea_codes": [
+   "B230RC"
+  ],
+  "calc": "ratio",
+  "scale": 1000,
+  "label": "OECD researchers (full-time equivalent) per million residents",
+  "unit": "researchers per million",
+  "history": {}
+ },
+ {
+  "indicator": "17.3.2",
+  "role": "primary",
+  "kind": "bea_ita",
+  "codes": [
+   "SecIncPayPersonal"
+  ],
+  "bea_codes": [
+   "A191RC"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, personal transfers paid as a share of GDP",
+  "unit": "percent of GDP",
+  "history": {}
+ },
+ {
+  "indicator": "17.4.1",
+  "role": "primary",
+  "kind": "bea_ita",
+  "codes": [
+   "DebtSecAssets",
+   "ExpGdsServ"
+  ],
+  "calc": "ratio_pct",
+  "scale": 1,
+  "label": "Bureau of Economic Analysis, net U.S. acquisition of debt securities over exports",
+  "unit": "percent of exports",
+  "history": {}
+ },
+ {
   "indicator": "9.4.1",
   "role": "primary",
   "kind": "eia",

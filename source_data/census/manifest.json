@@ -1,0 +1,22 @@
+{
+ "acs_managers.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "6f2f4dd3634eeff41a1ea4b0ef6fb57c964b28bd4ac852dd59d3205eaaad96a3",
+  "url": "https://api.census.gov/data/YEAR/acs/acs1?get=B24020_005E,B24020_156E&for=us:1"
+ },
+ "hstpov2.xlsx": {
+  "retrieved": "2026-12-31",
+  "sha256": "291be705f17706b9d9ce34467afd7a65e65a4745d8d7ca969c0206f24b8d438b",
+  "url": "https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov2.xlsx"
+ },
+ "hstpov3.xlsx": {
+  "retrieved": "2026-12-31",
+  "sha256": "834eb03406d16cee93df31a569b31f5c1be408b27268c05954c3e80f19d202c6",
+  "url": "https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov3.xlsx"
+ },
+ "hstpov7.xlsx": {
+  "retrieved": "2026-12-31",
+  "sha256": "87175e46bc75634af6b45b9aa164ccfca8bcece19b0ee2bf3d51c08238be26ba",
+  "url": "https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov7.xlsx"
+ }
+}

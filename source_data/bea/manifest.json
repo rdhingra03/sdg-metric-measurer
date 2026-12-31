@@ -1,7 +1,17 @@
 {
+ "ita_annual.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "41ed68968d9edc5036150082c23c4ae5c71e1caab868f614133823166c196a19",
+  "url": "https://apps.bea.gov/api/data?DataSetName=ITA"
+ },
  "nipa_annual_extract.csv": {
   "retrieved": "2026-12-31",
   "sha256": "6fb3757a70da4c694a4f0368c997ed83e3d0672bc2c689e9addeaa7ff84ce073",
   "url": "https://apps.bea.gov/national/Release/TXT/NipaDataA.txt"
+ },
+ "value_added_share.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "9878c016ce6acc76fb6baaee103570d861ce82fdd9ae69b5324f165ec835bb30",
+  "url": "https://apps.bea.gov/api/data?DataSetName=GDPbyIndustry"
  }
 }

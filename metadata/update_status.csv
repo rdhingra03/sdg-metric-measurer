@@ -1,6 +1,6 @@
 indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_result,alternative_result,needs_review
 1.1.1,UN reference,2024,,not connected,not connected,
-1.2.1,historic,2022,2022,not connected,not connected,
+1.2.1,primary,2025,2022,agrees with history (23 of 23 years),not connected,
 1.2.2,none,,,not connected,not connected,
 1.3.1,historic,2023,2023,not connected,not connected,
 1.4.1,UN reference,2024,,not connected,not connected,
@@ -55,7 +55,7 @@ indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_r
 3.c.1,historic,2016,2016,not connected,not connected,
 3.d.1,UN reference,2024,,not connected,not connected,
 3.d.2,none,,,not connected,not connected,
-4.1.1,historic,2022,2022,not connected,not connected,
+4.1.1,primary,2024,2022,agrees with history (11 of 11 years),not connected,
 4.1.2,UN reference,2024,,not connected,not connected,
 4.2.1,historic,2010,2010,not connected,not connected,
 4.2.2,primary,2024,2022,project pipeline,not connected,
@@ -74,7 +74,7 @@ indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_r
 5.3.2,none,,,not connected,not connected,
 5.4.1,historic,2023,2023,not connected,not connected,
 5.5.1,historic,2020,2020,not connected,differs from history (7 of 20 years agree),yes
-5.5.2,historic,2022,2022,not connected,not connected,
+5.5.2,primary,2025,2022,agrees with history (12 of 12 years),not connected,
 5.6.1,none,,,not connected,not connected,
 5.6.2,none,,,not connected,not connected,
 5.a.1,none,,,not connected,not connected,
@@ -117,13 +117,13 @@ indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_r
 8.b.1,UN reference,2025,,not connected,not connected,
 9.1.1,none,,,not connected,not connected,
 9.1.2,historic,2017,2017,not connected,not connected,
-9.2.1,alternative,2024,2023,not connected,agrees with history (24 of 24 years),
+9.2.1,primary,2025,2023,agrees with history (24 of 24 years),agrees with history (24 of 24 years),
 9.2.2,historic,2023,2023,not connected,not connected,
 9.3.1,UN reference,2016,,not connected,not connected,
 9.3.2,UN reference,2024,,not connected,not connected,
 9.4.1,primary,2025,2023,agrees with history (24 of 24 years),differs from history (0 of 24 years agree),yes
-9.5.1,alternative,2023,2022,not connected,agrees with history (22 of 23 years),
-9.5.2,historic,2021,2021,not connected,differs from history (9 of 22 years agree),yes
+9.5.1,primary,2024,2022,agrees with history (22 of 23 years),agrees with history (22 of 23 years),
+9.5.2,historic,2021,2021,differs from history (0 of 22 years agree),differs from history (9 of 22 years agree),yes
 9.a.1,historic,2022,2022,not connected,not connected,
 9.b.1,UN reference,2023,,not connected,not connected,
 9.c.1,historic,2016,2016,not connected,not connected,
@@ -230,8 +230,8 @@ indicator_id,selected_source,selected_latest_year,historic_latest_year,primary_r
 17.1.2,UN reference,2023,,not connected,not connected,
 17.2.1,primary,2024,,project pipeline,not connected,
 17.3.1,UN reference,2024,,not connected,not connected,
-17.3.2,historic,2018,2018,not connected,differs from history (0 of 19 years agree),yes
-17.4.1,historic,2023,2023,not connected,not connected,
+17.3.2,primary,2025,2018,agrees with history (17 of 19 years),differs from history (0 of 19 years agree),yes
+17.4.1,primary,2025,2023,agrees with history (23 of 24 years),not connected,
 17.5.1,UN reference,2025,,not connected,not connected,
 17.6.1,alternative,2025,,not connected,no history to compare,
 17.7.1,UN reference,2024,,not connected,not connected,
