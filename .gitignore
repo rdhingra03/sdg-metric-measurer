@@ -1,2 +1,10 @@
 source_materials/
 .DS_Store
+
+# Local preview output
+open_sdg/_build/
+site/_site/
+site/data-build/
+site/Gemfile.lock
+site/.jekyll-cache/
+site/.sass-cache/

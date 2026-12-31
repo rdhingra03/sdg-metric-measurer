@@ -1,0 +1,12 @@
+source "https://rubygems.org"
+
+gem "jekyll", "~> 3.10"
+gem "jekyll-remote-theme"
+gem "jekyll-open-sdg-plugins", "2.3.0"
+gem "kramdown-parser-gfm"
+gem "webrick"
+# Ruby 3.4 no longer loads these by default.
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "logger"
