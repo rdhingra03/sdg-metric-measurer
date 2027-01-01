@@ -76,7 +76,7 @@ frontpage_goals_grid:
   description: frontpage.instructions_shorter
 frontpage_introduction_banner:
   title: U.S. Sustainable Development Goal statistics
-  description: An unofficial preview built from public data. It is not a U.S. government website.
+  description: 'An unofficial preview built from public data.<br><br><a href="how-you-can-help/">How you can help</a>'
 goal_image_base: https://open-sdg.org/sdg-translations/assets/img/goals
 goal_image_extension: ''
 goals_page:
