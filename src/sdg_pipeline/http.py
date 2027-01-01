@@ -11,9 +11,10 @@ import urllib.request
 from typing import Callable, Tuple
 
 from .errors import RetrievalError
+from .identity import USER_AGENT
 
 
-PROJECT_USER_AGENT = "sdg-metric-measurer/1.0"
+PROJECT_USER_AGENT = USER_AGENT
 DEFAULT_HTTP_TIMEOUT_SECONDS = 180
 DEFAULT_MAX_ATTEMPTS = 3
 DEFAULT_RETRY_DELAY_SECONDS = 0.25

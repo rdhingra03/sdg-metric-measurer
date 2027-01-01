@@ -2,10 +2,12 @@
 
 import csv
 import json
+import os
 import sys
 import tempfile
 import unittest
 import urllib.error
+import urllib.request
 from collections import Counter
 from pathlib import Path
 from unittest import mock
@@ -14,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_open_sdg as build  # noqa: E402
-from sdg_pipeline import browser, connectors, federal, series, tables  # noqa: E402
+from sdg_pipeline import browser, connectors, earthdata, federal, identity, series, surveys, tables  # noqa: E402
 from sdg_pipeline.registry import read_framework  # noqa: E402
 
 
@@ -199,17 +201,50 @@ class FederalSeriesTests(unittest.TestCase):
     def test_crime_rates_come_from_weighted_totals(self):
         people = federal.weighted_totals(
             [{"sex": "1", "ager": "1", "w": "600"}, {"sex": "2", "ager": "1", "w": "400"}], "w")
-        saved = {"2024": {"victimizations": {"1|1": 30.0}, "people": people}}
+        saved = {"2024": {"victimizations": {"1|1|4|1|1": 30.0}, "people": people}}
         rows = {tuple(r["dimensions"].values()): r["value"] for r in federal.ncvs_rates(saved)}
         self.assertEqual((rows[()], rows[("Male",)], rows[("Female",)]), ("30.0", "50.0", "0.0"))
 
-    def test_abuse_table_columns(self):
-        def line(*cells):
-            return "<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
-        page = "<table>" + line("Characteristic", "Weighted %", "Emotional abuse", "Physical abuse", "Sexual abuse")
-        page += "".join(line(g, "50 (1-2)", "60 (1-2)", "30 (1-2) x", "7 (1-2)") for g in ("Female", "Male", "Total"))
-        self.assertEqual(federal.aces_table(page + "</table>")["Total"],
-                         {"emotional": 60.0, "physical": 30.0, "sexual": 7.0})
+    def test_youth_survey_layout_and_weights(self):
+        program = ('@1 Q2 $1.\n@2 Q90 $1.\n@3 WEIGHT 3.\nQ90="Ever parental physical abuse ACEs"\n')
+        totals = federal.yrbs_totals(program, "131.0\n211.0\n2 2.0\n")
+        self.assertEqual(totals["physical"]["Total"], [1.0, 2.0])
+        self.assertEqual(totals["physical"]["Female"], [1.0, 1.0])
+
+
+class EarthdataTests(unittest.TestCase):
+    def test_token_is_not_sent_outside_nasa(self):
+        request = urllib.request.Request("https://data.earthdata.nasa.gov/a", headers={"Authorization": "Bearer t"})
+        handler = earthdata.TokenStaysWithNasa()
+        away = handler.redirect_request(request, None, 302, "", {}, "https://example.cloudfront.net/b")
+        near = handler.redirect_request(request, None, 302, "", {}, "https://urs.earthdata.nasa.gov/b")
+        self.assertIsNone(away.get_header("Authorization"))
+        self.assertEqual(near.get_header("Authorization"), "Bearer t")
+
+    def test_city_rows_combine_and_skip_missing(self):
+        table = ("CTR_MN_ISO,Total_POP,Access_POP\nUSA,100,40\nUSA,300,200\nUSA,-9999,-9999\nCAN,9,9\n")
+        with tempfile.TemporaryDirectory() as folder:
+            path = earthdata.path_for({"code": "transit"}, Path(folder))
+            path.parent.mkdir()
+            path.write_text(earthdata.us_rows(table), encoding="utf-8")
+            self.assertEqual(earthdata.rows({"code": "transit"}, Path(folder))[0]["value"], "60.0")
+
+
+class SurveyTests(unittest.TestCase):
+    def test_food_security_counts_households_once(self):
+        person = {"HRFS12M1": "3", "PERRP": "41", "HHSUPWGT": "10", "PWSUPWGT": "5", "PESEX": "1", "PRTAGE": "40"}
+        child = person | {"PERRP": "43", "PRTAGE": "7", "PWSUPWGT": "15"}
+        other = person | {"HRFS12M1": "1", "PWSUPWGT": "80", "HHSUPWGT": "90"}
+        totals = surveys.food_totals([person, child, other])
+        self.assertEqual(totals["households"], {"3": 10.0, "1": 90.0})
+        self.assertEqual(surveys.share(totals["people"], {"3"}), 20.0)
+        self.assertEqual(surveys.share(totals["people"], {"3"}, age="Under 18"), 100.0)
+
+    def test_requests_say_who_and_why_without_personal_details(self):
+        self.assertIn(identity.HOME, identity.USER_AGENT)
+        self.assertIn(identity.REASON, identity.USER_AGENT)
+        with mock.patch.dict(os.environ, {"SDG_CONTACT": ""}):
+            self.assertNotIn("contact:", identity.user_agent())
 
 if __name__ == "__main__":
     unittest.main()

@@ -53,19 +53,26 @@ related, not the same thing. `metadata/data_gaps.csv`, rebuilt on each run,
 lists indicators with no data or none newer than three years ago.
 
 Series for formerly empty indicators are in `src/sdg_pipeline/federal.py`
-(USDA, CDC, Census, BEA, BJS and OECD). `GSA_API_KEY` is also used for USDA.
+(USDA, CDC, Census, BEA, BJS and OECD).
 BJS's crime survey is downloaded a year at a time and only weighted totals are
-kept; that step takes several minutes. The child and sexual abuse figures come
-from one CDC report on the 2023 youth survey, read through the headless browser;
-a later survey year will not be picked up without a code change.
+kept; that step takes several minutes. The youth abuse figures are computed from the
+Youth Risk Behavior Survey's raw files; new odd years are found automatically,
+provided CDC keeps the file names and question titles.
+Survey figures computed from raw records (food security, unbanked households,
+Supplemental Poverty Measure, crime) are in `surveys.py` and `federal.py`. NASA
+SEDAC's files need `EARTHDATA_TOKEN` (a free Earthdata account; tokens expire),
+sent only to `earthdata.nasa.gov` hosts. `ERS_API_KEY` is used for USDA.
+Every request identifies the project and its purpose (`identity.py`); set
+`SDG_CONTACT` to add a contact address.
+
 `metadata/gap_research.json` records what was checked for the indicators still
 empty. It is written by hand and does not update itself.
 
 ## Known limits
 
 - EIA refused this project's key from Python and PowerShell (HTTP 403) but
-  answered it from headless Edge, so EIA is read through an installed Edge or
-  Chrome (`SDG_BROWSER` overrides the choice). The cause of the refusal is not
+  answered it from a headless browser, so EIA is read through an installed
+  Chrome or Chromium (`SDG_BROWSER` overrides the choice). The cause of the refusal is not
   known. The key is briefly visible in the local process list during a request.
 - FBI figures cover only agencies that reported, and exclude the current year.
 - `BEA_API_KEY` is needed for the international-transactions and GDP-by-industry

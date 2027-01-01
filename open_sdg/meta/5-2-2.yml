@@ -26,5 +26,10 @@
  "source_organisation_1": "Former sdg.data.gov",
  "source_url_1": "",
  "source_url_text_1": "",
- "source_title_1": "Former sdg.data.gov"
+ "source_title_1": "Former sdg.data.gov",
+ "source_active_2": true,
+ "source_organisation_2": "Bureau of Justice Statistics NCVS, rape and sexual assault of women by someone other than a partner",
+ "source_url_2": "https://bjs.ojp.gov/national-crime-victimization-survey-ncvs-api",
+ "source_url_text_2": "https://bjs.ojp.gov/national-crime-victimization-survey-ncvs-api",
+ "source_title_2": "Alternative source"
 }

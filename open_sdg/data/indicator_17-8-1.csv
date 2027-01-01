@@ -1,74 +1,106 @@
-Year,Series,Units,Sex,Value
-2000,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.44
-2001,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.54
-2003,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.59
-2007,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.62
-2009,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.68
-2010,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.72
-2011,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.70
-2012,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.75
-2013,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.71
-2015,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.75
-2017,Former sdg.data.gov: Proportion of individuals using the Internet,,,0.78
-2000,Alternative source: individuals using the Internet,share of people,,0.430792
-2001,Alternative source: individuals using the Internet,share of people,,0.490808
-2002,Alternative source: individuals using the Internet,share of people,,0.587854
-2003,Alternative source: individuals using the Internet,share of people,,0.616971
-2004,Alternative source: individuals using the Internet,share of people,,0.647583
-2005,Alternative source: individuals using the Internet,share of people,,0.679681
-2006,Alternative source: individuals using the Internet,share of people,,0.689312
-2007,Alternative source: individuals using the Internet,share of people,,0.75
-2008,Alternative source: individuals using the Internet,share of people,,0.74
-2009,Alternative source: individuals using the Internet,share of people,,0.71
-2010,Alternative source: individuals using the Internet,share of people,,0.7169
-2011,Alternative source: individuals using the Internet,share of people,,0.697295
-2012,Alternative source: individuals using the Internet,share of people,,0.747
-2013,Alternative source: individuals using the Internet,share of people,,0.714
-2014,Alternative source: individuals using the Internet,share of people,,0.73
-2015,Alternative source: individuals using the Internet,share of people,,0.745542
-2016,Alternative source: individuals using the Internet,share of people,,0.855444
-2017,Alternative source: individuals using the Internet,share of people,,0.872749
-2018,Alternative source: individuals using the Internet,share of people,,0.884989
-2019,Alternative source: individuals using the Internet,share of people,,0.894303
-2020,Alternative source: individuals using the Internet,share of people,,0.903447
-2021,Alternative source: individuals using the Internet,share of people,,0.912684
-2022,Alternative source: individuals using the Internet,share of people,,0.927285
-2023,Alternative source: individuals using the Internet,share of people,,0.935256
-2024,Alternative source: individuals using the Internet,share of people,,0.946938
-2000,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,43.1
-2001,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,49.1
-2002,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,58.8
-2003,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,61.7
-2004,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,64.8
-2005,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,68
-2006,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,68.9
-2007,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,75
-2008,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,74
-2009,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,71
-2010,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,71.7
-2011,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,69.7
-2012,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,74.7
-2013,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,71.4
-2014,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,73
-2015,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,74.6
-2016,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,85.5
-2017,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,87.3
-2018,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,88.5
-2019,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,89.4
-2020,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,90.3
-2021,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,91.3
-2022,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,92.7
-2023,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,93.5
-2024,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Both sexes,94.7
-2009,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Female,68.8
-2010,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Female,72.1
-2011,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Female,70.1
-2012,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Female,75.3
-2013,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Female,71.9
-2015,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Female,74.9
-2009,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Male,67.9
-2010,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Male,71.3
-2011,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Male,69.4
-2012,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Male,74.1
-2013,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Male,70.9
-2015,UN SDG database: Proportion of individuals using the Internet (%),Percentage,Male,74.2
+Year,Series,Units,Age,Sex,Value
+2000,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.44
+2001,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.54
+2003,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.59
+2007,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.62
+2009,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.68
+2010,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.72
+2011,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.70
+2012,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.75
+2013,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.71
+2015,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.75
+2017,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.78
+2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,87.0
+2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,88.3
+2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,89.4
+2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,92.4
+2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,92.9
+2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,93.8
+2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,94.6
+2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,95.2
+2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,89.1
+2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,90.3
+2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,91.3
+2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,93.9
+2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,94.3
+2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,95.1
+2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,95.7
+2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,96.3
+2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,74.0
+2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,76.1
+2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,78.0
+2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,83.1
+2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,84.8
+2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,86.5
+2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,88.2
+2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,89.4
+2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,90.3
+2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,91.5
+2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,92.6
+2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,95.3
+2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,95.4
+2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,96.0
+2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,96.6
+2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,97.1
+2000,Alternative source: individuals using the Internet,share of people,,,0.430792
+2001,Alternative source: individuals using the Internet,share of people,,,0.490808
+2002,Alternative source: individuals using the Internet,share of people,,,0.587854
+2003,Alternative source: individuals using the Internet,share of people,,,0.616971
+2004,Alternative source: individuals using the Internet,share of people,,,0.647583
+2005,Alternative source: individuals using the Internet,share of people,,,0.679681
+2006,Alternative source: individuals using the Internet,share of people,,,0.689312
+2007,Alternative source: individuals using the Internet,share of people,,,0.75
+2008,Alternative source: individuals using the Internet,share of people,,,0.74
+2009,Alternative source: individuals using the Internet,share of people,,,0.71
+2010,Alternative source: individuals using the Internet,share of people,,,0.7169
+2011,Alternative source: individuals using the Internet,share of people,,,0.697295
+2012,Alternative source: individuals using the Internet,share of people,,,0.747
+2013,Alternative source: individuals using the Internet,share of people,,,0.714
+2014,Alternative source: individuals using the Internet,share of people,,,0.73
+2015,Alternative source: individuals using the Internet,share of people,,,0.745542
+2016,Alternative source: individuals using the Internet,share of people,,,0.855444
+2017,Alternative source: individuals using the Internet,share of people,,,0.872749
+2018,Alternative source: individuals using the Internet,share of people,,,0.884989
+2019,Alternative source: individuals using the Internet,share of people,,,0.894303
+2020,Alternative source: individuals using the Internet,share of people,,,0.903447
+2021,Alternative source: individuals using the Internet,share of people,,,0.912684
+2022,Alternative source: individuals using the Internet,share of people,,,0.927285
+2023,Alternative source: individuals using the Internet,share of people,,,0.935256
+2024,Alternative source: individuals using the Internet,share of people,,,0.946938
+2000,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,43.1
+2001,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,49.1
+2002,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,58.8
+2003,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,61.7
+2004,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,64.8
+2005,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,68
+2006,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,68.9
+2007,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,75
+2008,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,74
+2009,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,71
+2010,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,71.7
+2011,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,69.7
+2012,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,74.7
+2013,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,71.4
+2014,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,73
+2015,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,74.6
+2016,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,85.5
+2017,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,87.3
+2018,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,88.5
+2019,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,89.4
+2020,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,90.3
+2021,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,91.3
+2022,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,92.7
+2023,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,93.5
+2024,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,94.7
+2009,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Female,68.8
+2010,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Female,72.1
+2011,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Female,70.1
+2012,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Female,75.3
+2013,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Female,71.9
+2015,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Female,74.9
+2009,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Male,67.9
+2010,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Male,71.3
+2011,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Male,69.4
+2012,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Male,74.1
+2013,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Male,70.9
+2015,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Male,74.2

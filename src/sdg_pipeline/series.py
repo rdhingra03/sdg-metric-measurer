@@ -14,7 +14,7 @@ import urllib.parse
 from datetime import date
 from pathlib import Path
 
-from . import federal
+from . import earthdata, federal, surveys
 from .snapshot import download, save_snapshot
 
 ILO_URL = "https://rplumber.ilo.org/data/indicator/?id={}&ref_area=USA&format=.csv&type=label"
@@ -30,7 +30,7 @@ PAGES = {
     "who": "https://www.who.int/data/gho",
     "worldbank": "https://data.worldbank.org/country/united-states",
     "bts": "https://data.bts.gov/d/neuq-kfdt",
-} | federal.PAGES
+} | federal.PAGES | surveys.PAGES | earthdata.PAGES
 
 
 def url_for(spec: dict) -> str:
@@ -52,6 +52,10 @@ def path_for(spec: dict, root: Path) -> Path:
 def fetch(spec: dict, root: Path) -> None:
     if spec["kind"] in federal.PAGES:
         return federal.fetch(spec, root)
+    if spec["kind"] in surveys.PAGES:
+        return surveys.fetch(spec, root)
+    if spec["kind"] in earthdata.PAGES:
+        return earthdata.fetch(spec, root)
     url = url_for(spec)
     content = download(url)
     path = path_for(spec, root)
@@ -69,6 +73,10 @@ def rows(spec: dict, root: Path) -> list[dict]:
 
     if spec["kind"] in federal.PAGES:
         records = federal.rows(spec, root)
+    elif spec["kind"] in surveys.PAGES:
+        records = surveys.rows(spec, root)
+    elif spec["kind"] in earthdata.PAGES:
+        records = earthdata.rows(spec, root)
     else:
         records = _parse(spec, path_for(spec, root).read_bytes())
     return [r for r in records if 2000 <= r["year"] < date.today().year]

@@ -638,5 +638,149 @@
   "code": "sexual",
   "label": "CDC Youth Risk Behavior Survey, high school students ever forced to do sexual things by an adult or someone 5+ years older",
   "unit": "percent"
+ },
+ {
+  "indicator": "2.1.1",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "very_low:people",
+  "label": "USDA and Census food security survey (raw records), people in households with very low food security (a stand-in for undernourishment)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "insecure:people",
+  "label": "USDA and Census food security survey (raw records), people in food-insecure households",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "very_low:people",
+  "label": "USDA and Census food security survey (raw records), people in households with very low food security",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "insecure:households",
+  "label": "USDA and Census food security survey (raw records), food-insecure households",
+  "unit": "percent"
+ },
+ {
+  "indicator": "1.2.2",
+  "role": "alternative",
+  "kind": "spm_micro",
+  "code": "poverty",
+  "label": "Census survey records, Supplemental Poverty Measure",
+  "unit": "percent in poverty"
+ },
+ {
+  "indicator": "8.10.1",
+  "role": "alternative",
+  "kind": "bank_offices",
+  "code": "per_100k",
+  "label": "FDIC bank offices per 100,000 people aged 15 or older (ATMs not included)",
+  "unit": "per 100,000"
+ },
+ {
+  "indicator": "8.10.2",
+  "role": "alternative",
+  "kind": "unbanked",
+  "code": "banked",
+  "label": "FDIC household survey (raw records), households with a bank account",
+  "unit": "percent"
+ },
+ {
+  "indicator": "17.8.1",
+  "role": "alternative",
+  "kind": "broadband",
+  "code": "people",
+  "label": "Census ACS, people in households with a broadband subscription (access, not use)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.1.3",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "violent",
+  "label": "Bureau of Justice Statistics NCVS, violent victimizations",
+  "unit": "per 1,000 people age 12 or older"
+ },
+ {
+  "indicator": "5.2.1",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "partner_violence",
+  "label": "Bureau of Justice Statistics NCVS, violent victimizations of women by an intimate partner",
+  "unit": "per 1,000 women age 12 or older"
+ },
+ {
+  "indicator": "5.2.2",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "nonpartner_sexual",
+  "label": "Bureau of Justice Statistics NCVS, rape and sexual assault of women by someone other than a partner",
+  "unit": "per 1,000 women age 12 or older"
+ },
+ {
+  "indicator": "16.3.1",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "reported",
+  "label": "Bureau of Justice Statistics NCVS, violent victimizations reported to police",
+  "unit": "percent"
+ },
+ {
+  "indicator": "7.1.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "electricity",
+  "label": "NASA SEDAC, 2023 release, people with access to electricity",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.1.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "rural_roads",
+  "label": "NASA SEDAC, 2023 release, rural people within 2 km of an all-season road",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.2.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "transit",
+  "label": "NASA SEDAC, 2023 release, urban-center residents with access to public transport",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.7.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "public_space",
+  "label": "NASA SEDAC, 2023 release, share of urban-center area that is public space",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.7.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "public_space_access",
+  "label": "NASA SEDAC, 2023 release, urban-center residents with access to public space",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.2.3",
+  "role": "primary",
+  "kind": "yrbs_aces",
+  "code": "forced",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever physically forced to have sex",
+  "unit": "percent"
  }
 ]

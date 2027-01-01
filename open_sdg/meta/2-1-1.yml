@@ -18,8 +18,13 @@
  "un_designated_tier": "1",
  "indicator_number": "2.1.1",
  "source_active_1": true,
- "source_organisation_1": "World Bank, prevalence of undernourishment (values of 2.5 mean below 2.5)",
- "source_url_1": "https://data.worldbank.org/country/united-states",
- "source_url_text_1": "https://data.worldbank.org/country/united-states",
- "source_title_1": "Alternative source"
+ "source_organisation_1": "USDA and Census food security survey (raw records), people in households with very low food security (a stand-in for undernourishment)",
+ "source_url_1": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-supp_cps-repwgt/cps-food-security.html",
+ "source_url_text_1": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-supp_cps-repwgt/cps-food-security.html",
+ "source_title_1": "U.S. federal",
+ "source_active_2": true,
+ "source_organisation_2": "World Bank, prevalence of undernourishment (values of 2.5 mean below 2.5)",
+ "source_url_2": "https://data.worldbank.org/country/united-states",
+ "source_url_text_2": "https://data.worldbank.org/country/united-states",
+ "source_title_2": "Alternative source"
 }

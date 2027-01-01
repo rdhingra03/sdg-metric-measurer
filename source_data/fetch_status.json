@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "sources": {
   "bea": {
    "result": "ok"
@@ -92,8 +92,7 @@
    "result": "ok"
   },
   "fbi:nibrs/national/64B": {
-   "result": "failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "result": "ok"
   },
   "nass": {
    "result": "ok"
@@ -120,7 +119,8 @@
    "result": "ok"
   },
   "bea_ita": {
-   "result": "ok"
+   "result": "failed",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "bea_industry": {
    "result": "ok"
@@ -285,6 +285,57 @@
    "result": "ok"
   },
   "oecd_material": {
+   "result": "ok"
+  },
+  "oecd_aid": {
+   "result": "ok"
+  },
+  "census_spm": {
+   "result": "ok"
+  },
+  "brfss_diet:fruit": {
+   "result": "ok"
+  },
+  "brfss_diet:vegetables": {
+   "result": "ok"
+  },
+  "nass_producers": {
+   "result": "ok"
+  },
+  "ncvs": {
+   "result": "ok"
+  },
+  "yrbs_aces": {
+   "result": "ok"
+  },
+  "foodsec": {
+   "result": "ok"
+  },
+  "spm_micro": {
+   "result": "ok"
+  },
+  "bank_offices": {
+   "result": "ok"
+  },
+  "unbanked": {
+   "result": "ok"
+  },
+  "broadband": {
+   "result": "ok"
+  },
+  "sedac:electricity": {
+   "result": "ok"
+  },
+  "sedac:rural_roads": {
+   "result": "ok"
+  },
+  "sedac:transit": {
+   "result": "ok"
+  },
+  "sedac:public_space": {
+   "result": "ok"
+  },
+  "sedac:public_space_access": {
    "result": "ok"
   }
  }

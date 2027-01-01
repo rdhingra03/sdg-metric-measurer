@@ -7,8 +7,18 @@
  "target_id": "11.7",
  "published": true,
  "source_active_1": true,
- "source_organisation_1": "United Nations SDG database (reference)",
- "source_url_1": "https://unstats.un.org/sdgs/dataportal",
- "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
- "source_title_1": "UN SDG database"
+ "source_organisation_1": "NASA SEDAC, 2023 release, share of urban-center area that is public space",
+ "source_url_1": "https://search.earthdata.nasa.gov/search?q=CIESIN%20ESDIS%20SDG",
+ "source_url_text_1": "https://search.earthdata.nasa.gov/search?q=CIESIN%20ESDIS%20SDG",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "NASA SEDAC, 2023 release, urban-center residents with access to public space",
+ "source_url_2": "https://search.earthdata.nasa.gov/search?q=CIESIN%20ESDIS%20SDG",
+ "source_url_text_2": "https://search.earthdata.nasa.gov/search?q=CIESIN%20ESDIS%20SDG",
+ "source_title_2": "Alternative source",
+ "source_active_3": true,
+ "source_organisation_3": "United Nations SDG database (reference)",
+ "source_url_3": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_3": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_3": "UN SDG database"
 }

@@ -7,7 +7,6 @@ Most come from U.S. federal services; material footprint and aid come from the O
 from __future__ import annotations
 
 import csv
-import html
 import io
 import json
 import os
@@ -17,7 +16,6 @@ import urllib.parse
 from datetime import date
 from pathlib import Path
 
-from . import browser
 from .snapshot import download, save_snapshot
 from .tables import sheet_rows
 
@@ -46,17 +44,32 @@ NASS_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
 PRODUCERS = "PRODUCERS, (ALL), {} - NUMBER OF PRODUCERS"
 NCVS_URL = "https://api.ojp.gov/bjsdataset/v1/{}.csv"
 NCVS_VICTIMS, NCVS_PEOPLE = "gcuy-rt5g", "r4j4-fdwx"
-NCVS_OFFENSES = {"1", "3", "4"}  # rape or sexual assault, aggravated and simple assault
+# Offences: 1 rape or sexual assault, 2 robbery, 3 aggravated and 4 simple assault.
+VIOLENT = {"1", "2", "3", "4"}
+# Series code: (offences, filter on victim-offender relationship, female only).
+NCVS_SERIES = {
+    "assault": ({"1", "3", "4"}, None, False),
+    "violent": (VIOLENT, None, False),
+    "partner_violence": (VIOLENT, True, True),
+    "nonpartner_sexual": ({"1"}, False, True),
+}
 NCVS_SEX = {"1": "Male", "2": "Female"}
 NCVS_AGE = {"1": "12 to 17", "2": "18 to 24", "3": "25 to 34",
             "4": "35 to 49", "5": "50 to 64", "6": "65 and over"}
 BRFSS_URL = "https://data.cdc.gov/resource/hn4x-zwk7.json"
 BRFSS_QUESTIONS = {"fruit": "%fruit less than one time daily%",
                    "vegetables": "%vegetables less than one time daily%"}
-# Youth Risk Behavior Survey, 2023: adverse childhood experiences (one-time report).
-ACES_URL = "https://www.cdc.gov/mmwr/volumes/73/su/su7304a5.htm"
-ACES_YEAR = 2023
-ACES_COLUMNS = {"emotional": 2, "physical": 3, "sexual": 4}
+# Youth Risk Behavior Survey raw records: one fixed-width file per odd year, with
+# a SAS program that gives each question's column and title.
+YRBS_FILES = "https://www.cdc.gov/yrbs/files/{0}/"
+# Series code: the words in the question's title, and the answers that count.
+YRBS_QUESTIONS = {
+    "physical": (r"parental physical abuse", "2345"),  # rarely to always
+    "emotional": (r"parental emotional abuse", "2345"),
+    "sexual": (r"sexual abuse by adult", "1"),  # yes
+    "forced": (r"forced sexual intercourse", "1"),
+}
+YRBS_SEX = {"1": "Female", "2": "Male"}
 
 PAGES = {
     "ers_farm": "https://www.ers.usda.gov/data-products/arms-farm-financial-and-crop-production-practices",
@@ -71,7 +84,7 @@ PAGES = {
     "nass_producers": "https://quickstats.nass.usda.gov/",
     "ncvs": "https://bjs.ojp.gov/national-crime-victimization-survey-ncvs-api",
     "brfss_diet": "https://data.cdc.gov/d/hn4x-zwk7",
-    "yrbs_aces": ACES_URL,
+    "yrbs_aces": "https://www.cdc.gov/yrbs/data/",
 }
 
 
@@ -111,7 +124,7 @@ def _save(spec: dict, root: Path, data, url: str) -> None:
 def fetch(spec: dict, root: Path) -> None:
     kind = spec["kind"]
     if kind == "ers_farm":
-        saved, key = [], _key("GSA_API_KEY")
+        saved, key = [], _key("ERS_API_KEY")
         years = ",".join(str(y) for y in range(2000, date.today().year))
         for variable in ("vprodtot", "infi", "kount"):
             query = {"year": years, "variable": variable, "category": "sal", "state": "all"}
@@ -181,6 +194,8 @@ def fetch(spec: dict, root: Path) -> None:
             raise ValueError("no tourism employment found in BEA's workbooks")
         _save(spec, root, saved, TOURISM_PAGE)
     elif kind == "census_spm":
+        if path_for(spec, root).exists():
+            return  # history only; later years come from the survey records
         for number in SPM_REPORTS:  # newest report first
             url = SPM_URL.format(number)
             try:
@@ -211,13 +226,14 @@ def fetch(spec: dict, root: Path) -> None:
         # The survey's rows run to millions, so only weighted totals are kept.
         saved = {}
         for year in range(2000, date.today().year):
-            victims = _ncvs_rows(NCVS_VICTIMS, year, "sex,ager,newoff,newwgt")
+            victims = _ncvs_rows(NCVS_VICTIMS, year, "sex,ager,newoff,direl,notify,newwgt")
             if not victims:
                 continue
             people = _ncvs_rows(NCVS_PEOPLE, year, "sex,ager,wgtpercy")
             saved[str(year)] = {
                 "victimizations": weighted_totals(
-                    (r for r in victims if r["newoff"] in NCVS_OFFENSES), "newwgt"),
+                    (r for r in victims if r["newoff"] in VIOLENT), "newwgt",
+                    ("sex", "ager", "newoff", "direl", "notify")),
                 "people": weighted_totals(people, "wgtpercy"),
             }
         if not saved:
@@ -232,8 +248,20 @@ def fetch(spec: dict, root: Path) -> None:
             raise ValueError("CDC returned no diet rows")
         _save(spec, root, saved, url)
     elif kind == "yrbs_aces":
-        saved = aces_table(browser.get_page(ACES_URL))
-        _save(spec, root, saved, ACES_URL)
+        saved = {}
+        for year in range(2021, date.today().year, 2):
+            base = YRBS_FILES.format(year)
+            try:
+                program = download(f"{base}{year}XXH-SAS-Input-Program.sas").decode("latin-1")
+                data = download(f"{base}XXH{year}_YRBS_Data.dat").decode("latin-1")
+            except urllib.error.HTTPError as error:
+                if error.code == 404:  # not released
+                    continue
+                raise
+            saved[str(year)] = yrbs_totals(program, data)
+        if not saved:
+            raise ValueError("no youth survey files found")
+        _save(spec, root, saved, YRBS_FILES.format("YEAR"))
     elif kind != "nipa_per_capita":  # that one is fetched with the other BEA series
         raise ValueError(f"unknown source kind {kind}")
 
@@ -244,32 +272,54 @@ def _ncvs_rows(dataset: str, year: int, columns: str) -> list[dict]:
     return list(csv.DictReader(io.StringIO(download(url).decode("utf-8-sig"))))
 
 
-def weighted_totals(rows, weight: str) -> dict:
-    """Sum the weights by sex and age code, keyed as "sex|age"."""
+def weighted_totals(rows, weight: str, columns=("sex", "ager")) -> dict:
+    """Sum the weights by the given codes, joined with "|"."""
 
     totals: dict[str, float] = {}
     for r in rows:
-        key = f"{r['sex']}|{r['ager']}"
+        key = "|".join(r[c] for c in columns)
         totals[key] = round(totals.get(key, 0) + float(r[weight]), 3)
     return totals
 
 
-def aces_table(page: str) -> dict:
-    """Read the female, male and total percentages from the CDC report."""
+def yrbs_layout(program: str) -> dict[str, tuple[int, int]]:
+    """Column start and width of the weight, sex and each wanted question."""
 
-    for table in re.findall(r"<table.*?</table>", page, re.S):
-        rows = [
-            [" ".join(html.unescape(re.sub(r"<[^>]+>", " ", cell)).split())
-             for cell in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", line, re.S)]
-            for line in re.findall(r"<tr.*?</tr>", table, re.S)
-        ]
-        found = {r[0]: r for r in rows if r and r[0] in ("Female", "Male", "Total") and len(r) > 4}
-        if len(found) == 3 and "Physical abuse" in " ".join(" ".join(r) for r in rows[:3]):
-            return {
-                group: {name: float(r[column].split()[0]) for name, column in ACES_COLUMNS.items()}
-                for group, r in found.items()
-            }
-    raise ValueError("the abuse table was not found in the CDC report")
+    columns = {
+        name.lower(): (int(start) - 1, int(width))
+        for start, name, width in re.findall(r"@(\d+)\s+(\w+)\s+\$?(\d+)\.", program)
+    }
+    titles = {name.lower(): title for name, title in re.findall(r'\b(Q\d+)\s*=\s*"([^"]*)"', program)}
+    layout = {"weight": columns["weight"], "sex": columns["q2"]}
+    for code, (words, _) in YRBS_QUESTIONS.items():
+        if found := [n for n, t in titles.items() if re.search(words, t, re.I)]:
+            layout[code] = columns[found[0]]
+    return layout
+
+
+def yrbs_totals(program: str, data: str) -> dict:
+    """Weighted yes and answered totals by question and sex."""
+
+    layout = yrbs_layout(program)
+    totals: dict[str, dict] = {}
+    for line in data.splitlines():
+        cells = {name: line[start : start + width].strip() for name, (start, width) in layout.items()}
+        if not cells["weight"]:
+            continue
+        weight = float(cells["weight"])
+        for code in YRBS_QUESTIONS:
+            answer = cells.get(code)
+            if not answer:
+                continue
+            for group in ("Total", YRBS_SEX.get(cells["sex"])):
+                if group:
+                    entry = totals.setdefault(code, {}).setdefault(group, [0.0, 0.0])
+                    entry[0] += weight if answer in YRBS_QUESTIONS[code][1] else 0
+                    entry[1] += weight
+    return {
+        code: {g: [round(v, 4) for v in pair] for g, pair in groups.items()}
+        for code, groups in totals.items()
+    }
 
 
 def direct_tourism_employment(content: bytes) -> float | None:
@@ -313,21 +363,38 @@ def spm_rows(table: list[dict]) -> list[dict]:
     return records
 
 
-def ncvs_rates(saved: dict) -> list[dict]:
-    """Victimizations per 1,000 people aged 12 or older: all, by sex and by age."""
+def ncvs_rates(saved: dict, code: str = "assault") -> list[dict]:
+    """Victimizations per 1,000 people aged 12 or older: all, by sex and by age.
+
+    For "reported", the percentage of violent victimizations told to police.
+    """
 
     records = []
     for year, totals in sorted(saved.items()):
-        groups = [({}, lambda sex, age: True)]
-        groups += [({"Sex": name}, lambda sex, age, c=code: sex == c) for code, name in NCVS_SEX.items()]
-        groups += [({"Age": name}, lambda sex, age, c=code: age == c) for code, name in NCVS_AGE.items()]
-        for dimensions, matches in groups:
-            count, people = (
-                sum(v for k, v in totals[part].items() if matches(*k.split("|")))
-                for part in ("victimizations", "people")
-            )
-            if people:
-                records.append(_record(year, round(1000 * count / people, 1), dimensions))
+        found = [(k.split("|"), v) for k, v in totals["victimizations"].items()]
+        people = [(k.split("|"), v) for k, v in totals["people"].items()]
+        groups = [({}, None, None)]
+        groups += [({"Sex": name}, code_, None) for code_, name in NCVS_SEX.items()]
+        groups += [({"Age": name}, None, code_) for code_, name in NCVS_AGE.items()]
+        offences, partner, female = NCVS_SERIES.get(code, (VIOLENT, None, False))
+        if female:
+            groups = [({}, "2", None)] + [({"Age": name}, "2", code_) for code_, name in NCVS_AGE.items()]
+        for dimensions, sex, age in groups:
+            def inside(keys):
+                return (sex is None or keys[0] == sex) and (age is None or keys[1] == age)
+
+            chosen = [
+                (k, v) for k, v in found
+                if inside(k) and k[2] in offences and (partner is None or (k[3] == "1") == partner)
+            ]
+            if code == "reported":
+                bottom = sum(v for _, v in chosen)
+                top, scale = sum(v for k, v in chosen if k[4] == "1"), 100
+            else:
+                bottom = sum(v for k, v in people if inside(k))
+                top, scale = sum(v for _, v in chosen), 1000
+            if bottom:
+                records.append(_record(year, round(scale * top / bottom, 1), dimensions))
     return records
 
 
@@ -383,7 +450,7 @@ def rows(spec: dict, root: Path) -> list[dict]:
             if len(c) == 2
         ]
     if kind == "ncvs":
-        return ncvs_rates(saved)
+        return ncvs_rates(saved, code)
     if kind == "brfss_diet":
         return [
             _record(r["yearstart"], r["data_value"], {"Sex": "Female"})
@@ -392,8 +459,10 @@ def rows(spec: dict, root: Path) -> list[dict]:
         ]
     if kind == "yrbs_aces":
         return [
-            _record(ACES_YEAR, values[code], {} if group == "Total" else {"Sex": group})
-            for group, values in saved.items()
+            _record(year, round(100 * yes / answered, 1), {} if group == "Total" else {"Sex": group})
+            for year, questions in sorted(saved.items())
+            for group, (yes, answered) in questions.get(code, {}).items()
+            if answered
         ]
     if kind == "ers_farm":
         by_variable = {

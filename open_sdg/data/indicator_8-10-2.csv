@@ -4,6 +4,13 @@ Year,Series,Units,Age,Education level,Location,Quantile,Sex,Value
 2011,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,69.8
 2013,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,89.2
 2014,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,89.7
+2011,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,91.8
+2013,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,92.3
+2015,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,93.0
+2017,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,93.5
+2019,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,94.6
+2021,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,95.5
+2023,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,95.8
 2011,Alternative source: adults with a financial account,percent,,,,,,87.957866
 2014,Alternative source: adults with a financial account,percent,,,,,,93.583801
 2017,Alternative source: adults with a financial account,percent,,,,,,93.122184

@@ -1,4 +1,9 @@
 {
+ "acs_broadband.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "067686badc052d35a0dfb0f53732ac270b8ab434b4de8dd0b640d54da112e255",
+  "url": "https://api.census.gov/data/YEAR/acs/acs1"
+ },
  "acs_managers.json": {
   "retrieved": "2026-12-31",
   "sha256": "6f2f4dd3634eeff41a1ea4b0ef6fb57c964b28bd4ac852dd59d3205eaaad96a3",
@@ -8,6 +13,11 @@
   "retrieved": "2026-12-31",
   "sha256": "83f2daeb871fb1a961d2198f2ba2b812962f39fac313a711d853a106b261e965",
   "url": "https://api.census.gov/data/YEAR/acs/acs1"
+ },
+ "food_security_totals.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "46fe4c46c5398736cab17b17535b3b0a7ff01407ddaef3d4e273b1dce2b1f822",
+  "url": "https://api.census.gov/data/YEAR/cps/foodsec/dec"
  },
  "hstpov2.xlsx": {
   "retrieved": "2026-12-31",
@@ -28,5 +38,15 @@
   "retrieved": "2026-12-31",
   "sha256": "1f3b12e847896f09c4573b28769c256b330fee081e8f305385c873a6920f29c9",
   "url": "https://www2.census.gov/programs-surveys/demo/tables/p60/290/table_8_spm_hist.xlsx"
+ },
+ "spm_totals.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "0d88454aef901e15b4cf477bd9d51072642a94d7d70e9f293ca6eaf5169ade17",
+  "url": "https://api.census.gov/data/YEAR/cps/asec/mar"
+ },
+ "unbanked_totals.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "201cc51e3e48bee992184d7e1798cea385217cf88502af3dac78cd55912f73b3",
+  "url": "https://api.census.gov/data/YEAR/cps/unbank/jun"
  }
 }

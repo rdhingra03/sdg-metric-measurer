@@ -15,9 +15,9 @@
   "url": "https://data.cdc.gov/resource/x9gk-5huc.json?%24where=label%3D%27Malaria%27+AND+states%3D%27US+RESIDENTS%27&%24limit=5000"
  },
  "yrbs_aces.json": {
-  "retrieved": "2026-12-31",
-  "sha256": "ab8e25861def0b07ab0ad7a977cb389de9dd576f11fccc22a0e167fa0b941eb1",
-  "url": "https://www.cdc.gov/mmwr/volumes/73/su/su7304a5.htm"
+  "retrieved": "2027-01-01",
+  "sha256": "b709168fc1d40fdab2c08e97f7634e21520fdbf425d687643ff1f1e148ed1c24",
+  "url": "https://www.cdc.gov/yrbs/files/YEAR/"
  },
  "yrbs_forced_sex.json": {
   "retrieved": "2026-12-31",

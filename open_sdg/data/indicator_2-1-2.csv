@@ -1,4 +1,326 @@
 Year,Series,Units,Age,Location,Sex,Value
+2001,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,10.7
+2002,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.1
+2003,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.2
+2004,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.9
+2005,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.0
+2006,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,10.9
+2007,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.1
+2008,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.6
+2009,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.7
+2010,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.5
+2011,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.9
+2012,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.5
+2013,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.3
+2014,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,14.0
+2015,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,12.7
+2016,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,12.3
+2017,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.8
+2018,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,11.1
+2019,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,10.5
+2020,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,10.5
+2021,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,10.2
+2022,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,12.8
+2023,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,13.5
+2024,"U.S. federal: USDA and Census food security survey (raw records), food-insecure households",percent,,,,13.7
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.2
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.5
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.7
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,13.2
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.1
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.1
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.2
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,16.4
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,16.6
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,16.1
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,16.4
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,15.9
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,15.8
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,15.4
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,13.4
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.9
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,12.5
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,11.5
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,10.9
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,11.8
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,10.4
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,13.5
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,14.3
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,,14.4
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.3
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.4
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.8
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,12.3
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.4
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.3
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.6
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,15.8
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,16.1
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,15.7
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,16.0
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,15.5
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,15.5
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,15.1
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,13.2
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,12.7
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,12.3
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.5
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,10.7
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,11.8
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,10.7
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,13.2
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,14.4
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,18 to 64,,,14.3
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,4.8
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,5.7
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,5.4
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,5.7
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,5.3
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,5.4
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,5.7
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.3
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.7
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.1
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.3
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.6
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.6
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.6
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,7.2
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.8
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.8
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.4
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.2
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.0
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,6.2
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,8.0
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,8.1
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,65 and over,,,8.8
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,17.6
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,18.1
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,18.2
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,19.0
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,16.9
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,17.2
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,16.9
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,22.5
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,23.2
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,21.6
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,22.4
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,21.6
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,21.4
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,20.9
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,17.9
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,17.5
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,17.0
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,15.2
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,14.7
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,16.1
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,12.8
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,18.5
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,19.2
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,Under 18,,,19.5
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.5
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.8
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,13.0
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,13.8
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.4
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.4
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.5
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.8
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.9
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.3
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.8
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.3
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.2
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,16.0
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,13.8
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,13.5
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,13.1
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.1
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,11.6
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,12.1
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,10.8
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,14.3
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,15.1
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Female,15.3
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,11.8
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,12.2
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,12.3
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,12.7
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,11.6
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,11.8
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,11.9
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,16.0
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,16.4
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,15.8
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,16.0
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,15.5
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,15.3
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,14.7
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,12.9
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,12.3
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,11.9
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,10.9
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,10.1
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,11.4
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,10.0
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,12.6
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,13.6
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in food-insecure households",percent,,,Male,13.5
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.3
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.4
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.4
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.7
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.7
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.8
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,4.0
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.8
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.9
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.3
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.5
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.6
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.5
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.5
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,4.6
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,4.6
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,4.0
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.9
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.7
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.8
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,3.4
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,4.9
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.0
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,,5.0
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.3
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.3
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.4
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.8
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.8
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.8
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.0
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.9
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,6.0
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.5
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.8
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.8
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.7
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.8
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.9
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.9
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.3
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.2
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.0
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,4.2
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,3.7
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.1
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.3
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,18 to 64,,,5.3
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,1.2
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,1.6
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,1.5
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,1.5
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,1.6
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,1.6
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.0
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.7
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.2
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.3
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.7
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,3.0
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.6
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.7
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.7
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.5
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.6
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.1
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.2
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.1
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.3
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,3.0
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,2.6
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,65 and over,,,3.0
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.1
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.3
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.1
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.5
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.3
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.7
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,5.1
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,7.0
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,7.3
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,6.4
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,6.5
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,6.6
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,6.7
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,6.6
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,5.1
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,5.3
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.3
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.3
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,3.9
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,4.2
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,3.5
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,5.9
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,6.0
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,Under 18,,,5.8
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.3
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.4
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.4
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.8
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.8
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.9
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,4.2
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,6.0
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.9
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.4
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.6
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.7
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.6
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.8
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,4.8
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,4.8
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,4.2
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,4.1
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.9
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.9
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,3.6
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.2
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.3
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Female,5.3
+2001,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.2
+2002,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.3
+2003,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.3
+2004,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.6
+2005,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.6
+2006,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.6
+2007,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.9
+2008,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.5
+2009,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.8
+2010,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.2
+2011,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.4
+2012,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.5
+2013,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.3
+2014,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,5.2
+2015,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,4.4
+2016,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,4.4
+2017,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.8
+2018,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.7
+2019,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.4
+2020,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.8
+2021,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,3.3
+2022,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,4.6
+2023,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,4.6
+2024,"U.S. federal: USDA and Census food security survey (raw records), people in households with very low food security",percent,,,Male,4.6
+2015,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,10.5
+2016,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,9.8
+2017,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.9
+2018,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.4
+2019,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.2
+2020,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8
+2021,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.6
+2022,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,9.3
+2023,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,10.4
+2024,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,10.7
 2000,Former sdg.data.gov: Household food insecurity as measured by the US Department of Agriculture''s (USDA) Current Population Survey Food Security Supplement.,,,,,10.5
 2001,Former sdg.data.gov: Household food insecurity as measured by the US Department of Agriculture''s (USDA) Current Population Survey Food Security Supplement.,,,,,10.7
 2002,Former sdg.data.gov: Household food insecurity as measured by the US Department of Agriculture''s (USDA) Current Population Survey Food Security Supplement.,,,,,11.1
@@ -18,16 +340,6 @@ Year,Series,Units,Age,Location,Sex,Value
 2016,Former sdg.data.gov: Household food insecurity as measured by the US Department of Agriculture''s (USDA) Current Population Survey Food Security Supplement.,,,,,12.3
 2017,Former sdg.data.gov: Household food insecurity as measured by the US Department of Agriculture''s (USDA) Current Population Survey Food Security Supplement.,,,,,11.8
 2018,Former sdg.data.gov: Household food insecurity as measured by the US Department of Agriculture''s (USDA) Current Population Survey Food Security Supplement.,,,,,11.1
-2015,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,10.5
-2016,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,9.8
-2017,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.9
-2018,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.4
-2019,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.2
-2020,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8
-2021,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,8.6
-2022,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,9.3
-2023,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,10.4
-2024,"Alternative source: World Bank, moderate or severe food insecurity",percent,,,,10.7
 2015,UN SDG database: Population in moderate or severe food insecurity (thousands of people),Thousands,15 years old and over,,Female,15257.7
 2016,UN SDG database: Population in moderate or severe food insecurity (thousands of people),Thousands,15 years old and over,,Female,14351.6
 2017,UN SDG database: Population in moderate or severe food insecurity (thousands of people),Thousands,15 years old and over,,Female,13096.3

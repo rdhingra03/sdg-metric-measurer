@@ -20,8 +20,13 @@
  "un_designated_tier": "2",
  "indicator_number": "1.2.2",
  "source_active_1": true,
- "source_organisation_1": "U.S. Census Bureau, Supplemental Poverty Measure",
- "source_url_1": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure.html",
- "source_url_text_1": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure.html",
- "source_title_1": "Alternative source"
+ "source_organisation_1": "Census survey records, Supplemental Poverty Measure",
+ "source_url_1": "https://www.census.gov/data/developers/data-sets/census-microdata-api/cps/asec.html",
+ "source_url_text_1": "https://www.census.gov/data/developers/data-sets/census-microdata-api/cps/asec.html",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "U.S. Census Bureau, Supplemental Poverty Measure",
+ "source_url_2": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure.html",
+ "source_url_text_2": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure.html",
+ "source_title_2": "Alternative source"
 }

@@ -4,13 +4,14 @@ from __future__ import annotations
 
 import gzip
 import hashlib
+import http.client
 import json
 import time
 import urllib.request
 from datetime import date
 from pathlib import Path
 
-USER_AGENT = "sdg-research-client/1.0"
+from .identity import USER_AGENT
 
 
 def download(url: str, attempts: int = 3) -> bytes:
@@ -21,7 +22,7 @@ def download(url: str, attempts: int = 3) -> bytes:
         try:
             with urllib.request.urlopen(request, timeout=120) as response:
                 return response.read()
-        except OSError:
+        except (OSError, http.client.HTTPException):  # including a cut-off reply
             if attempt == attempts:
                 raise
             time.sleep(5 * attempt)

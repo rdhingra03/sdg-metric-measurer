@@ -1,0 +1,7 @@
+{
+ "offices_and_adults.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "74d05e107ec11efd0829055ec49cc22800d2c3f7a1cd96939ffc484c2ea929b4",
+  "url": "https://banks.data.fdic.gov/api/sod"
+ }
+}

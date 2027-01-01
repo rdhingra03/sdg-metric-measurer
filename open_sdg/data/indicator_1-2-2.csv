@@ -1,69 +1,117 @@
-Year,Series,Units,Age,Value
-2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,15.1
-2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,15.9
-2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,16.1
-2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,16.0
-2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,15.9
-2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,15.6
-2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,14.5
-2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,14.0
-2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,13.0
-2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,12.8
-2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,11.7
-2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,9.1
-2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,7.7
-2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,12.1
-2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,12.7
-2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,13.0
-2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,13.1
-2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,14.4
-2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,15.2
-2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,15.5
-2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,15.5
-2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,15.1
-2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,15.3
-2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,14.1
-2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,13.3
-2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,12.4
-2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,12.2
-2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,11.1
-2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,8.8
-2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,7.8
-2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,11.6
-2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,12.1
-2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,12.2
-2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,12.3
-2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,14.9
-2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,15.8
-2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,15.1
-2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,14.8
-2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,15.6
-2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,14.4
-2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,13.7
-2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,14.5
-2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,13.6
-2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,13.6
-2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,12.7
-2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,9.4
-2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,10.6
-2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,13.8
-2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,14.0
-2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,15.1
-2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,15.4
-2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,17.0
-2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,17.9
-2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,18.0
-2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,18.0
-2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,18.1
-2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,17.1
-2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,16.2
-2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,15.2
-2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,14.2
-2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,13.7
-2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,12.4
-2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,9.6
-2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,5.1
-2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,12.0
-2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,13.5
-2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,13.5
-2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,13.4
+Year,Series,Units,Age,Sex,Value
+2018,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,12.7
+2019,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,11.7
+2020,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,9.1
+2021,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,7.8
+2022,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,12.4
+2023,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,12.9
+2024,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,12.9
+2025,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,,13.1
+2018,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.2
+2019,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,11.2
+2020,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,8.8
+2021,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,7.9
+2022,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,11.9
+2023,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.3
+2024,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.2
+2025,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.3
+2018,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,13.5
+2019,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,12.8
+2020,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,9.5
+2021,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,10.7
+2022,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,14.2
+2023,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,14.1
+2024,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,15.0
+2025,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,65 and over,,15.4
+2018,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,13.6
+2019,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,12.4
+2020,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,9.7
+2021,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,5.2
+2022,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,12.4
+2023,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,13.8
+2024,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,13.3
+2025,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,Under 18,,13.4
+2018,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,13.4
+2019,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,12.3
+2020,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,9.6
+2021,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,7.9
+2022,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,12.9
+2023,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,13.4
+2024,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,13.6
+2025,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Female,13.8
+2018,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,12.1
+2019,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,11.1
+2020,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,8.6
+2021,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,7.6
+2022,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,11.9
+2023,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,12.5
+2024,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,12.2
+2025,"Alternative source: Census survey records, Supplemental Poverty Measure",percent in poverty,,Male,12.4
+2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,15.1
+2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,15.9
+2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,16.1
+2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,16.0
+2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,15.9
+2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,15.6
+2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,14.5
+2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,14.0
+2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,13.0
+2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,12.8
+2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,11.7
+2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,9.1
+2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,7.7
+2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,12.1
+2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,12.7
+2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,13.0
+2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,,,13.1
+2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,14.4
+2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,15.2
+2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,15.5
+2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,15.5
+2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,15.1
+2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,15.3
+2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,14.1
+2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,13.3
+2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.4
+2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.2
+2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,11.1
+2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,8.8
+2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,7.8
+2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,11.6
+2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.1
+2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.2
+2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,18 to 64,,12.3
+2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,14.9
+2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,15.8
+2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,15.1
+2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,14.8
+2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,15.6
+2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,14.4
+2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,13.7
+2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,14.5
+2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,13.6
+2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,13.6
+2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,12.7
+2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,9.4
+2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,10.6
+2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,13.8
+2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,14.0
+2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,15.1
+2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,65 and over,,15.4
+2009,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,17.0
+2010,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,17.9
+2011,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,18.0
+2012,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,18.0
+2013,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,18.1
+2014,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,17.1
+2015,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,16.2
+2016,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,15.2
+2017,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,14.2
+2018,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,13.7
+2019,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,12.4
+2020,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,9.6
+2021,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,5.1
+2022,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,12.0
+2023,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,13.5
+2024,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,13.5
+2025,"Alternative source: U.S. Census Bureau, Supplemental Poverty Measure",percent in poverty,Under 18,,13.4
