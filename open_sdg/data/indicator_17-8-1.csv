@@ -1,47 +1,36 @@
 Year,Series,Units,Age,Sex,Value
-2000,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.44
-2001,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.54
-2003,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.59
-2007,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.62
-2009,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.68
-2010,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.72
-2011,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.70
-2012,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.75
-2013,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.71
-2015,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.75
-2017,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.78
-2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,87.0
-2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,88.3
-2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,89.4
-2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,92.4
-2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,92.9
-2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,93.8
-2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,94.6
-2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,,,95.2
-2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,89.1
-2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,90.3
-2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,91.3
-2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,93.9
-2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,94.3
-2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,95.1
-2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,95.7
-2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,96.3
-2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,74.0
-2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,76.1
-2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,78.0
-2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,83.1
-2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,84.8
-2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,86.5
-2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,88.2
-2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,89.4
-2017,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,90.3
-2018,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,91.5
-2019,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,92.6
-2021,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,95.3
-2022,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,95.4
-2023,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,96.0
-2024,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,96.6
-2025,"Alternative source: Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,97.1
+2017,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,87.0
+2018,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,88.3
+2019,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,89.4
+2021,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,92.4
+2022,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,92.9
+2023,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,93.8
+2024,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,94.6
+2025,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,,,95.2
+2017,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,89.1
+2018,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,90.3
+2019,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,91.3
+2021,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,93.9
+2022,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,94.3
+2023,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,95.1
+2024,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,95.7
+2025,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,18 to 64 years,,96.3
+2017,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,74.0
+2018,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,76.1
+2019,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,78.0
+2021,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,83.1
+2022,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,84.8
+2023,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,86.5
+2024,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,88.2
+2025,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,65 years and over,,89.4
+2017,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,90.3
+2018,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,91.5
+2019,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,92.6
+2021,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,95.3
+2022,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,95.4
+2023,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,96.0
+2024,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,96.6
+2025,"Alternative source: Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",percent,Under 18 years,,97.1
 2000,Alternative source: individuals using the Internet,share of people,,,0.430792
 2001,Alternative source: individuals using the Internet,share of people,,,0.490808
 2002,Alternative source: individuals using the Internet,share of people,,,0.587854
@@ -67,6 +56,17 @@ Year,Series,Units,Age,Sex,Value
 2022,Alternative source: individuals using the Internet,share of people,,,0.927285
 2023,Alternative source: individuals using the Internet,share of people,,,0.935256
 2024,Alternative source: individuals using the Internet,share of people,,,0.946938
+2000,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.44
+2001,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.54
+2003,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.59
+2007,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.62
+2009,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.68
+2010,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.72
+2011,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.70
+2012,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.75
+2013,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.71
+2015,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.75
+2017,Former sdg.data.gov: Proportion of individuals using the Internet,,,,0.78
 2000,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,43.1
 2001,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,49.1
 2002,UN SDG database: Proportion of individuals using the Internet (%),Percentage,,Both sexes,58.8

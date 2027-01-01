@@ -684,56 +684,63 @@
   "role": "alternative",
   "kind": "bank_offices",
   "code": "per_100k",
-  "label": "FDIC bank offices per 100,000 people aged 15 or older (ATMs not included)",
-  "unit": "per 100,000"
+  "label": "Stand-in, FDIC bank offices per 100,000 people aged 15 or older (ATMs not included)",
+  "unit": "per 100,000",
+  "lead": true
  },
  {
   "indicator": "8.10.2",
   "role": "alternative",
   "kind": "unbanked",
   "code": "banked",
-  "label": "FDIC household survey (raw records), households with a bank account",
-  "unit": "percent"
+  "label": "Stand-in, FDIC household survey (raw records), households with a bank account",
+  "unit": "percent",
+  "lead": true
  },
  {
   "indicator": "17.8.1",
   "role": "alternative",
   "kind": "broadband",
   "code": "people",
-  "label": "Census ACS, people in households with a broadband subscription (access, not use)",
-  "unit": "percent"
+  "label": "Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",
+  "unit": "percent",
+  "lead": true
  },
  {
   "indicator": "16.1.3",
   "role": "alternative",
   "kind": "ncvs",
   "code": "violent",
-  "label": "Bureau of Justice Statistics NCVS, violent victimizations",
-  "unit": "per 1,000 people age 12 or older"
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, violent victimizations",
+  "unit": "per 1,000 people age 12 or older",
+  "lead": true
  },
  {
   "indicator": "5.2.1",
   "role": "alternative",
   "kind": "ncvs",
   "code": "partner_violence",
-  "label": "Bureau of Justice Statistics NCVS, violent victimizations of women by an intimate partner",
-  "unit": "per 1,000 women age 12 or older"
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, violent victimizations of women by an intimate partner",
+  "unit": "per 1,000 women age 12 or older",
+  "lead": true
  },
  {
   "indicator": "5.2.2",
   "role": "alternative",
   "kind": "ncvs",
   "code": "nonpartner_sexual",
-  "label": "Bureau of Justice Statistics NCVS, rape and sexual assault of women by someone other than a partner",
-  "unit": "per 1,000 women age 12 or older"
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, rape and sexual assault of women by someone other than a partner",
+  "unit": "per 1,000 women age 12 or older",
+  "lead": true
  },
  {
   "indicator": "16.3.1",
   "role": "alternative",
   "kind": "ncvs",
   "code": "reported",
-  "label": "Bureau of Justice Statistics NCVS, violent victimizations reported to police",
-  "unit": "percent"
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, violent victimizations reported to police",
+  "unit": "percent",
+  "lead": true
  },
  {
   "indicator": "7.1.1",

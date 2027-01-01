@@ -230,6 +230,15 @@ class EarthdataTests(unittest.TestCase):
             self.assertEqual(earthdata.rows({"code": "transit"}, Path(folder))[0]["value"], "60.0")
 
 
+class LeadSeriesTests(unittest.TestCase):
+    def test_marked_stand_in_leads_only_when_newer(self):
+        spec = {"indicator": "x", "role": "alternative", "label": "Stand-in, new", "lead": True}
+        old = {"Series": f"{build.ARCHIVE}: a", "Year": 2020}
+        new = {"Series": f"{build.ALTERNATIVE}: Stand-in, new", "Year": 2024}
+        self.assertEqual(build.leading_series("x", [spec], [old, new]), new["Series"])
+        self.assertEqual(build.leading_series("x", [spec], [old | {"Year": 2025}, new]), "")
+
+
 class SurveyTests(unittest.TestCase):
     def test_food_security_counts_households_once(self):
         person = {"HRFS12M1": "3", "PERRP": "41", "HHSUPWGT": "10", "PWSUPWGT": "5", "PESEX": "1", "PRTAGE": "40"}

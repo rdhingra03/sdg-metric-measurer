@@ -48,7 +48,9 @@ not been downloaded or checked.
 
 `metadata/series_sources.json` lists ILO, WHO, World Bank and BTS series added
 beside the original data. An alternative series is listed first only where there
-is no original data. They are not compared with it, and some measure something
+is no original data, unless its entry says `"lead": true`: then a newer series
+opens the page, labelled a stand-in, and the original stays in the series menu.
+They are not compared with it, and some measure something
 related, not the same thing. `metadata/data_gaps.csv`, rebuilt on each run,
 lists indicators with no data or none newer than three years ago.
 

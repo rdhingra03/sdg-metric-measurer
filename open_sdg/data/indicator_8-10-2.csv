@@ -1,21 +1,21 @@
 Year,Series,Units,Age,Education level,Location,Quantile,Sex,Value
-2009,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,70.7
-2010,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,69.8
-2011,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,69.8
-2013,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,89.2
-2014,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,89.7
-2011,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,91.8
-2013,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,92.3
-2015,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,93.0
-2017,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,93.5
-2019,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,94.6
-2021,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,95.5
-2023,"Alternative source: FDIC household survey (raw records), households with a bank account",percent,,,,,,95.8
+2011,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,91.8
+2013,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,92.3
+2015,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,93.0
+2017,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,93.5
+2019,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,94.6
+2021,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,95.5
+2023,"Alternative source: Stand-in, FDIC household survey (raw records), households with a bank account",percent,,,,,,95.8
 2011,Alternative source: adults with a financial account,percent,,,,,,87.957866
 2014,Alternative source: adults with a financial account,percent,,,,,,93.583801
 2017,Alternative source: adults with a financial account,percent,,,,,,93.122184
 2021,Alternative source: adults with a financial account,percent,,,,,,94.95323
 2024,Alternative source: adults with a financial account,percent,,,,,,97.023098
+2009,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,70.7
+2010,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,69.8
+2011,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,69.8
+2013,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,89.2
+2014,Former sdg.data.gov: Proportion of households with interest earning assets at financial institutions,,,,,,,89.7
 2011,UN SDG database: Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),Percentage,15 years old and over,,,,Both sexes,91.25388
 2014,UN SDG database: Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),Percentage,15 years old and over,,,,Both sexes,93.67475
 2017,UN SDG database: Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),Percentage,15 years old and over,,,,Both sexes,92.77533

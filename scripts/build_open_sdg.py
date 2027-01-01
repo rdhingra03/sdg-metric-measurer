@@ -269,6 +269,24 @@ def series_rows(indicator_id: str, specs: list, sources: list, results: dict) ->
     return rows
 
 
+def leading_series(indicator_id: str, specs: list, rows: list) -> str:
+    """The stand-in series marked to be shown first, if it is the newer one.
+
+    It measures something a little different from the original, so it is named a
+    stand-in and the original stays in the series menu.
+    """
+
+    archived = max((r["Year"] for r in rows if kind_of(r) == ARCHIVE), default=0)
+    for spec in specs:
+        if spec["indicator"] != indicator_id or not spec.get("lead"):
+            continue
+        kind = FEDERAL if spec["role"] == "primary" else ALTERNATIVE
+        label = f"{kind}: {spec['label']}"
+        if any(r["Series"] == label and r["Year"] > archived for r in rows):
+            return label
+    return ""
+
+
 def comparable(agree: int, overlap: int) -> bool:
     return overlap >= 3 and agree >= 0.8 * overlap
 
@@ -310,12 +328,13 @@ def deduplicate(rows: list, skipped: Counter) -> list:
     return kept
 
 
-def write_data(path: Path, rows: list, selected: str) -> None:
+def write_data(path: Path, rows: list, selected: str, lead: str = "") -> None:
     dimensions = sorted({name for item in rows for name in item["dims"]})
     units = ["Units"] if any(item["Units"] for item in rows) else []
     fields = ["Year", "Series", *units, *dimensions, "Value"]
     rows.sort(
         key=lambda r: (
+            r["Series"] != lead,
             kind_of(r) != selected,
             KINDS.index(kind_of(r)),
             r["Series"],
@@ -471,9 +490,10 @@ def build(output: Path) -> list:
             kind: max((r["Year"] for r in rows if kind_of(r) == kind), default="")
             for kind in KINDS
         }
-        selected = select(latest, results)
+        lead = leading_series(indicator_id, series_specs, rows)
+        selected = lead.split(":")[0] if lead else select(latest, results)
         if rows:
-            write_data(output / "data" / f"indicator_{stem}.csv", rows, selected)
+            write_data(output / "data" / f"indicator_{stem}.csv", rows, selected, lead)
         statuses.append(
             {
                 "indicator_id": indicator_id,
