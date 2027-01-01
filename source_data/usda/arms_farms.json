@@ -1,0 +1,1172 @@
+[
+{
+"estimate": 24379931,
+"variable": "vprodtot",
+"year": 2001
+},
+{
+"estimate": 25674193,
+"variable": "vprodtot",
+"year": 2002
+},
+{
+"estimate": 27376102,
+"variable": "vprodtot",
+"year": 2004
+},
+{
+"estimate": 24482075,
+"variable": "vprodtot",
+"year": 2007
+},
+{
+"estimate": 24994593,
+"variable": "vprodtot",
+"year": 2008
+},
+{
+"estimate": 24023802,
+"variable": "vprodtot",
+"year": 2009
+},
+{
+"estimate": 23344867,
+"variable": "vprodtot",
+"year": 2010
+},
+{
+"estimate": 26061023,
+"variable": "vprodtot",
+"year": 2013
+},
+{
+"estimate": 25544701,
+"variable": "vprodtot",
+"year": 2015
+},
+{
+"estimate": 22486858,
+"variable": "vprodtot",
+"year": 2016
+},
+{
+"estimate": 20994454,
+"variable": "vprodtot",
+"year": 2019
+},
+{
+"estimate": 22439067,
+"variable": "vprodtot",
+"year": 2020
+},
+{
+"estimate": 26745975,
+"variable": "vprodtot",
+"year": 2000
+},
+{
+"estimate": 25232261,
+"variable": "vprodtot",
+"year": 2003
+},
+{
+"estimate": 23986067,
+"variable": "vprodtot",
+"year": 2005
+},
+{
+"estimate": 23877292,
+"variable": "vprodtot",
+"year": 2006
+},
+{
+"estimate": 25431263,
+"variable": "vprodtot",
+"year": 2011
+},
+{
+"estimate": 27052045,
+"variable": "vprodtot",
+"year": 2012
+},
+{
+"estimate": 27235355,
+"variable": "vprodtot",
+"year": 2014
+},
+{
+"estimate": 32211458,
+"variable": "vprodtot",
+"year": 2017
+},
+{
+"estimate": 21809917,
+"variable": "vprodtot",
+"year": 2018
+},
+{
+"estimate": 24702030,
+"variable": "vprodtot",
+"year": 2021
+},
+{
+"estimate": 24567129,
+"variable": "vprodtot",
+"year": 2022
+},
+{
+"estimate": 25255220,
+"variable": "vprodtot",
+"year": 2023
+},
+{
+"estimate": 26164614,
+"variable": "vprodtot",
+"year": 2024
+},
+{
+"estimate": 24225089,
+"variable": "vprodtot",
+"year": 2025
+},
+{
+"estimate": 2563,
+"variable": "infi",
+"year": 2000
+},
+{
+"estimate": 2394,
+"variable": "infi",
+"year": 2001
+},
+{
+"estimate": 4192,
+"variable": "infi",
+"year": 2003
+},
+{
+"estimate": 4665,
+"variable": "infi",
+"year": 2004
+},
+{
+"estimate": 4222,
+"variable": "infi",
+"year": 2005
+},
+{
+"estimate": 1412,
+"variable": "infi",
+"year": 2009
+},
+{
+"estimate": 3543,
+"variable": "infi",
+"year": 2010
+},
+{
+"estimate": 3629,
+"variable": "infi",
+"year": 2011
+},
+{
+"estimate": 2699,
+"variable": "infi",
+"year": 2012
+},
+{
+"estimate": 4938,
+"variable": "infi",
+"year": 2014
+},
+{
+"estimate": 3793,
+"variable": "infi",
+"year": 2015
+},
+{
+"estimate": 4832,
+"variable": "infi",
+"year": 2017
+},
+{
+"estimate": 3060,
+"variable": "infi",
+"year": 2018
+},
+{
+"estimate": 7518,
+"variable": "infi",
+"year": 2022
+},
+{
+"estimate": 6765,
+"variable": "infi",
+"year": 2024
+},
+{
+"estimate": 4222,
+"variable": "infi",
+"year": 2005
+},
+{
+"estimate": 3948,
+"variable": "infi",
+"year": 2006
+},
+{
+"estimate": 3543,
+"variable": "infi",
+"year": 2010
+},
+{
+"estimate": 2935,
+"variable": "infi",
+"year": 2013
+},
+{
+"estimate": 4938,
+"variable": "infi",
+"year": 2014
+},
+{
+"estimate": 3793,
+"variable": "infi",
+"year": 2015
+},
+{
+"estimate": 3060,
+"variable": "infi",
+"year": 2018
+},
+{
+"estimate": 7518,
+"variable": "infi",
+"year": 2022
+},
+{
+"estimate": 6765,
+"variable": "infi",
+"year": 2024
+},
+{
+"estimate": 7751,
+"variable": "infi",
+"year": 2025
+},
+{
+"estimate": 2563,
+"variable": "infi",
+"year": 2000
+},
+{
+"estimate": 2394,
+"variable": "infi",
+"year": 2001
+},
+{
+"estimate": 2344,
+"variable": "infi",
+"year": 2002
+},
+{
+"estimate": 4192,
+"variable": "infi",
+"year": 2003
+},
+{
+"estimate": 4665,
+"variable": "infi",
+"year": 2004
+},
+{
+"estimate": 2533,
+"variable": "infi",
+"year": 2007
+},
+{
+"estimate": 1519,
+"variable": "infi",
+"year": 2008
+},
+{
+"estimate": 1412,
+"variable": "infi",
+"year": 2009
+},
+{
+"estimate": 3629,
+"variable": "infi",
+"year": 2011
+},
+{
+"estimate": 2699,
+"variable": "infi",
+"year": 2012
+},
+{
+"estimate": 3551,
+"variable": "infi",
+"year": 2016
+},
+{
+"estimate": 4832,
+"variable": "infi",
+"year": 2017
+},
+{
+"estimate": 2674,
+"variable": "infi",
+"year": 2019
+},
+{
+"estimate": 4391,
+"variable": "infi",
+"year": 2020
+},
+{
+"estimate": 3169,
+"variable": "infi",
+"year": 2021
+},
+{
+"estimate": 8168,
+"variable": "infi",
+"year": 2023
+},
+{
+"estimate": 2344,
+"variable": "infi",
+"year": 2002
+},
+{
+"estimate": 3948,
+"variable": "infi",
+"year": 2006
+},
+{
+"estimate": 2533,
+"variable": "infi",
+"year": 2007
+},
+{
+"estimate": 1519,
+"variable": "infi",
+"year": 2008
+},
+{
+"estimate": 2935,
+"variable": "infi",
+"year": 2013
+},
+{
+"estimate": 3551,
+"variable": "infi",
+"year": 2016
+},
+{
+"estimate": 2674,
+"variable": "infi",
+"year": 2019
+},
+{
+"estimate": 4391,
+"variable": "infi",
+"year": 2020
+},
+{
+"estimate": 3169,
+"variable": "infi",
+"year": 2021
+},
+{
+"estimate": 8168,
+"variable": "infi",
+"year": 2023
+},
+{
+"estimate": 7751,
+"variable": "infi",
+"year": 2025
+},
+{
+"estimate": 1818914,
+"variable": "kount",
+"year": 2000
+},
+{
+"estimate": 1806860,
+"variable": "kount",
+"year": 2002
+},
+{
+"estimate": 1771907,
+"variable": "kount",
+"year": 2004
+},
+{
+"estimate": 1654878,
+"variable": "kount",
+"year": 2015
+},
+{
+"estimate": 1652905,
+"variable": "kount",
+"year": 2018
+},
+{
+"estimate": 1647888,
+"variable": "kount",
+"year": 2019
+},
+{
+"estimate": 1637460,
+"variable": "kount",
+"year": 2021
+},
+{
+"estimate": 1502040,
+"variable": "kount",
+"year": 2023
+},
+{
+"estimate": 1484172,
+"variable": "kount",
+"year": 2024
+},
+{
+"estimate": 1465105,
+"variable": "kount",
+"year": 2025
+},
+{
+"estimate": 1818914,
+"variable": "kount",
+"year": 2000
+},
+{
+"estimate": 1803127,
+"variable": "kount",
+"year": 2001
+},
+{
+"estimate": 1771907,
+"variable": "kount",
+"year": 2004
+},
+{
+"estimate": 1760150,
+"variable": "kount",
+"year": 2005
+},
+{
+"estimate": 1746004,
+"variable": "kount",
+"year": 2006
+},
+{
+"estimate": 1832388,
+"variable": "kount",
+"year": 2007
+},
+{
+"estimate": 1711492,
+"variable": "kount",
+"year": 2012
+},
+{
+"estimate": 1672743,
+"variable": "kount",
+"year": 2014
+},
+{
+"estimate": 1655043,
+"variable": "kount",
+"year": 2016
+},
+{
+"estimate": 1660697,
+"variable": "kount",
+"year": 2017
+},
+{
+"estimate": 1652905,
+"variable": "kount",
+"year": 2018
+},
+{
+"estimate": 1637460,
+"variable": "kount",
+"year": 2021
+},
+{
+"estimate": 1803127,
+"variable": "kount",
+"year": 2001
+},
+{
+"estimate": 1806860,
+"variable": "kount",
+"year": 2002
+},
+{
+"estimate": 1771907,
+"variable": "kount",
+"year": 2004
+},
+{
+"estimate": 1746004,
+"variable": "kount",
+"year": 2006
+},
+{
+"estimate": 1832388,
+"variable": "kount",
+"year": 2007
+},
+{
+"estimate": 1697970,
+"variable": "kount",
+"year": 2013
+},
+{
+"estimate": 1672743,
+"variable": "kount",
+"year": 2014
+},
+{
+"estimate": 1655043,
+"variable": "kount",
+"year": 2016
+},
+{
+"estimate": 1652905,
+"variable": "kount",
+"year": 2018
+},
+{
+"estimate": 1647888,
+"variable": "kount",
+"year": 2019
+},
+{
+"estimate": 1641542,
+"variable": "kount",
+"year": 2020
+},
+{
+"estimate": 1526692,
+"variable": "kount",
+"year": 2022
+},
+{
+"estimate": 1502040,
+"variable": "kount",
+"year": 2023
+},
+{
+"estimate": 1465105,
+"variable": "kount",
+"year": 2025
+},
+{
+"estimate": 1790395,
+"variable": "kount",
+"year": 2003
+},
+{
+"estimate": 1771907,
+"variable": "kount",
+"year": 2004
+},
+{
+"estimate": 1760150,
+"variable": "kount",
+"year": 2005
+},
+{
+"estimate": 1746004,
+"variable": "kount",
+"year": 2006
+},
+{
+"estimate": 1823334,
+"variable": "kount",
+"year": 2008
+},
+{
+"estimate": 1820563,
+"variable": "kount",
+"year": 2010
+},
+{
+"estimate": 1711492,
+"variable": "kount",
+"year": 2012
+},
+{
+"estimate": 1697970,
+"variable": "kount",
+"year": 2013
+},
+{
+"estimate": 1654878,
+"variable": "kount",
+"year": 2015
+},
+{
+"estimate": 1655043,
+"variable": "kount",
+"year": 2016
+},
+{
+"estimate": 1660697,
+"variable": "kount",
+"year": 2017
+},
+{
+"estimate": 1652905,
+"variable": "kount",
+"year": 2018
+},
+{
+"estimate": 1641542,
+"variable": "kount",
+"year": 2020
+},
+{
+"estimate": 1818914,
+"variable": "kount",
+"year": 2000
+},
+{
+"estimate": 1803127,
+"variable": "kount",
+"year": 2001
+},
+{
+"estimate": 1790395,
+"variable": "kount",
+"year": 2003
+},
+{
+"estimate": 1760150,
+"variable": "kount",
+"year": 2005
+},
+{
+"estimate": 1821170,
+"variable": "kount",
+"year": 2009
+},
+{
+"estimate": 1796205,
+"variable": "kount",
+"year": 2011
+},
+{
+"estimate": 1711492,
+"variable": "kount",
+"year": 2012
+},
+{
+"estimate": 1654878,
+"variable": "kount",
+"year": 2015
+},
+{
+"estimate": 1655043,
+"variable": "kount",
+"year": 2016
+},
+{
+"estimate": 1647888,
+"variable": "kount",
+"year": 2019
+},
+{
+"estimate": 1526692,
+"variable": "kount",
+"year": 2022
+},
+{
+"estimate": 1502040,
+"variable": "kount",
+"year": 2023
+},
+{
+"estimate": 1818914,
+"variable": "kount",
+"year": 2000
+},
+{
+"estimate": 1803127,
+"variable": "kount",
+"year": 2001
+},
+{
+"estimate": 1746004,
+"variable": "kount",
+"year": 2006
+},
+{
+"estimate": 1820563,
+"variable": "kount",
+"year": 2010
+},
+{
+"estimate": 1796205,
+"variable": "kount",
+"year": 2011
+},
+{
+"estimate": 1711492,
+"variable": "kount",
+"year": 2012
+},
+{
+"estimate": 1697970,
+"variable": "kount",
+"year": 2013
+},
+{
+"estimate": 1672743,
+"variable": "kount",
+"year": 2014
+},
+{
+"estimate": 1655043,
+"variable": "kount",
+"year": 2016
+},
+{
+"estimate": 1660697,
+"variable": "kount",
+"year": 2017
+},
+{
+"estimate": 1652905,
+"variable": "kount",
+"year": 2018
+},
+{
+"estimate": 1641542,
+"variable": "kount",
+"year": 2020
+},
+{
+"estimate": 1484172,
+"variable": "kount",
+"year": 2024
+},
+{
+"estimate": 1465105,
+"variable": "kount",
+"year": 2025
+},
+{
+"estimate": 1803127,
+"variable": "kount",
+"year": 2001
+},
+{
+"estimate": 1790395,
+"variable": "kount",
+"year": 2003
+},
+{
+"estimate": 1760150,
+"variable": "kount",
+"year": 2005
+},
+{
+"estimate": 1746004,
+"variable": "kount",
+"year": 2006
+},
+{
+"estimate": 1832388,
+"variable": "kount",
+"year": 2007
+},
+{
+"estimate": 1823334,
+"variable": "kount",
+"year": 2008
+},
+{
+"estimate": 1821170,
+"variable": "kount",
+"year": 2009
+},
+{
+"estimate": 1820563,
+"variable": "kount",
+"year": 2010
+},
+{
+"estimate": 1796205,
+"variable": "kount",
+"year": 2011
+},
+{
+"estimate": 1711492,
+"variable": "kount",
+"year": 2012
+},
+{
+"estimate": 1697970,
+"variable": "kount",
+"year": 2013
+},
+{
+"estimate": 1672743,
+"variable": "kount",
+"year": 2014
+},
+{
+"estimate": 1655043,
+"variable": "kount",
+"year": 2016
+},
+{
+"estimate": 1660697,
+"variable": "kount",
+"year": 2017
+},
+{
+"estimate": 1641542,
+"variable": "kount",
+"year": 2020
+},
+{
+"estimate": 1526692,
+"variable": "kount",
+"year": 2022
+},
+{
+"estimate": 1818914,
+"variable": "kount",
+"year": 2000
+},
+{
+"estimate": 1790395,
+"variable": "kount",
+"year": 2003
+},
+{
+"estimate": 1760150,
+"variable": "kount",
+"year": 2005
+},
+{
+"estimate": 1823334,
+"variable": "kount",
+"year": 2008
+},
+{
+"estimate": 1821170,
+"variable": "kount",
+"year": 2009
+},
+{
+"estimate": 1820563,
+"variable": "kount",
+"year": 2010
+},
+{
+"estimate": 1796205,
+"variable": "kount",
+"year": 2011
+},
+{
+"estimate": 1711492,
+"variable": "kount",
+"year": 2012
+},
+{
+"estimate": 1654878,
+"variable": "kount",
+"year": 2015
+},
+{
+"estimate": 1660697,
+"variable": "kount",
+"year": 2017
+},
+{
+"estimate": 1637460,
+"variable": "kount",
+"year": 2021
+},
+{
+"estimate": 1484172,
+"variable": "kount",
+"year": 2024
+},
+{
+"estimate": 1806860,
+"variable": "kount",
+"year": 2002
+},
+{
+"estimate": 1790395,
+"variable": "kount",
+"year": 2003
+},
+{
+"estimate": 1823334,
+"variable": "kount",
+"year": 2008
+},
+{
+"estimate": 1821170,
+"variable": "kount",
+"year": 2009
+},
+{
+"estimate": 1820563,
+"variable": "kount",
+"year": 2010
+},
+{
+"estimate": 1796205,
+"variable": "kount",
+"year": 2011
+},
+{
+"estimate": 1697970,
+"variable": "kount",
+"year": 2013
+},
+{
+"estimate": 1654878,
+"variable": "kount",
+"year": 2015
+},
+{
+"estimate": 1647888,
+"variable": "kount",
+"year": 2019
+},
+{
+"estimate": 1641542,
+"variable": "kount",
+"year": 2020
+},
+{
+"estimate": 1526692,
+"variable": "kount",
+"year": 2022
+},
+{
+"estimate": 1502040,
+"variable": "kount",
+"year": 2023
+},
+{
+"estimate": 1484172,
+"variable": "kount",
+"year": 2024
+},
+{
+"estimate": 1465105,
+"variable": "kount",
+"year": 2025
+},
+{
+"estimate": 1806860,
+"variable": "kount",
+"year": 2002
+},
+{
+"estimate": 1771907,
+"variable": "kount",
+"year": 2004
+},
+{
+"estimate": 1746004,
+"variable": "kount",
+"year": 2006
+},
+{
+"estimate": 1832388,
+"variable": "kount",
+"year": 2007
+},
+{
+"estimate": 1823334,
+"variable": "kount",
+"year": 2008
+},
+{
+"estimate": 1820563,
+"variable": "kount",
+"year": 2010
+},
+{
+"estimate": 1697970,
+"variable": "kount",
+"year": 2013
+},
+{
+"estimate": 1672743,
+"variable": "kount",
+"year": 2014
+},
+{
+"estimate": 1660697,
+"variable": "kount",
+"year": 2017
+},
+{
+"estimate": 1652905,
+"variable": "kount",
+"year": 2018
+},
+{
+"estimate": 1641542,
+"variable": "kount",
+"year": 2020
+},
+{
+"estimate": 1637460,
+"variable": "kount",
+"year": 2021
+},
+{
+"estimate": 1484172,
+"variable": "kount",
+"year": 2024
+},
+{
+"estimate": 1465105,
+"variable": "kount",
+"year": 2025
+},
+{
+"estimate": 1818914,
+"variable": "kount",
+"year": 2000
+},
+{
+"estimate": 1803127,
+"variable": "kount",
+"year": 2001
+},
+{
+"estimate": 1806860,
+"variable": "kount",
+"year": 2002
+},
+{
+"estimate": 1832388,
+"variable": "kount",
+"year": 2007
+},
+{
+"estimate": 1821170,
+"variable": "kount",
+"year": 2009
+},
+{
+"estimate": 1796205,
+"variable": "kount",
+"year": 2011
+},
+{
+"estimate": 1672743,
+"variable": "kount",
+"year": 2014
+},
+{
+"estimate": 1647888,
+"variable": "kount",
+"year": 2019
+},
+{
+"estimate": 1637460,
+"variable": "kount",
+"year": 2021
+},
+{
+"estimate": 1526692,
+"variable": "kount",
+"year": 2022
+},
+{
+"estimate": 1502040,
+"variable": "kount",
+"year": 2023
+},
+{
+"estimate": 1484172,
+"variable": "kount",
+"year": 2024
+},
+{
+"estimate": 1465105,
+"variable": "kount",
+"year": 2025
+},
+{
+"estimate": 1806860,
+"variable": "kount",
+"year": 2002
+},
+{
+"estimate": 1790395,
+"variable": "kount",
+"year": 2003
+},
+{
+"estimate": 1771907,
+"variable": "kount",
+"year": 2004
+},
+{
+"estimate": 1760150,
+"variable": "kount",
+"year": 2005
+},
+{
+"estimate": 1832388,
+"variable": "kount",
+"year": 2007
+},
+{
+"estimate": 1823334,
+"variable": "kount",
+"year": 2008
+},
+{
+"estimate": 1821170,
+"variable": "kount",
+"year": 2009
+},
+{
+"estimate": 1654878,
+"variable": "kount",
+"year": 2015
+},
+{
+"estimate": 1647888,
+"variable": "kount",
+"year": 2019
+},
+{
+"estimate": 1637460,
+"variable": "kount",
+"year": 2021
+},
+{
+"estimate": 1526692,
+"variable": "kount",
+"year": 2022
+},
+{
+"estimate": 1502040,
+"variable": "kount",
+"year": 2023
+}
+]

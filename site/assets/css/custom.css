@@ -1,0 +1,40 @@
+/* Keep tabs and their contents inside the box. */
+.nav-tabs {
+  flex-wrap: wrap;
+}
+.tab-content,
+.tab-content .tab-pane {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.tab-content table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+}
+.tab-content table th {
+  width: 25%;
+}
+.tab-content pre {
+  white-space: pre-wrap;
+}
+.tab-content img {
+  max-width: 100%;
+  height: auto;
+}
+/* The data table keeps its own width and scrolls sideways. */
+.tab-content .dataTables_wrapper,
+.tab-content #tableview {
+  overflow-x: auto;
+}
+.tab-content .dataTables_wrapper table {
+  table-layout: auto;
+}
+/* Long formulas in the UN text scroll inside the box. */
+.tab-content math {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
@@ -151,14 +152,20 @@ def fetch_from_api(
     """Fetch and validate requested period observations from the BLS API."""
 
     observations: Observations = {series_id: {} for series_id in series_ids}
+    # Optional: a registered key raises the API's daily request limit.
+    api_key = os.environ.get("BLS_API_KEY", "").strip()
     for chunk_start, chunk_end in chunker(start_year, end_year):
-        payload = json.dumps(
-            {
-                "seriesid": list(series_ids),
-                "startyear": str(chunk_start),
-                "endyear": str(chunk_end),
-            }
-        ).encode("utf-8")
+        query: dict[str, object] = {
+            "seriesid": list(series_ids),
+            "startyear": str(chunk_start),
+            "endyear": str(chunk_end),
+        }
+        if api_key:
+            query["registrationkey"] = api_key
+        if required_period == "M13":
+            # BLS omits annual averages unless they are requested.
+            query["annualaverage"] = True
+        payload = json.dumps(query).encode("utf-8")
         request = urllib.request.Request(
             BLS_API_URL,
             data=payload,
@@ -186,6 +193,9 @@ def fetch_from_api(
             raise SourceValidationError("BLS API returned an unexpected JSON structure")
         if response_data.get("status") != "REQUEST_SUCCEEDED":
             message = "; ".join(response_data.get("message") or [])
+            if api_key:
+                # BLS can echo the key, and errors reach the public status file.
+                message = message.replace(api_key, "[REDACTED]")
             raise SourceValidationError(
                 f"BLS API request was unsuccessful: {message}"
             )

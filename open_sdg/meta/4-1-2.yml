@@ -1,0 +1,13 @@
+{
+ "indicator_number": "4.1.2",
+ "indicator_name": "Completion rate (primary education, lower secondary education, upper secondary education)",
+ "reporting_status": "complete",
+ "sdg_goal": "4",
+ "target_id": "4.1",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "United Nations SDG database (reference)",
+ "source_url_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_1": "UN SDG database"
+}

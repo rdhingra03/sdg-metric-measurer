@@ -29,7 +29,7 @@ from sdg_pipeline.sources import bls
 from sdg_pipeline.standardized import write_standardized_csv
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 OUTPUT_PATH = (
     PROJECT_ROOT / "data_processed" / "standardized" / "sdg_8_5_2.csv"
 )
@@ -121,7 +121,7 @@ def print_report(
 def main() -> None:
     try:
         source = retrieve_bls_data()
-        archived = indicator.read_archived_values(ARCHIVE_PATH)
+        archived = indicator.read_archived_values(BASELINE_DIR)
         validation = indicator.validate_against_archive(
             source.observations, archived
         )

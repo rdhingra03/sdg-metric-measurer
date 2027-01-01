@@ -14,7 +14,7 @@ from fractions import Fraction
 from pathlib import Path
 from typing import Dict, Mapping, Sequence
 
-from ..archive import ArchiveReadError, read_nested_zip_member
+from ..archive import BaselineReadError, read_baseline_csv
 from ..sources.census_cps import CpsObservation
 from ..standardized import (
     ARCHIVE_MATCHED,
@@ -34,8 +34,7 @@ VALID_ENROLLMENT_CODES = {1, 2}
 ORGANIZED_LEARNING_GRADES = range(1, 17)
 VALID_SEX_CODES = {1, 2}
 
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
-CANONICAL_DATA_PATH = "sdg-master/data/indicator_4-2-2.csv"
+CANONICAL_DATA_PATH = "indicator_4-2-2.csv"
 
 AGE_QUALIFICATION = (
     "Age five means age at last birthday at the October CPS interview."
@@ -322,15 +321,13 @@ def parse_archived_values(csv_text: str) -> Dict[tuple[int, str], ArchivedValue]
 
 
 def read_archived_values(
-    archive_path: Path,
+    baseline_dir: Path,
 ) -> Dict[tuple[int, str], ArchivedValue]:
     """Read and parse this indicator's canonical CSV from the legacy archive."""
 
     try:
-        csv_text = read_nested_zip_member(
-            archive_path, CANONICAL_ZIP_MEMBER, CANONICAL_DATA_PATH
-        ).decode("utf-8-sig")
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+        csv_text = read_baseline_csv(baseline_dir, CANONICAL_DATA_PATH)
+    except BaselineReadError as error:
         raise RuntimeError(
             "Could not read the archived canonical SDG 4.2.2 CSV"
         ) from error

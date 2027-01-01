@@ -1,0 +1,13 @@
+{
+ "indicator_number": "10.7.4",
+ "indicator_name": "Proportion of the population who are refugees, by country of origin",
+ "reporting_status": "complete",
+ "sdg_goal": "10",
+ "target_id": "10.7",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "United Nations SDG database (reference)",
+ "source_url_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_1": "UN SDG database"
+}

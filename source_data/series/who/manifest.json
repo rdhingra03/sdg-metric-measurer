@@ -1,0 +1,57 @@
+{
+ "SDGAIRBODA.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "94e7a7a84e5da67184dd58f268639b93ceaaf63610cc07ca98df0df0a24f3005",
+  "url": "https://ghoapi.azureedge.net/api/SDGAIRBODA?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGDISASTER.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "ca866fcee6ff37f5a2328409de78e88e7d3b41c950d64603e1d7ab0ffe8a1368",
+  "url": "https://ghoapi.azureedge.net/api/SDGDISASTER?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGFPALL.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "585b4794cab57fc73a77e9ce36243d585b7a0b7000828c0520c723eeca7b2e26",
+  "url": "https://ghoapi.azureedge.net/api/SDGFPALL?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGHEPHBSAGPRV.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "1a0f2fb1f8545d0e7169539b6137a080960d664dfd944003f3d6fd0a0019c0c8",
+  "url": "https://ghoapi.azureedge.net/api/SDGHEPHBSAGPRV?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGHPVRECEIVED.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "299d91ee7b6b8315097cf0a7ee086a578ccb221302e28a84366f493a8edab38b",
+  "url": "https://ghoapi.azureedge.net/api/SDGHPVRECEIVED?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGIHR2021.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "7a1644d41e6b989010f3313ae1b3c0cb0be7cbc5d6c686e447f5ff3790ea4489",
+  "url": "https://ghoapi.azureedge.net/api/SDGIHR2021?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGIPV12M.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "58eded306542e026a86922e0ba4b96d43866a77c851fef92288ce0d6890b7f17",
+  "url": "https://ghoapi.azureedge.net/api/SDGIPV12M?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGPM25.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "4df03f837f50f6e0edf10279c4e9a25cf1ad7a43276607b67c6f39654618291f",
+  "url": "https://ghoapi.azureedge.net/api/SDGPM25?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGPOISON.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "db83a8c484a94b8872610d9166f10a520f96f9fe9d065ad2ef5f20f5e85a3258",
+  "url": "https://ghoapi.azureedge.net/api/SDGPOISON?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGSUICIDE.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "a636fd93bb62ca1dffa95c067d0a379c3dfff78caa38de3944ca23034887bb19",
+  "url": "https://ghoapi.azureedge.net/api/SDGSUICIDE?%24filter=SpatialDim+eq+%27USA%27"
+ },
+ "SDGWSHBOD.json": {
+  "retrieved": "2027-01-01",
+  "sha256": "d318b1f4f47496aeaf2ef23a7f4f31287d487ecaedfe9f0cad95a15afd50fb58",
+  "url": "https://ghoapi.azureedge.net/api/SDGWSHBOD?%24filter=SpatialDim+eq+%27USA%27"
+ }
+}

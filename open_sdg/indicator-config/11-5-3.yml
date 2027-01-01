@@ -1,0 +1,9 @@
+{
+ "indicator_number": "11.5.3",
+ "indicator_name": "(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",
+ "reporting_status": "complete",
+ "graph_title": "(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",
+ "graph_type": "line",
+ "data_non_statistical": false,
+ "data_footnote": "Shown first: UN SDG database, through 2021. Descriptive text was carried over from the former sdg.data.gov and may be out of date."
+}

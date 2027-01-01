@@ -1,0 +1,10 @@
+Year,Series,Disability status,Sex,Urbanicity,Value
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,,,66
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",i4_7_1_disabilities,,,66
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",i4_7_1_nodisabilities,,,66
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,i4_7_1_female,,66
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,i4_7_1_male,,67
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,,i4_7_1_rural,65
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,,i4_7_1_suburban,63
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,,i4_7_1_town,54
+2012,"Former sdg.data.gov: Percentage of 8th grade respondents who are in public and private schools that emphasize ""world affairs"" to a moderate or great extent.",,,i4_7_1_urban,75

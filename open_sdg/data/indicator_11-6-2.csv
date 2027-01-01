@@ -1,0 +1,189 @@
+Year,Series,Units,Location,Residenceareatype,Value
+2000,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,15.6
+2001,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,15.3
+2002,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,14.4
+2003,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,14.2
+2004,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,13.7
+2005,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,14.3
+2006,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,13.0
+2007,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,13.2
+2008,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,12.1
+2009,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,11.0
+2010,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,10.9
+2011,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,11.1
+2012,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,10.6
+2013,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,10.3
+2014,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.9
+2015,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.9
+2016,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.0
+2017,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.6
+2018,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.8
+2019,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.1
+2020,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.6
+2021,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.6
+2022,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,8.9
+2023,Former sdg.data.gov: Annual mean levels of PM2.5 and PM10 in cities weighted by population,,,,9.9
+2010,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,9.311962792
+2011,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,9.211656411
+2012,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.955089274
+2013,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.784117542
+2014,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.758151928
+2015,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.428929362
+2016,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,7.682169536
+2017,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.015054485
+2018,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.286518552
+2019,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,7.465086556
+2020,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,7.822942079
+2021,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,8.253013829
+2022,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,7.957013888
+2023,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,,9.830661239
+2010,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,9.613691203
+2011,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,9.52870089
+2012,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,9.308279446
+2013,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,9.120257197
+2014,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,9.069768086
+2015,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,8.74222994
+2016,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,7.960608684
+2017,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,8.311639658
+2018,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,8.557208006
+2019,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,7.663623745
+2020,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,8.185073206
+2021,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,8.458253405
+2022,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,8.156287298
+2023,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,CITY,10.082571344
+2010,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,8.614106041
+2011,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,8.503401256
+2012,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,8.204677554
+2013,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,8.066502885
+2014,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,8.066721573
+2015,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.755888543
+2016,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.046247048
+2017,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.367896136
+2018,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.697210197
+2019,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,6.958362984
+2020,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.177436511
+2021,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.724667485
+2022,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,7.445696523
+2023,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,RUR,9.184873018
+2010,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,9.166836249
+2011,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,9.056990763
+2012,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,8.756668721
+2013,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,8.584781609
+2014,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,8.575455463
+2015,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,8.238599586
+2016,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,7.524254069
+2017,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,7.837595705
+2018,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,8.131543585
+2019,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,7.363519116
+2020,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,7.624603049
+2021,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,8.141962769
+2022,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,7.863858811
+2023,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,TOWN,9.742778808
+2010,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,9.44806448
+2011,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,9.348256052
+2012,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,9.098761656
+2013,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.917140327
+2014,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.886129412
+2015,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.554742138
+2016,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,7.795937501
+2017,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.130376408
+2018,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.395180723
+2019,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,7.555583826
+2020,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,7.945879503
+2021,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.343915319
+2022,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,8.044897646
+2023,"Alternative source: World Health Organization, fine particulate matter concentration",micrograms per cubic metre,,URB,9.949581551
+2000,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,14.487239
+2001,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,13.749565
+2002,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,13.634112
+2003,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,13.320015
+2004,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,12.575447
+2005,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,13.339297
+2006,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,11.74787
+2007,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,10.878144
+2008,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,10.339967
+2009,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,9.368788
+2010,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,9.300517
+2011,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,9.434625
+2012,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,8.713152
+2013,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,8.426651
+2014,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,8.408081
+2015,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,8.05235
+2016,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,7.384192
+2017,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,7.693443
+2018,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,7.757506
+2019,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,7.269163
+2020,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,7.735126
+2021,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,8.23139
+2022,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,7.428238
+2023,Alternative source: mean annual PM2.5 exposure,micrograms per cubic metre,,,6.968045
+2010,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,9.31196
+2011,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,9.21166
+2012,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.95509
+2013,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.78412
+2014,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.75815
+2015,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.42893
+2016,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,7.68217
+2017,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.01505
+2018,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.28652
+2019,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,7.46509
+2020,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,7.82294
+2021,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,8.25301
+2022,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,7.95701
+2023,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,All areas,,9.83066
+2010,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,9.61369
+2011,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,9.5287
+2012,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,9.30828
+2013,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,9.12026
+2014,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,9.06977
+2015,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,8.74223
+2016,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,7.96061
+2017,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,8.31164
+2018,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,8.55721
+2019,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,7.66362
+2020,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,8.18507
+2021,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,8.45825
+2022,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,8.15629
+2023,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,City,,10.08257
+2010,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,8.61411
+2011,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,8.5034
+2012,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,8.20468
+2013,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,8.0665
+2014,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,8.06672
+2015,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.75589
+2016,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.04625
+2017,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.3679
+2018,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.69721
+2019,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,6.95836
+2020,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.17744
+2021,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.72467
+2022,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,7.4457
+2023,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Rural,,9.18487
+2010,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,9.16684
+2011,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,9.05699
+2012,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,8.75667
+2013,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,8.58478
+2014,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,8.57546
+2015,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,8.2386
+2016,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,7.52425
+2017,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,7.8376
+2018,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,8.13154
+2019,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,7.36352
+2020,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,7.6246
+2021,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,8.14196
+2022,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,7.86386
+2023,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Town and semi-dense area,,9.74278
+2010,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,9.44806
+2011,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,9.34826
+2012,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,9.09876
+2013,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.91714
+2014,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.88613
+2015,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.55474
+2016,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,7.79594
+2017,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.13038
+2018,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.39518
+2019,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,7.55558
+2020,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,7.94588
+2021,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.34392
+2022,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,8.0449
+2023,"UN SDG database: Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",Micrograms per cubic meter,Urban,,9.94958

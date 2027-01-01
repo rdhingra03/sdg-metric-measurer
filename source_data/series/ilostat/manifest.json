@@ -1,0 +1,67 @@
+{
+ "SDG_0131_SEX_SOC_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "d64d9c0459648b91a28f524889e40df001edd399d51a2947adf117487fc3d07e",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0131_SEX_SOC_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_0821_NOC_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "b3a5c7cca8ff884466cf8c83776e2fa8ab53b9d38c2b818522e09d546afbc69c",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0821_NOC_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_0851_SEX_OCU_NB_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "db70b970b9d15018b8df539a021169d7920f6733eb72a1316d1115f60a143a33",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0851_SEX_OCU_NB_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_0852_SEX_AGE_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "24f29aa4b262a3499f23d249fe346da6ed0f9bc4496766d171da05476b093c9e",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0852_SEX_AGE_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_0861_SEX_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "f8fd85d2dceb68f7325b23827dbd7ab38e87730b9806dba65740928c43f2bb37",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0861_SEX_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_0882_NOC_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "8cf28951fabbb737a15e3d910017caff2f0aec4cac1bdd9ed89982bf4f748b11",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0882_NOC_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_08B1_NOC_NB_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "ffd75f4cbd4f2dfe28e3fa5e7ea324f547103defc068fbc0b45ac13ab5975be5",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_08B1_NOC_NB_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_0922_NOC_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "5c585c18138ad3ef76490294c3fa5c81e2d03f6ea01ee4fe541932737ac8aae9",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_0922_NOC_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_1041_NOC_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "3b1efe14a7a376bed37cf915ff9414cf382c2a93939068bcc0134e219f1d2cdf",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_1041_NOC_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_A871_SEX_AGE_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "41163d7c551e93dfd116244bdc2f35e862df103a595ca0e80b258c457a353a1d",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_A871_SEX_AGE_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_F881_SEX_MIG_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "a9619b0c67158a2524f3821cacdabdbb1d2eafcdfc3e0a55df9dbdee2bec0c13",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_F881_SEX_MIG_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_N881_SEX_MIG_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "7851378d494f341f32990af39f13ed1ad940651bee634019daf5b01ac1f836f5",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_N881_SEX_MIG_RT_A&ref_area=USA&format=.csv&type=label"
+ },
+ "SDG_T552_NOC_RT_A.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "8e8193a5deca566b69a29fec3f62b25b69abcbfa88a37858b7bec4874106be3d",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=SDG_T552_NOC_RT_A&ref_area=USA&format=.csv&type=label"
+ }
+}

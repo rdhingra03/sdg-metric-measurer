@@ -43,8 +43,7 @@ from sdg_pipeline.sources import census_cps
 from sdg_pipeline.standardized import write_standardized_csv
 
 
-ARCHIVE_PATH = PROJECT_ROOT / "source_materials" / "SDGs.tar"
-CANONICAL_ZIP_MEMBER = indicator.CANONICAL_ZIP_MEMBER
+BASELINE_DIR = PROJECT_ROOT / "baseline" / "sdg-data-usa" / "data"
 CANONICAL_DATA_PATH = indicator.CANONICAL_DATA_PATH
 
 NATIONAL_OUTPUT_PATH = PROJECT_ROOT / "data_processed" / "sdg_4_2_2.csv"
@@ -286,7 +285,7 @@ def build_output_rows(
 def read_archived_values() -> Dict[tuple[int, str], ArchivedValue]:
     """Compatibility wrapper for indicator-specific archive interpretation."""
 
-    return indicator.read_archived_values(ARCHIVE_PATH)
+    return indicator.read_archived_values(BASELINE_DIR)
 
 
 def compare_at_archived_precision(

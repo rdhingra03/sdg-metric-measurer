@@ -1,0 +1,22 @@
+{
+ "sdgi-11-2-1-urban-access-public-transport-2023-usa.csv": {
+  "retrieved": "2027-01-01",
+  "sha256": "b32e134d3dbf4df655b945a48d646d3f2819cd327813059436738bf0f438bda5",
+  "url": "https://data.earthdata.nasa.gov/nasa-earth/human-dimensions/sedac-root/downloads/data/sdgi/sdgi-11-2-1-urban-access-public-transport-2023/sdgi-11-2-1-urban-access-public-transport-2023-csv.zip"
+ },
+ "sdgi-11-7-1-urban-public-space-availability-access-2023-usa.csv": {
+  "retrieved": "2027-01-01",
+  "sha256": "cb81a84bcdb5f68e258ddd3ed9c203b79213292e555054cc49dbcdff4725977d",
+  "url": "https://data.earthdata.nasa.gov/nasa-earth/human-dimensions/sedac-root/downloads/data/sdgi/sdgi-11-7-1-urban-public-space-availability-access-2023/sdgi-11-7-1-urban-public-space-availability-access-2023-csv.zip"
+ },
+ "sdgi-7-1-1-access-electricity-2023-usa.csv": {
+  "retrieved": "2027-01-01",
+  "sha256": "0f0a71d53f2ed882458faff935fe35c13a465e9ce670a1c7da19746af1cedf9d",
+  "url": "https://data.earthdata.nasa.gov/nasa-earth/human-dimensions/sedac-root/downloads/data/sdgi/sdgi-7-1-1-access-electricity-2023/sdgi-7-1-1-access-electricity-2023-csv.zip"
+ },
+ "sdgi-9-1-1-rai-2023-usa.csv": {
+  "retrieved": "2027-01-01",
+  "sha256": "43df98c2817b7d1f21a35756ac4d91dc96c03d7fd79d5abc2bd28a06b6b1ea20",
+  "url": "https://data.earthdata.nasa.gov/nasa-earth/human-dimensions/sedac-root/downloads/data/sdgi/sdgi-9-1-1-rai-2023/sdgi-9-1-1-rai-2023-csv.zip"
+ }
+}

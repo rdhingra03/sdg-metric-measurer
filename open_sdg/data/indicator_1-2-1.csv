@@ -1,0 +1,295 @@
+Year,Series,Units,Age,Sex,Value
+2000,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.3
+2001,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.7
+2002,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.1
+2003,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.5
+2004,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.7
+2005,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.6
+2006,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.3
+2007,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.5
+2008,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,13.2
+2009,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,14.3
+2010,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,15.1
+2011,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,15.0
+2012,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,15.0
+2013,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,14.8
+2014,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,14.8
+2015,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,13.5
+2016,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.7
+2017,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,12.3
+2018,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.8
+2019,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,10.5
+2020,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.5
+2021,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.6
+2022,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.5
+2023,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,11.1
+2024,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,10.7
+2025,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,,10.2
+2000,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,9.6
+2001,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.1
+2002,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.6
+2003,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.8
+2004,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,11.3
+2005,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,11.1
+2006,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.8
+2007,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.9
+2008,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,11.7
+2009,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,12.9
+2010,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,13.8
+2011,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,13.7
+2012,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,13.7
+2013,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,13.3
+2014,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,13.5
+2015,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,12.4
+2016,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,11.6
+2017,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,11.1
+2018,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.7
+2019,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,9.4
+2020,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.5
+2021,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.5
+2022,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.6
+2023,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,10.0
+2024,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,9.6
+2025,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,18_to_64_years,,9.2
+2000,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.9
+2001,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.1
+2002,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.4
+2003,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.2
+2004,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.8
+2005,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.1
+2006,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.4
+2007,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.7
+2008,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.7
+2009,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,8.9
+2010,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,8.9
+2011,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,8.7
+2012,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.1
+2013,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.2
+2014,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.0
+2015,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,8.8
+2016,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.3
+2017,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.6
+2018,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.7
+2019,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,8.9
+2020,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,8.9
+2021,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.3
+2022,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,10.2
+2023,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.7
+2024,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.9
+2025,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,65_and_over,,9.8
+2000,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,16.2
+2001,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,16.3
+2002,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,16.7
+2003,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,17.6
+2004,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,17.8
+2005,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,17.6
+2006,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,17.4
+2007,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,18.0
+2008,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,19.0
+2009,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,20.7
+2010,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,22.0
+2011,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,21.9
+2012,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,21.8
+2013,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,21.5
+2014,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,21.1
+2015,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,19.7
+2016,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,18.0
+2017,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,17.4
+2018,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,16.2
+2019,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,14.4
+2020,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,16.0
+2021,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,15.3
+2022,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,15.0
+2023,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,15.3
+2024,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,14.4
+2025,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,under_18_years,,13.4
+2000,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,12.6
+2001,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,12.9
+2002,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,13.3
+2003,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,13.7
+2004,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,13.9
+2005,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,14.1
+2006,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,13.6
+2007,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,13.8
+2008,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,14.4
+2009,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,15.6
+2010,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,16.3
+2011,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,16.3
+2012,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,16.3
+2013,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,16.3
+2014,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,16.1
+2015,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,14.8
+2016,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,14.0
+2017,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,13.6
+2018,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,12.9
+2019,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,11.5
+2020,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,12.6
+2021,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,12.6
+2022,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,12.5
+2023,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,11.9
+2024,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,11.7
+2025,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,female,11.1
+2000,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,9.9
+2001,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.4
+2002,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.9
+2003,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,11.2
+2004,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,11.5
+2005,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,11.1
+2006,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,11.0
+2007,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,11.1
+2008,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,12.0
+2009,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,13.0
+2010,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,14.0
+2011,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,13.6
+2012,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,13.6
+2013,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,13.2
+2014,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,13.4
+2015,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,12.2
+2016,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,11.3
+2017,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.9
+2018,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.6
+2019,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,9.4
+2020,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.3
+2021,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.5
+2022,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.5
+2023,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,10.2
+2024,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,9.6
+2025,"U.S. federal: Census Bureau, CPS ASEC official poverty rate",percent,,male,9.2
+2000,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,11.3
+2001,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,11.7
+2002,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.1
+2003,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.5
+2004,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.7
+2005,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.6
+2006,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.3
+2007,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.5
+2008,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,13.2
+2009,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,14.3
+2010,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,15.1
+2011,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,15
+2012,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,15
+2013,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,14.8
+2014,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,14.8
+2015,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,13.5
+2016,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.7
+2017,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,12.3
+2018,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,11.8
+2019,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,10.5
+2020,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,11.5
+2021,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,11.6
+2022,Former sdg.data.gov: Proportion of population living below the US poverty line,,,,11.5
+2000,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,9.6
+2001,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.1
+2002,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.6
+2003,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.8
+2004,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,11.3
+2005,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,11.1
+2006,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.8
+2007,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.9
+2008,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,11.7
+2009,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,12.9
+2010,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,13.8
+2011,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,13.7
+2012,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,13.7
+2013,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,13.3
+2014,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,13.5
+2015,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,12.4
+2016,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,11.6
+2017,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,11.1
+2018,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.7
+2019,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,9.4
+2020,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.5
+2021,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.5
+2022,Former sdg.data.gov: Proportion of population living below the US poverty line,,18_to_64_years,,10.6
+2000,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.9
+2001,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.1
+2002,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.4
+2003,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.2
+2004,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.8
+2005,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.1
+2006,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.4
+2007,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.7
+2008,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.7
+2009,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,8.9
+2010,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,8.9
+2011,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,8.7
+2012,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.1
+2013,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.2
+2014,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10
+2015,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,8.8
+2016,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.3
+2017,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.6
+2018,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,9.7
+2019,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,8.9
+2020,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,8.9
+2021,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.3
+2022,Former sdg.data.gov: Proportion of population living below the US poverty line,,65_and_over,,10.2
+2000,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,16.2
+2001,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,16.3
+2002,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,16.7
+2003,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,17.6
+2004,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,17.8
+2005,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,17.6
+2006,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,17.4
+2007,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,18
+2008,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,19
+2009,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,20.7
+2010,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,22
+2011,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,21.9
+2012,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,21.8
+2013,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,21.5
+2014,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,21.1
+2015,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,19.7
+2016,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,18
+2017,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,17.4
+2018,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,16.2
+2019,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,14.4
+2020,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,16
+2021,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,15.3
+2022,Former sdg.data.gov: Proportion of population living below the US poverty line,,under_18_years,,15
+2000,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,12.6
+2001,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,12.9
+2002,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,13.3
+2003,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,13.7
+2004,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,13.9
+2005,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,14.1
+2006,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,13.6
+2007,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,13.8
+2008,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,14.4
+2009,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,15.6
+2010,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,16.3
+2011,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,16.3
+2012,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,16.3
+2013,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,16.3
+2014,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,16.1
+2015,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,14.8
+2016,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,14
+2017,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,13.6
+2018,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,12.9
+2019,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,11.5
+2020,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,12.6
+2021,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,12.6
+2022,Former sdg.data.gov: Proportion of population living below the US poverty line,,,female,12.5
+2000,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,9.9
+2001,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.4
+2002,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.9
+2003,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,11.2
+2004,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,11.5
+2005,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,11.1
+2006,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,11
+2007,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,11.1
+2008,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,12
+2009,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,13
+2010,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,14
+2011,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,13.6
+2012,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,13.6
+2013,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,13.2
+2014,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,13.4
+2015,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,12.2
+2016,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,11.3
+2017,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.9
+2018,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.6
+2019,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,9.4
+2020,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.3
+2021,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.5
+2022,Former sdg.data.gov: Proportion of population living below the US poverty line,,,male,10.5

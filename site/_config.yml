@@ -1,0 +1,30 @@
+# Jekyll settings for the local preview of the Open SDG site.
+remote_theme: open-sdg/open-sdg@2.3.2
+title: U.S. SDG statistics (unofficial preview)
+url: ""
+baseurl: ""
+# The data build, copied here by scripts/build_site.py.
+remote_data_prefix: data-build
+languages:
+  - en
+
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+  indicators:
+    output: true
+  goals:
+    output: true
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-open-sdg-plugins
+
+exclude:
+  - vendor
+  - data-build
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE

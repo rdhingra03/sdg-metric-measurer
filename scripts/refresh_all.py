@@ -251,7 +251,32 @@ def refresh_all(
     return status
 
 
-def main() -> int:
+def check_status(path: Path = STATUS_PATH) -> int:
+    """Return 1, naming each failed source, unless the last refresh fully worked.
+
+    The workflow runs this after deploying, so last-known-good data stays online
+    while the run itself is reported as failed.
+    """
+
+    status = read_previous_status(path)
+    if status.get("overall_status") == "success":
+        print("All sources refreshed successfully.")
+        return 0
+    failures = [
+        item
+        for item in status.get("pipelines", [])
+        if isinstance(item, dict) and item.get("status") != "success"
+    ]
+    if not failures:
+        print("::error::No successful refresh status was found.")
+    for item in failures:
+        print(f"::error::{item.get('name')}: {item.get('error', 'failed')}")
+    return 1
+
+
+def main(arguments: Sequence[str] = ()) -> int:
+    if "--check" in arguments:
+        return check_status()
     status = refresh_all()
     # Source failures are intentionally non-fatal when last-known-good data lets
     # the site build. A card-build failure must stop deployment.
@@ -259,4 +284,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(main(sys.argv[1:]))

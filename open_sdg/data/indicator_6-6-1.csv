@@ -1,0 +1,388 @@
+Year,Series,Units,Deviation level,Value
+2005,UN SDG database: Change in maximum river flow (%),Percentage,,-11.6383
+2006,UN SDG database: Change in maximum river flow (%),Percentage,,-7.33519
+2007,UN SDG database: Change in maximum river flow (%),Percentage,,-10.78113
+2008,UN SDG database: Change in maximum river flow (%),Percentage,,-11.69076
+2009,UN SDG database: Change in maximum river flow (%),Percentage,,-4.70202
+2010,UN SDG database: Change in maximum river flow (%),Percentage,,-1.67728
+2011,UN SDG database: Change in maximum river flow (%),Percentage,,-2.9755
+2012,UN SDG database: Change in maximum river flow (%),Percentage,,6.53772
+2013,UN SDG database: Change in maximum river flow (%),Percentage,,7.01157
+2014,UN SDG database: Change in maximum river flow (%),Percentage,,3.30289
+2015,UN SDG database: Change in maximum river flow (%),Percentage,,2.24072
+2016,UN SDG database: Change in maximum river flow (%),Percentage,,1.84162
+2017,UN SDG database: Change in maximum river flow (%),Percentage,,-4.00817
+2018,UN SDG database: Change in maximum river flow (%),Percentage,,-1.1886
+2019,UN SDG database: Change in maximum river flow (%),Percentage,,4.42623
+2020,UN SDG database: Change in maximum river flow (%),Percentage,,11.07485
+2021,UN SDG database: Change in maximum river flow (%),Percentage,,16.7717
+2022,UN SDG database: Change in maximum river flow (%),Percentage,,15.26358
+2023,UN SDG database: Change in maximum river flow (%),Percentage,,17.96689
+2024,UN SDG database: Change in maximum river flow (%),Percentage,,16.48873
+2005,UN SDG database: Change in minimum river flow (%),Percentage,,-9.36746
+2006,UN SDG database: Change in minimum river flow (%),Percentage,,-8.19075
+2007,UN SDG database: Change in minimum river flow (%),Percentage,,-6.03048
+2008,UN SDG database: Change in minimum river flow (%),Percentage,,-8.65454
+2009,UN SDG database: Change in minimum river flow (%),Percentage,,-8.1164
+2010,UN SDG database: Change in minimum river flow (%),Percentage,,-5.3482
+2011,UN SDG database: Change in minimum river flow (%),Percentage,,-3.56781
+2012,UN SDG database: Change in minimum river flow (%),Percentage,,-0.81661
+2013,UN SDG database: Change in minimum river flow (%),Percentage,,-1.09856
+2014,UN SDG database: Change in minimum river flow (%),Percentage,,-2.92042
+2015,UN SDG database: Change in minimum river flow (%),Percentage,,-3.03279
+2016,UN SDG database: Change in minimum river flow (%),Percentage,,-2.25554
+2017,UN SDG database: Change in minimum river flow (%),Percentage,,-2.50821
+2018,UN SDG database: Change in minimum river flow (%),Percentage,,4.53113
+2019,UN SDG database: Change in minimum river flow (%),Percentage,,11.55009
+2020,UN SDG database: Change in minimum river flow (%),Percentage,,17.74848
+2021,UN SDG database: Change in minimum river flow (%),Percentage,,22.58727
+2022,UN SDG database: Change in minimum river flow (%),Percentage,,22.59602
+2023,UN SDG database: Change in minimum river flow (%),Percentage,,19.35103
+2024,UN SDG database: Change in minimum river flow (%),Percentage,,13.96776
+2021,UN SDG database: Extent of inland wetlands (square kilometres),Square kilometers,,421983
+2017,UN SDG database: Lake water quality trophic state (%),Percentage,Extreme (75-100%),3.83378
+2018,UN SDG database: Lake water quality trophic state (%),Percentage,Extreme (75-100%),2.88512
+2019,UN SDG database: Lake water quality trophic state (%),Percentage,Extreme (75-100%),1.46235
+2020,UN SDG database: Lake water quality trophic state (%),Percentage,Extreme (75-100%),1.2806
+2021,UN SDG database: Lake water quality trophic state (%),Percentage,Extreme (75-100%),2.62482
+2017,UN SDG database: Lake water quality trophic state (%),Percentage,High (50-75%),8.75817
+2018,UN SDG database: Lake water quality trophic state (%),Percentage,High (50-75%),7.89148
+2019,UN SDG database: Lake water quality trophic state (%),Percentage,High (50-75%),3.77017
+2020,UN SDG database: Lake water quality trophic state (%),Percentage,High (50-75%),4.56697
+2021,UN SDG database: Lake water quality trophic state (%),Percentage,High (50-75%),4.43286
+2017,UN SDG database: Lake water quality trophic state (%),Percentage,Low (0-25%),68.4799
+2018,UN SDG database: Lake water quality trophic state (%),Percentage,Low (0-25%),73.24467
+2019,UN SDG database: Lake water quality trophic state (%),Percentage,Low (0-25%),83.83993
+2020,UN SDG database: Lake water quality trophic state (%),Percentage,Low (0-25%),83.77206
+2021,UN SDG database: Lake water quality trophic state (%),Percentage,Low (0-25%),85.31828
+2017,UN SDG database: Lake water quality trophic state (%),Percentage,Medium (25-50%),18.92815
+2018,UN SDG database: Lake water quality trophic state (%),Percentage,Medium (25-50%),15.97874
+2019,UN SDG database: Lake water quality trophic state (%),Percentage,Medium (25-50%),10.92755
+2020,UN SDG database: Lake water quality trophic state (%),Percentage,Medium (25-50%),10.38037
+2021,UN SDG database: Lake water quality trophic state (%),Percentage,Medium (25-50%),7.62404
+2017,UN SDG database: Lake water quality turbidity (%),Percentage,Extreme (75-100%),15.41761
+2018,UN SDG database: Lake water quality turbidity (%),Percentage,Extreme (75-100%),16.82379
+2019,UN SDG database: Lake water quality turbidity (%),Percentage,Extreme (75-100%),13.15729
+2020,UN SDG database: Lake water quality turbidity (%),Percentage,Extreme (75-100%),10.42542
+2021,UN SDG database: Lake water quality turbidity (%),Percentage,Extreme (75-100%),9.54704
+2017,UN SDG database: Lake water quality turbidity (%),Percentage,High (50-75%),21.80875
+2018,UN SDG database: Lake water quality turbidity (%),Percentage,High (50-75%),21.51885
+2019,UN SDG database: Lake water quality turbidity (%),Percentage,High (50-75%),18.5327
+2020,UN SDG database: Lake water quality turbidity (%),Percentage,High (50-75%),14.55829
+2021,UN SDG database: Lake water quality turbidity (%),Percentage,High (50-75%),14.88495
+2017,UN SDG database: Lake water quality turbidity (%),Percentage,Low (0-25%),46.66264
+2018,UN SDG database: Lake water quality turbidity (%),Percentage,Low (0-25%),46.25868
+2019,UN SDG database: Lake water quality turbidity (%),Percentage,Low (0-25%),50.50292
+2020,UN SDG database: Lake water quality turbidity (%),Percentage,Low (0-25%),58.25509
+2021,UN SDG database: Lake water quality turbidity (%),Percentage,Low (0-25%),59.32397
+2017,UN SDG database: Lake water quality turbidity (%),Percentage,Medium (25-50%),16.111
+2018,UN SDG database: Lake water quality turbidity (%),Percentage,Medium (25-50%),15.39868
+2019,UN SDG database: Lake water quality turbidity (%),Percentage,Medium (25-50%),17.80709
+2020,UN SDG database: Lake water quality turbidity (%),Percentage,Medium (25-50%),16.7612
+2021,UN SDG database: Lake water quality turbidity (%),Percentage,Medium (25-50%),16.24404
+2000,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.26378
+2001,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.28943
+2002,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.38374
+2003,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.47025
+2004,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.54763
+2005,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.54853
+2006,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.54405
+2007,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.54261
+2008,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.53831
+2009,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.54428
+2010,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55043
+2011,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55185
+2012,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55469
+2013,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55244
+2014,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55545
+2015,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55624
+2016,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55532
+2017,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.55418
+2018,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.56582
+2019,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.56615
+2020,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.56848
+2021,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.57347
+2022,UN SDG database: Lakes and rivers permanent water area (% of total land area),Percentage,,2.57123
+2000,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,222563.50722
+2001,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,225085.93316
+2002,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,234357.5352
+2003,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,242862.56204
+2004,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250470.76176
+2005,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250559.27168
+2006,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250118.59624
+2007,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,249976.93978
+2008,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,249554.38412
+2009,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250140.86672
+2010,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250746.17908
+2011,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250885.02806
+2012,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,251164.87388
+2013,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,250943.57826
+2014,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,251239.58216
+2015,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,251316.58678
+2016,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,251226.09422
+2017,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,251114.28206
+2018,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,252258.38016
+2019,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,252291.63316
+2020,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,252520.82588
+2021,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,253011.15086
+2022,UN SDG database: Lakes and rivers permanent water area (square kilometres),Square kilometers,,252790.79436
+2005,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.46408
+2006,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.28562
+2007,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.22826
+2008,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.05715
+2009,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.29464
+2010,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.53976
+2011,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.59599
+2012,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.70931
+2013,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.6197
+2014,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.73957
+2015,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.77075
+2016,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.73411
+2017,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,1.68883
+2018,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,2.15213
+2019,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,2.1656
+2020,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,2.25841
+2021,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,2.45696
+2022,UN SDG database: Lakes and rivers permanent water area change (%),Percentage,,2.36773
+2000,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.51334
+2001,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.51833
+2002,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.54573
+2003,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.56992
+2004,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.58135
+2005,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.59342
+2006,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.60917
+2007,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.61044
+2008,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.60116
+2009,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.62934
+2010,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.65256
+2011,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.65447
+2012,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.66995
+2013,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.65451
+2014,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.6449
+2015,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.62366
+2016,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.61392
+2017,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.61395
+2018,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.6574
+2019,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.68513
+2020,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.73884
+2021,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.77825
+2022,UN SDG database: Lakes and rivers seasonal water area (% of total land area),Percentage,,0.77796
+2000,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,50468.91433
+2001,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,50960.05768
+2002,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,53653.18778
+2003,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,56031.3623
+2004,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,57155.85943
+2005,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,58342.09758
+2006,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,59890.5024
+2007,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,60015.36058
+2008,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,59103.00078
+2009,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,61873.85682
+2010,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,64156.48231
+2011,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,64344.21711
+2012,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,65865.7919
+2013,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,64348.14821
+2014,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,63403.19399
+2015,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,61314.79976
+2016,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,60357.61393
+2017,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,60360.37164
+2018,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,64632.39426
+2019,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,67358.742
+2020,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,72638.79206
+2021,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,76513.61294
+2022,UN SDG database: Lakes and rivers seasonal water area (square kilometres),Square kilometers,,76485.50765
+2005,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,-3.0569
+2006,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,-0.48403
+2007,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,-0.27656
+2008,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,-1.79256
+2009,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,2.81158
+2010,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,6.60446
+2011,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,6.91641
+2012,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,9.44471
+2013,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,6.92294
+2014,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,5.35278
+2015,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,1.88263
+2016,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,0.29214
+2017,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,0.29672
+2018,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,7.39525
+2019,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,11.92544
+2020,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,20.69894
+2021,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,27.13747
+2022,UN SDG database: Lakes and rivers seasonal water area change (%),Percentage,,27.09077
+2000,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2399.90037
+2007,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2388.62647
+2008,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2371.10791
+2009,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2371.27832
+2010,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2341.95904
+2015,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2306.90948
+2016,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2297.2973
+2017,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2296.18875
+2018,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2302.92547
+2019,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2318.76261
+2020,UN SDG database: Mangrove area (square kilometres),Square kilometers,,2329.11551
+2007,UN SDG database: Mangrove total area change (%),Percentage,,-0.46977
+2008,UN SDG database: Mangrove total area change (%),Percentage,,-1.19974
+2009,UN SDG database: Mangrove total area change (%),Percentage,,-1.19263
+2010,UN SDG database: Mangrove total area change (%),Percentage,,-2.41432
+2015,UN SDG database: Mangrove total area change (%),Percentage,,-3.87478
+2016,UN SDG database: Mangrove total area change (%),Percentage,,-4.27531
+2017,UN SDG database: Mangrove total area change (%),Percentage,,-4.3215
+2018,UN SDG database: Mangrove total area change (%),Percentage,,-4.04079
+2019,UN SDG database: Mangrove total area change (%),Percentage,,-3.38088
+2020,UN SDG database: Mangrove total area change (%),Percentage,,-2.94949
+2000,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.54608
+2001,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.5446
+2002,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.54388
+2003,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.54121
+2004,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53772
+2005,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53422
+2006,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53236
+2007,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.52961
+2008,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.52867
+2009,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.52988
+2010,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53224
+2011,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53472
+2012,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53815
+2013,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.5379
+2014,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53566
+2015,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53306
+2016,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53143
+2017,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53053
+2018,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.5333
+2019,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.53752
+2020,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.54171
+2021,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.54338
+2022,UN SDG database: Reservoir maximum water area (% of total land area),Percentage,,0.54241
+2000,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53688.14088
+2001,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53542.13648
+2002,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53471.71405
+2003,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53209.04828
+2004,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52865.8221
+2005,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52521.84745
+2006,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52338.54553
+2007,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52068.69347
+2008,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,51976.66251
+2009,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52094.94266
+2010,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52327.48356
+2011,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52571.16422
+2012,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52908.2772
+2013,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52883.34151
+2014,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52663.23609
+2015,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52407.57778
+2016,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52247.25248
+2017,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52159.49905
+2018,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52431.47253
+2019,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,52846.14936
+2020,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53258.56352
+2021,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53422.8494
+2022,UN SDG database: Reservoir maximum water area (square kilometres),Square kilometers,,53326.92291
+2000,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.49803
+2001,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.49652
+2002,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.4946
+2003,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.49011
+2004,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48614
+2005,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48153
+2006,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.4794
+2007,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.47733
+2008,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.4765
+2009,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.47672
+2010,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.47888
+2011,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48142
+2012,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48402
+2013,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48487
+2014,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48425
+2015,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48262
+2016,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48086
+2017,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48135
+2018,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48481
+2019,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.48831
+2020,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.49215
+2021,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.49424
+2022,UN SDG database: Reservoir minimum water area (% of total land area),Percentage,,0.4927
+2000,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48963.89967
+2001,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48815.87898
+2002,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48626.32732
+2003,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48185.43365
+2004,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47795.07203
+2005,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47341.7512
+2006,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47132.55024
+2007,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,46929.18356
+2008,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,46846.97374
+2009,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,46868.55806
+2010,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47081.16969
+2011,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47331.12461
+2012,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47586.38348
+2013,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47669.93823
+2014,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47608.95785
+2015,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47449.29231
+2016,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47275.33492
+2017,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47323.49025
+2018,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,47664.00394
+2019,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48007.75959
+2020,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48386.02046
+2021,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48591.41168
+2022,UN SDG database: Reservoir minimum water area (square kilometres),Square kilometers,,48439.56148
+2000,UN SDG database: Reservoir minimum water area change (%),Percentage,,2.81101
+2001,UN SDG database: Reservoir minimum water area change (%),Percentage,,2.5002
+2002,UN SDG database: Reservoir minimum water area change (%),Percentage,,2.10219
+2003,UN SDG database: Reservoir minimum water area change (%),Percentage,,1.17644
+2004,UN SDG database: Reservoir minimum water area change (%),Percentage,,0.35678
+2005,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.59507
+2006,UN SDG database: Reservoir minimum water area change (%),Percentage,,-1.03434
+2007,UN SDG database: Reservoir minimum water area change (%),Percentage,,-1.46135
+2008,UN SDG database: Reservoir minimum water area change (%),Percentage,,-1.63397
+2009,UN SDG database: Reservoir minimum water area change (%),Percentage,,-1.58865
+2010,UN SDG database: Reservoir minimum water area change (%),Percentage,,-1.14222
+2011,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.61738
+2012,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.08141
+2013,UN SDG database: Reservoir minimum water area change (%),Percentage,,0.09403
+2014,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.03401
+2015,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.36926
+2016,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.73453
+2017,UN SDG database: Reservoir minimum water area change (%),Percentage,,-0.63341
+2018,UN SDG database: Reservoir minimum water area change (%),Percentage,,0.08157
+2019,UN SDG database: Reservoir minimum water area change (%),Percentage,,0.80337
+2020,UN SDG database: Reservoir minimum water area change (%),Percentage,,1.59761
+2021,UN SDG database: Reservoir minimum water area change (%),Percentage,,2.02888
+2022,UN SDG database: Reservoir minimum water area change (%),Percentage,,1.71004
+2005,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5194539
+2006,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5447507
+2007,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5244930
+2008,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5191455
+2009,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5602304
+2010,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5780120
+2011,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5703801
+2012,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6263057
+2013,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6290913
+2014,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6072890
+2015,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6010448
+2016,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5986986
+2017,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5643093
+2018,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,5808848
+2019,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6138928
+2020,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6529782
+2021,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6864684
+2022,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6776026
+2023,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6934946
+2024,UN SDG database: River flow maximum (m3/s),cubic meters per second (m3/s),,6848049
+2005,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1129911
+2006,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1144581
+2007,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1171513
+2008,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1138799
+2009,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1145508
+2010,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1180019
+2011,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1202215
+2012,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1236514
+2013,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1232999
+2014,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1210286
+2015,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1208885
+2016,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1218575
+2017,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1215425
+2018,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1303184
+2019,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1390689
+2020,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1467964
+2021,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1528289
+2022,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1528398
+2023,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1487943
+2024,UN SDG database: River flow minimum (m3/s),cubic meters per second (m3/s),,1420830
+2017,UN SDG database: Wetlands area (% of total land area),Percentage,,7.4
+2017,UN SDG database: Wetlands area (square kilometres),Square kilometers,,690578.1854

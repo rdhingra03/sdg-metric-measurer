@@ -1,0 +1,1257 @@
+{
+ "1.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "98d1edcafb33ffe598d56d28d5ed78680fb1a6c63a812f02e9aaaf396893b9e5",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5198a237932355f84ae126c0c954d4f8d65b4381d1216186f47cde4c29998153",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ea10cd5062be7449fd164fcd47d376e5588b90856561629b50bc750c9c234e82",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "63f6314d9dfa76c37905b60941d089a0197db2110511bb71a50687e05ce917f4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8310ef8cddf2fdb6ad99b5c249924979a29c3617251f9dabac69d57892366dbe",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "fc36c6fd83cab2b07c8d9174508518f3e348b89feebdc322b84492d595769ec9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f3db60a8d0cf68bbf31d89c977e597b48e1ab55382805cef0c25604eaac57f93",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c399fedbacc95c7d8bf9ad7ff1faabd17dd3b303f726d07fdba24ecfc7a97f5b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.5.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "620a04b2d4459d0c95c8da94cbba8eb20e7689990200076d778d7a83f8810d02",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.5.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.5.4.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "62f3b081fa350913455c5ed9897fe2fa8419030e5759d39073b440904251b1d2",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.5.4&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5021c09e65a4850c06a6f64aba6fa8fae0c95ed34051839955d4758a0438c966",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.a.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "fcab5fd47f0fc73956e5e83b5faa1c017b5a8753316e27463c3992c07a78e744",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.a.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "1.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8ddd354452a0e0b3d690d7d174e515f0ebc664d4691a3b789d74ff01249ccfb8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=1.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "73d6913b5d31d37be1a39d61939064e0cb51e73b5daa03395a53ca3377dc7396",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "40d577665ad0a9a651400def5b5cc673c5b7b7acc53d532d2c6dfc5a0ecec6ae",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "fe40fb863d1617952612a9b78933d863a0bf1523cf554aec4e6e72aec10656f8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8cc81c8357778f0fdede1616e4e2ebcba09b37fd3f45eea104286e43e525dbca",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b41a685d01b3c38f1c0d3001ab1de710adf9e6b46afa56a8b077922a027db531",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "185b3ee035e90d64e32196bedb90bca6419adbf394bae3ea931affcd49e7597b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "63a3cdf6b12cbcf7636b15a96e739bbd1d6442ecc13484fe3ba126b56ecd7917",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "6615d66f1f4990063d3f5a51e00e102ffc747589903f269769cfd3b90f58ee74",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.7.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c0d43e7b9b0e1fcc4dea0fd552e53e7d2a3ac73085051b021f8d13c77b172cad",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.7.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.7.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e669bbe6ebc084e99e0e6fa4c1905c8d7304b26eab8c688ceb5d4219969741bc",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.7.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.7.4.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "7de9999eb10511672f1279e0a7b10d117f7c1eefabb47a66b06a1813ab4066d3",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.7.4&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d730ffa44c71141122597e0956c5481b20f9ab5cfe0cd3a738c86975009eac8b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "17dc57859e9fd4a4a661810db8126af7860b1cd76541ed516b29eac17310de22",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "10.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "20b4a1707e03e998fab3844a3ea20ae4e3a730ed6f170c2b799ecc849f448b94",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=10.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5c023c100f18e24f17c7815e4db967bc15e56a37e65134e0bf2551618dce5a27",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1c4053aafa62c16e86d74324625b5cb426c5a26bcddc62efc5918a967eb79084",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "34ecd192e44c65d69d6cd89f51d17eff90b22f1b45031516664a016a25771a56",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "db205c776ae04548e023e09a28d8e106b5d49b3af58e15e44c6865d915f5c47e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f3dee04b0068cd46bf715d86df8ef932aa42e45882a3ab1b64db854cf5834a44",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f3db60a8d0cf68bbf31d89c977e597b48e1ab55382805cef0c25604eaac57f93",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b9ade8e4bbb36413cf077a3ea6b93ac04df0fa99684f0acae730913cdb13cb44",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.5.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "54ab9931f4ffdeb979054b596bf7f078018fe920644ef83217a981ae979e3fac",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.5.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a62c94e4d8d1b79d9ed519ab393a8c62604e34c8f675977f9f3ae3f964d86004",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.6.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1546769c03f3caf969a5c8f6ff025135435c16b1860f5a103219081859d02711",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.6.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "155adab167f81c1df8dcb30489e23831ad56511e33b44176a1c90a53038232d9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.7.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "3e630db7fa27d9fefcde5ce011e73ef1848220d8d0a03487bfc59aa9011e63b8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.7.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "889cef2ca347947998bd5eac84454cf081ea880a2130050a6742f66054ece7b9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "620a04b2d4459d0c95c8da94cbba8eb20e7689990200076d778d7a83f8810d02",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.b.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "62f3b081fa350913455c5ed9897fe2fa8419030e5759d39073b440904251b1d2",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.b.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "11.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c662c3e4f20ccd0d6e4938f064ad81e5c40f73169b61d4cc3561a9b4d6d4a169",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=11.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "fd3268a605e52c65820859a82f965d00b2d9c11c0509067e0d0a17577e1feeb7",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "558d5e67ec4c839c4699b034b4a45697d47946e20fa094edcc056ed2ab3a2ba4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "36c4eaa4f33ffbc4f9791569ad4c7fcfa27f142836ee5b3f3dc92d00d8fe257b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4af877399a98664d4b8cc9577e537fc837eb7bbe35b22de59e74370745460c10",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1f62a269d4a23b7cae0646344d53041f583b503be642f7e4d8b971adb6f3322b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d141acb975e26fd00c44d91c6585ee2756284717db4a1ab1bb2e7fd0bed8095c",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "98ae089dab433a86c4cb9425ffc2c481ce1e25924e1a60615a6b19e1b6111064",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "413a21bca42e07e03cae3560f01018d4315737b6e244e968c9b03eac3946ccbe",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "84201ca9cd0777dd70e523fa4fdd9c4520aacdaff388d8d4ea692a40d7ba0876",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.8.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b9642f94f1a9f61ded5e7efcd39821463d7ffcc10e5f53b10f0c9a591e8b5f19",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.8.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "7c39a1771d55ef602a23afd3400c7cb7886c0459f0ed5598b508dc0d3eb8664b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e42a7bb0ecf1c647ca939e1269bd9e7006df115c4a79ce8b5a54c74377cedf2c",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "12.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "78b7ef65dd52f8d889d9577de20cf49d3a8c096aa0036bd0f8cf562be5e17a8d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=12.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f3db60a8d0cf68bbf31d89c977e597b48e1ab55382805cef0c25604eaac57f93",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "620a04b2d4459d0c95c8da94cbba8eb20e7689990200076d778d7a83f8810d02",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.1.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "62f3b081fa350913455c5ed9897fe2fa8419030e5759d39073b440904251b1d2",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.1.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a4fdde5f451a81e8410decb6e6cf865e337b74333c1a3492df98dff874c0dbd8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "49760b176eb4e59cdf73a04be9c9f5a9294f9c1fb9ce2bbfba3aa0e8ec4141bd",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b9642f94f1a9f61ded5e7efcd39821463d7ffcc10e5f53b10f0c9a591e8b5f19",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5ea4c96708745f96a7c98ee6b8d987261ccbf7e24e0860298995449a53f4bc41",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "13.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a4fdde5f451a81e8410decb6e6cf865e337b74333c1a3492df98dff874c0dbd8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=13.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "76eebf39aac90e3a6316ba66aaa6379d0e03b8bc6f4daa7ac30eb895bcaab20e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "44dbaba7b62b3c665cde111d09d43c95c6ca0151430d55ea5ea1d4c5c691f449",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4da888293f4a3925fe396683fbc4150a05474b3788a23280fbbdeeaeb41a018a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "70e806f7e70f326566cfa13374e095900b9b90faab0cfa4d9fdd20c530986bbe",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "9b5c815e3b8fc7255ecaee4bdf1b6c9ef55fd74054914baf72cee7f942e9b28b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "6d915e5b839d5f55861c720b2efc50c0c9c84b5dfb56710b6727ec058764935e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "0649bd48dc83d1d063e9f39a82a40b049c97864c3438116dea25b20a113218b7",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ac7ef510ef5e145dc4a5efbb5c9928d4449045f4576f4f2fa1bba7fb3b9f579a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "471379bdf44bb747a7df532d55009743c160aa2069bc299af3757d454dc13e45",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "14.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=14.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "158b45651335d6d55a0c8d56ee04d37424a88997bc0fecaf1ed5f81789d62c76",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bf37f730a608a6523be7250c38e5904a7f989ec176dbc9116952af8cdd5123d5",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "69c76e9e34fd8578c7cf1316d4ff1245a46d850bb458467d94fbda9f724f4edb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a3ceb375425e9c22467adf9017768ffb93f6e781b48296b2d4d8de0a626f87d3",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "314ce1a9bd80eb7dc1aa6efcca450d4d829c2bfc6b7d225afa5bef93bad74aaa",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "99c7305b265bfdfb8c49825c21574693e0028e6993d992e9d09bbc16baa866bf",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4a2e24f9144b838552ec441afea10e0d2cf0350f3bd34f200a30ad9b5cc8b15d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1ce4f490dfc26851323f6bd4b3763b46e85f5bf8b2d2800f16b2351f033b744e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bbd58f093227f8d8b755ac46a7fa387c666fe8b0eac2d7842863bed644212c8e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.8.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "077265bc04e201d2307c2f0803e51b3b7202eb1dd19b2b61d454083ce09f94cb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.8.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.9.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e98e4ab7a7f1a968d535814d6282950f8da561a1e7df8d170ac9a6f5c1d74496",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.9.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a16fa94a0c6cd4f259fa5389e2c59e1752086cd45ce8c0f404adc0bc01c3849f",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a16fa94a0c6cd4f259fa5389e2c59e1752086cd45ce8c0f404adc0bc01c3849f",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "15.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "57f6db550d00a13a0eae927b9133414af16fd7dea983ed90439f5d3ba1ccb768",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=15.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "864ddfa1f5cd32baf03d2700159da737b7d33fdfb557e7e6416441e46da1f2bb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "292fd89c3860351ff1b9c97700978d3955fc947dd17aa072495080a68a4d016f",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.1.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "9d105c471b0fcb0d8bf532f4428f46d35137d0bee903f8c24dfca035d2900de6",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.1.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.1.4.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "cb63e00bc567fa85104a6d8470c2f8c6198b8a400989cb16ad66b300199581ed",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.1.4&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.10.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "9eb9c6d8e2eacc1939eae405e7b031bfb0e4c53027fe415b2d7028c6396a9b30",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.10.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.10.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "977adb16dab3e78d540b27576fe41fdcb6de1ae581d243c97585001843d59810",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.10.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c2e9777560344350848616d1fa134854ce31f67edef48313f55c319b02058130",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "48e3b274c7fbb989cad2a636d38de8a58387b00ec59010512ad64f22a7931c0b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.2.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ee6db34d32407bbe64c5bb157664c6fc9f7a67533246d43a78b95d8a44861da4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.2.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4ca9ed0da7f0cba4dbd431a68838f4a6c0ea768ee414ccbe2ca661b56ee70db3",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "899334dc4546ad1499778fd556a624e577119bc2b2af66588557f4b12bac0e08",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.3.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8f75acbd4925ade0f4620ea1565c38d1d29719e888cd43dedb348bf671fefc18",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.3.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ff5fdaeb7b7f2b2b6c5d76c24ac7fd0fdc13d80786061754d9098b386afa4bed",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "28b25e8f25c43914f37261190192c1fce1049ca49bd68ce05594840823d23055",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c4af22803182a4270efa18f07a688cc882739b13b2189a295b2dde0d0284c302",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.6.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bf8b8e8e663619b308cfb83e202fcac36ac9c6b2afc0eab9774c6a891fcc8230",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.6.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f56eeafae1b9648a1015ecda4175f0ecdbef49e271cabf52223b86d0ee94aea4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.7.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1ac3d64077e17d1e2801dfbe4c716950ded119b1cb2b05d1942a08a9d8d93311",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.7.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.8.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "12032fb21173e23870f47063f14eb2cbbfe02bda0d96a8f1fea0ec36828289de",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.8.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.9.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "315ae06c92b04b002fcc3b5a21e5c425ce747a0ca846af6ba846a723b09a658d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.9.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "2083918e0393fd6e252a07226fbc7e109e7c8168736028d245cf730b8dfa382e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "16.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "fe40fb863d1617952612a9b78933d863a0bf1523cf554aec4e6e72aec10656f8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=16.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1fe8d6c885214d71f747fde5b2a7dbbe4b4c0ceace62dfe90d0bef8dbab7ebdd",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f698045f0b2930e04302b3bcaf8f80ae7105b7e08b77acdebdffa777639217b3",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.10.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "2ced2d8724edeebf510579ddf32cb8c508dcd7f2901e6ecbb1f39af03f16971b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.10.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.11.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ab5c11e2b1aa0ab2a6cec2bd2dcf3dba3cc96fe17f300e5b6ee28e705800e32a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.11.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.12.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ce8d01c990063289ef447300a067448f5568bfce3a9689a4dd233800a890e927",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.12.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.13.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "54de9b0c215a2e062b68d33e6a62b318d00fd42a126e4558580514560319c8b2",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.13.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.14.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "834058213a8e50a85d57708f8b1958aed2e5950e36036ae2bd87379dc0ddc674",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.14.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.15.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "042353cdb85ed538c1580db34a826f16ab447c5a20af1271cecc2d7b4683c286",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.15.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.16.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "028a82ab244ce54910ea65922b2d0e2bcc3c6581163afd1ea642054cb9bd3840",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.16.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.17.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "12c3e507d4d424d6a77e13ff6957d9246f267fcb08c30f8da55631ff037130b6",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.17.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.18.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "da8e08591eb08d478473c69c628ceb11aab25ffde2e0cceaa4e31f4799c53fa9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.18.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.18.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "2c87ea8a28e85bc4da05c2c175dce83a55de36a9c426524d071af2b7676411ec",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.18.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.18.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "3188691a08a9542a742cf991ddf98e6191adca68dc5a847f6a2f5f192171bfeb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.18.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.19.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "9f3f6ed24a4893c72171d3a666f7fad0eddee8cc7689f53274d8796f40ac7677",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.19.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.19.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4579a410773abd1a322b024c1d10cc4faa9793b75273567059146b68f3380dab",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.19.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "571da9914e8adf58919a4ad0099166f43c99b3618544ea804a611049341d2c8f",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "9ef72a2d96b374830798872a4ab93a9465aa624d00395d8e0c26b1a43ab40ba4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "44cda50dadfbb530299e7dfdca209c98c697b270852f72399fbd2072b9e605bf",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e65b6b5e02924d1edad400f09a42461e3e55b0d5b89b9c5485c376a58b50fbc8",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "04316b4705656e1d1c41ef71227a4dc0d959a4e03850ba317ae7a3259286bdb6",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e1933789eb644620bc8038f70898da670a86b68854f679007f51af3dd316bee0",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.8.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "cada9bda19d987d8f8d46938451594f5e41efb2863f2e56c60a2672809861e9d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.8.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "17.9.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ac14bc118ec6c786ae00ed97dfe11073bb1048c6122099ff54955c1c4eb20c81",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=17.9.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d8d37b155ccd3273ee39682a151d96328091225037ef1b7e71c523745af35710",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d0ced3cebdb1ead6227d491fb21ba761d8d21641c294c0709041e9789009c229",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "78d26ebcc30363c4349608244d583fd67eea3da90038e6203d8bb2b875fc4028",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "468c7db1fc9b270bad030c5d3c5bfeddbec7dfd6ed048c8ed463603b9583e446",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.2.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "2ce730681905dd7b903e2afc601a54de61ad7987c84a54d33c124b4cfcce0790",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.2.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.2.4.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f508de206fde28f737bbc17b3b01cc2d4a5381b9ba7ebcfc9ab094ea4f6fe08a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.2.4&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1162b9b66f462594d4f4e1e8549b9d56c36cfc7383f0c3e57adfbdaa107fce57",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1162b9b66f462594d4f4e1e8549b9d56c36cfc7383f0c3e57adfbdaa107fce57",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "6e28b6542a9ea51dce4891dd2e3de53be6ea03057d28d08ce1711d4462fd4101",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "10b406fe1e96e9887ff637ec29473258439f33aeaa02e2e92aae223c87ccb6e0",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5a00daf41b5d6deb3930ad85ee525a429b630a86729c7066ba765489f972eac4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4541129725430552704e19f2d6c99e6b1bc4d74857c5c119ed3c401cce1b6dbd",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.a.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "806e1624d6664afdfd5b1ad78885cba8dd2c762008c6e57602ee5022b5915a35",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.a.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "fa8ce566e86c7e93d9f829dde71e73f95a9bc338a170132586a38d8208bb62f1",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "2.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f0ea94da20cecc6983496c9cdfed0c91e2088af9714264b6acfdf857bff14c62",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=2.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a5d0f852d2d666253cdf71615a691fb8eac8a2e0e3d17e93a613632ca1331131",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "3543a50e971c6343ee34f74999945a4ca9eb11013e26aee5ea2e390ec4ec2597",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c047e12ba29ff8ca0b1812e057ab7cb697c99d8fa650fed6ddf415acffa5ff32",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "91c9b7fa757efe4c6ff8899329986b76ae3e57e8c1cd01c5940f5f8cac1a00ec",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e848d13be162b0e78139b5bbf9804f921955ebf579478256c920f5cd2162ee35",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d9cadc2bc69b07f9c61519afb091e9a52dbd0c2603b0ddbdd4c16e5fea12b1cc",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.3.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "cb9fec8d4877b6ba711237627ce5026e62fdb3186f28b937a758a23e035a5269",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.3.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.3.4.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "582c3790ccc76a55c507e17d036edfae20bf202cb2568ace88ba9a2250a94d44",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.3.4&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.3.5.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b3167faee3e7a5c6cd67976f2e1ece80194ca6b698346d1c3dbba88e94338763",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.3.5&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8734d35a6bd4fe8b53106ecc5a03c3986189fbd85764423ee930f2752eb79990",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "23371b28559502809ccb635e588e3bb792fbc17297c4959bddec984ced06f0bb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5df069686b4b6fd8c5c9b30ef9682342c42d9140c4059713d70875aa01c2bc40",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8c4c553626424ed349a58bce93128815ea193a3763c250c262d4807cf0547eac",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ab368dcf30a0b3fe773970ab165533e7501832f822cdda6ae828015be010a5f3",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ae275dbcedf3f1055718d1d0c810b239c258184e6b9e8ffd2f5fd7401c4f21c7",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.7.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1cd550b99cea8169fb402740d87841d9a4fb99ea977afc43c60cbdae7d9361b6",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.7.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.8.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e5a4354892ebeaa8873a323530acd61e1457afd8d2a7b17313225d750bce11fa",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.8.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.8.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "60f35684d686b736a718a71abcc2cbc633ea96b6eb3013f12c7a77e5ab86e455",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.8.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.9.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "811e4f935ef0550bfa3a685cd80ca6a96837dcf374c5115e08140cff78055ecf",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.9.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.9.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "3443e7020dacb023d7a685b753d04669111b26cdde471348958078964cffe901",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.9.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.9.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "358a5ee2945a386d545ac74a455c4d2971bc56507394fc94efc2ab557455588a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.9.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ece000def7f2b2b66462e26291cb6756230e16286145e3e72d74fdf232feceda",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bf4ba0030b27d16abbc50f4a2d2442754fd2950864380c4670f77f75dbba2312",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.b.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "26ce89d17fb9874ce5fe3bb71cc25b1dfd86289b35c3c7a709c3e6834bc48b35",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.b.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.b.3.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.b.3&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a140f3fb95fa1a5d06ae6b7c2a4dcadb9b59b9f485cf6afcf9db826e3cb01aac",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.d.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ba9ba62b1486a60e6fa62baa4ad01fb8380f2a1929238c64c5fe97e98c8f76a6",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.d.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "3.d.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=3.d.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e9342e0c890ad6f2fac73823145bbca1643c7be1ebf1a9d9038a4c206773d07e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "14fc823456e6d19ac22ab21e49d8c11b73aacb8d03ab67795a6f2acf833db058",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bc95af32fc06b914e154a4dfb752d2856a730b7906515199f2ff91c5596317bb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "c2e7f7270f69192bc0c74f32e45721ee707140e6cada94ec4f059d36ac994e56",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "0fe09d2e0d11995712fbe47adc2a9ef17042a161e216a09a6b026eb0193c39e0",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "26195996e2c42f902e1a7541113a5b848c81a2f3a7973170dd255babb9d06aa7",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8a1b9414fca6c00ca8dd72345681dc855989d1ce05c2ce04f39d081c653e9437",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a9676c5a435f1cf517cab66abe83a0545a7a7cd6544dfaddeb1ba3d527b6324b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b9642f94f1a9f61ded5e7efcd39821463d7ffcc10e5f53b10f0c9a591e8b5f19",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "0c64a5d828430620dad2cc6bd90cbdeda20ec972a2e883e3667a476dd1f37ba6",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "26ce89d17fb9874ce5fe3bb71cc25b1dfd86289b35c3c7a709c3e6834bc48b35",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "4.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "0bab1dda2da9f038a5473c68a6ea9944774f5eda43a7f384a59dca5c158cd074",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=4.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "51ce2c2b5ea54f88b959aea5eab9460295b6d44231ad2923d6e469fc976870f9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "10e6901586fda8d05de97c8b832f2187b14f7c75a4bb3e0ca8a173c3a620b2a4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1fae000dbda8662f08a298c727a66b8e2c7e01421552cea49b7604e0e875e451",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ed0b7e044201916c9dfa28684347a18a1cb779bfd4384a8fa0a1b2bd132d13e2",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "cb94f648e334db2df6125bef4dff017f0199362ca51f697ab43a8a774fe4c7ef",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "4676e9f19dc1278cebc5fa2a5ee81b18fba52bde4ed17a22a8beba7e79f32b8c",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "20858b90300eaab0db463b7e3431fb476818948960d9c89f71be521628112d4d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "01d4daf57d1412bbeef298622c756c24acc6ccb43f43070d9f6c8b29bad7df4d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "0ad59ae52a653c907d3466d2ece27c1510e88b25a23888bbb40db283c8486d24",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.6.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "77f40b82c4157c3213f0099851d98c5ea37bd74289279876b17bdf5a2f8d006b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.6.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "09b6bcd54b6d0aec221480383de48a60ea9505d03dcce11cb4a1c5f424183f02",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.a.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e95c7cf7ab66cd013201fcab36d42b859cb05d1ebec9560af88fdf55efe2bb39",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.a.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ee94ecd4c9443b68080bd10d1c526bf76bc4eb62b03c27b000724c23c169621d",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "5.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "685b328b5317cc462e22ca50163ed95ba8c6f3ac72261a502e50c47c24e5f4f0",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=5.c.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "245e22e3ea95a9ca02ffd1d74d30592dbfbd18ba3d7049ced7ca8031720ecefa",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "ba5591aaf4c8425688437312b9dfd8d0c211d2ba2e62f3f2705b1eef51f81c58",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "22dbae6dd6fa679a155f5eba489d1b1e5e062793a0e90cc917e9c5d7ef054d16",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5a5e2a111799bd16e29c7297cc19ba301c8b65123ee568b911735578f03c40e1",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8325fb56452f91eca3d0e9a00ab98d142120139da328d39b57e1cdb7da9f5eea",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "20c2a2532854d08a03e3bf5a5550f25ff0f9cb571b391cb9fd4d419f6b25d9f7",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "9f0884c371b6a38209221d0bcdc1048c4c1fbd631db1ffc95b58a464f2bf7ad0",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e6e6efa8becb23d663259e14eba81d7aa726384335b8e7b8091b9a37beea94e7",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b0a7f9bb0728fd6c7d4c5acd3aeddc4a01b184129e840ce57deffea7ce0b3002",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "26ce89d17fb9874ce5fe3bb71cc25b1dfd86289b35c3c7a709c3e6834bc48b35",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "6.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "b4ddbbfab78a7dbc67ee853c6b4230933ab2a2cf728f399174a12a24f99dac41",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=6.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "7.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "99226d3087ba91e17cb453231da900b095026180084368dcc79bbc5c1cb84036",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=7.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "7.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "2a08e684e1317f75e7ac995aec2a7f23e8d01fc9c5ef5c49e47adb7b2d7783ae",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=7.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "7.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1da4bb6475a12e4a97ce1c3c5e4aab52db3d5670c936cc922c9a94058dc0f42e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=7.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "7.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "24f4ef02b6c2a3364439f599c1f8e18948a2ddd54b0f811cc89e35af842d8174",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=7.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "7.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "e176fbf3f29f4670d43e429223bb86c361d903330c39e7b3887d9e8dcce5d728",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=7.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "7.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "35e4ced38d5067bd93381c335a22220d0e40e8daefbaa8f7b12380a3ab4518bb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=7.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a9b3195c42c30bb271f5fe93bd8219aeea6e717a7bf185c7639db81cafef6209",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.10.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d8d152e17fe8574a60c1d4593d9d5d2c373c82ca47e2ce962afdd29a31598adc",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.10.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.10.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "dc709942c83436d90649e3c015838739734f8117d2a855211ea5ee9253098b25",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.10.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "cc6a18f1b7f88027a9673811b53736856a557c5c5a7d13ce1af2a61e734d92fe",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "adb0c409fc9ba8ed862da2896d26b2298130b5632f8c65923c9b36981a464f0c",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "558d5e67ec4c839c4699b034b4a45697d47946e20fa094edcc056ed2ab3a2ba4",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.4.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1aed4f68c1f4c365605fd19949b38d6cccd1264504089b3755ba471ba0af39c9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.4.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "cae97cab4d80d8973438c2438f8db4f29621d9da8f8689520be781a937f1d1a9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f571895a07f7406766fe0f6d658c95e010b3a5906b52fbf9184b523f3ec38d83",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.6.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d995e44fbfe51db2bb284bd7fbcebb8c722392025c506caaa83e52471d2d1401",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.6.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.7.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "a3f48b63f2c8e5391dac1dfdeb26e54e0f0a4c575f88579e99ab4b7e96bac0d0",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.7.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.8.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "65c148cc13fa64f4d5dfa9768f8a47e024fa581b5e4653fac5c7d69bba66e693",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.8.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.8.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "5ef16866bf487ebdc649d704277ce116768304599eda7a29da1f3bcb6ba1cc9a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.8.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.9.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "f42df0ede8b761c270025d61b7d9b8d8d68479a313554762aff77dbdd87f11bb",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.9.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.9.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "2171efc1857ee20868a9e7c4e3bde8efa36d50eced28fed2b9fbbca72d42c75b",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.9.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "861557ab5399e75f7c88e1b930ff237ed12fed87f36926202e3cfcb99f57fb82",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "8.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bb82d20de38e003f02b26acfb7061df38a511b13c721a3709b72450ac4210a4a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=8.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.1.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "371339f9ea4d2b99acf5864d3ba03a58071678b6111a14ec64eb232ea6e2dbc9",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.1.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.1.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "087a08be503370f96b72c317f9c801e404977c4231107df61dda4652cd442541",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.1.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.2.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "d43c56d1fd43a927951a58ca6113a1f367b661dc1aaee1bdc3a00cc38e89be4e",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.2.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.2.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "1cc8b25203b13a445a2926da5bb09ab462965e6be7e152b4c8ff7f80202d63cd",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.2.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.3.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "89fdba34a9be014c4492366c35204d1aa3f4e9a5fddcf50a45307eb8aea36778",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.3.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.3.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "3ca8af591746b6462b67b442d90bb6327ccda237708f9731306f731eb88b6748",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.3.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.4.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "62e7b4eb4621ec5636f9ca82acbc919a799d71ef68cc0957064a78cc56c89880",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.4.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.5.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "bff0a3d42d84f9fe5f33bdb43f47e760a6540a2669e98458c1f4be4dbafb0d17",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.5.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.5.2.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "0dcc2994aed9c7cfc594dd1672c5938f2ce391e5d313ff42f7dbea30bc664b1f",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.5.2&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.a.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "26ce89d17fb9874ce5fe3bb71cc25b1dfd86289b35c3c7a709c3e6834bc48b35",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.a.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.b.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "951da3dfd4d086f705c10a94f11d04540a5ddd326760893130bb469428937842",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.b.1&areaCode=840&pageSize=1000&page=1"
+ },
+ "9.c.1.json.gz": {
+  "retrieved": "2026-12-30",
+  "sha256": "8e5d8e2f5f36f6777f0ea53bd11ae556518f0e72410f46900b7f35cc3bb62c0a",
+  "url": "https://unstats.un.org/SDGAPI/v1/sdg/Indicator/Data?indicator=9.c.1&areaCode=840&pageSize=1000&page=1"
+ }
+}

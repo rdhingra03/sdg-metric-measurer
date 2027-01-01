@@ -1,0 +1,18 @@
+{
+ "indicator_number": "2.2.4",
+ "indicator_name": "Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",
+ "reporting_status": "complete",
+ "sdg_goal": "2",
+ "target_id": "2.2",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "CDC BRFSS, women eating fruit less than once a day (not the UN dietary diversity measure)",
+ "source_url_1": "https://data.cdc.gov/d/hn4x-zwk7",
+ "source_url_text_1": "https://data.cdc.gov/d/hn4x-zwk7",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "CDC BRFSS, women eating vegetables less than once a day (not the UN dietary diversity measure)",
+ "source_url_2": "https://data.cdc.gov/d/hn4x-zwk7",
+ "source_url_text_2": "https://data.cdc.gov/d/hn4x-zwk7",
+ "source_title_2": "Alternative source"
+}

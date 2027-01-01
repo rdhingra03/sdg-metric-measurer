@@ -1,0 +1,318 @@
+Year,Series,Units,Age,Education,Income,Sex,Value
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,25 to 34,formal,,,27
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,25 to 34,informal,,,60
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,35 to 44,formal,,,15
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,35 to 44,informal,,,57
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,45 to 54,formal,,,8
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,45 to 54,informal,,,54
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,55 to 64,formal,,,6
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,55 to 64,informal,,,49
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,less than 25,formal,,,73
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,less than 25,informal,,,64
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,formal,,,26
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,formal,high quartile,,12
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,formal,low quartile,,48
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,formal,mid quartile,,21
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,formal,,female,26
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,formal,,male,24
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,informal,,,58
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,informal,high quartile,,80
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,informal,low quartile,,54
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,informal,mid quartile,,62
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,informal,,female,55
+2012,"Former sdg.data.gov: Percentage of 16- to 65-year-olds enrolling in formal or nonformal programs during the past year, by sex, age group, and high/low income quartile",,,informal,,male,57
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,48.83972
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,49.99085
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,50.88063
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,52.04324
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,52.70327
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,52.68135
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,53.0772
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,54.15686
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,54.77389
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,55.71306
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,56.69753
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,57.22196
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,57.49028
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,55.39348
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,55.29216
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,55.6015
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,55.79573
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,56.25546
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,56.15388
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,56.13899
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,55.5954
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,54.60774
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,54.95461
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,54.01466
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Both sexes,54.6243
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,49.62561
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,50.60993
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,51.81783
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,53.41839
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,54.32218
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,53.81035
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,54.63624
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,55.72004
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,56.56268
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.23226
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,58.27841
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,58.92342
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,59.05783
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,56.98907
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,56.71953
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,56.98333
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.42068
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.89689
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,58.07291
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.87495
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.61637
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.01346
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,57.52353
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,56.33762
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Female,56.98677
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,48.06098
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,49.37644
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,49.95415
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,50.682
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,51.11062
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,51.57197
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,51.54808
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,52.62741
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,53.01672
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,54.21679
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,55.14215
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,55.57769
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,55.94745
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,53.82343
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,53.8881
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,54.24054
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,54.19672
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,54.63867
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,54.26102
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,54.42155
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,53.59127
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,52.21933
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,52.40931
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,51.73178
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 24 years old,,,Male,52.30154
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,10.02619
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,10.32105
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,10.5426
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,10.83147
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,11.01526
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,10.94662
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,10.97546
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,11.16776
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,11.28257
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,11.49314
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,11.87406
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.06864
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.16658
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.98861
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.76742
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.65301
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.5431
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.50056
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.40862
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,13.20927
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.97286
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.77408
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.74327
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.82681
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Both sexes,12.8777
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,10.07449
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,10.34559
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,10.60615
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,10.97309
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,11.2367
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,11.07413
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,11.15232
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,11.40258
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,11.52964
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,11.73126
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,12.10953
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,12.21312
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,12.32754
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,14.54652
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,14.28948
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,14.14333
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,14.00649
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.99572
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.94008
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.74531
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.56602
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.49264
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.52813
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.62843
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Female,13.66112
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,9.97611
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.29563
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.47691
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.68518
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.78741
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.81559
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.79409
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,10.92724
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,11.02937
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,11.24928
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,11.63306
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,11.92096
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,11.99982
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,13.41082
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,13.22743
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,13.14548
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,13.0641
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.98931
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.86083
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.65717
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.36219
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.03518
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,11.94539
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.02112
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,15 to 64 years old,,,Male,12.0837
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.012
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.06525
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.10653
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.23898
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.25818
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.24752
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.24305
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.22755
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.28019
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.39776
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.64711
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.75841
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,1.71418
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,5.19892
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,5.08706
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,5.01049
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.92935
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.95296
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.72875
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.56886
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.60558
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.31374
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.2531
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Both sexes,4.30415
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.17036
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.22454
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.25221
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.37406
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.46624
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.44506
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.40196
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.4875
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.48304
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.64081
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.883
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.95666
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,1.9288
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,6.02478
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.88148
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.6934
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.65825
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.61595
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.43753
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.26066
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.3638
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.04425
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.0499
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Female,5.11103
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,0.84735
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,0.90001
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,0.95551
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.09922
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.04374
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.04429
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.08001
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,0.96118
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.07246
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.14935
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.40619
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.55538
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,1.49111
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,4.34316
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,4.26341
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,4.30393
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,4.17698
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,4.27081
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,4.00092
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,3.85916
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,3.82909
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,3.5726
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,3.4555
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,25 to 54 years old,,,Male,3.48698
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.09174
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.11777
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.15293
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.12906
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.15272
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.13339
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.14068
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.14088
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.13262
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.14025
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.18106
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.19693
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.2008
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.18738
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.16809
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.17348
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.20419
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.2176
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.20831
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.19528
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.20918
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.14931
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.15935
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.18358
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Both sexes,0.162
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.10644
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.12187
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.18251
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.14623
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.17688
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.19059
+2006,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.17061
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.19419
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.14105
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.17112
+2010,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.19768
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.23141
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.25779
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.2282
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.20085
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.18461
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.20032
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.18555
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.23843
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.18809
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.20611
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.15598
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.17424
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.18266
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Female,0.19517
+2000,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.0757
+2001,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.11331
+2002,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.12088
+2003,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.11044
+2004,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.12659
+2005,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.07161
+2007,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.08342
+2008,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.12353
+2009,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.10703
+2011,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.15981
+2012,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.13922
+2013,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.14325
+2014,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.13272
+2015,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.16145
+2016,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.20837
+2017,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.25217
+2018,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.17582
+2019,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.20302
+2020,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.21248
+2021,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.14214
+2022,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.14377
+2023,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.18453
+2024,"UN SDG database: Participation rate in formal and non-formal education and training, by sex (%)",Percentage,55 to 64 years old,,,Male,0.12733

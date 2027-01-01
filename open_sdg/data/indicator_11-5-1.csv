@@ -1,0 +1,73 @@
+Year,Series,Units,Value
+2011,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2012,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2013,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2014,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2015,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2016,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2017,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2018,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2019,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2020,Former sdg.data.gov: Has the US established national and local disaster risk reduction strategies?,,1
+2015,"Alternative source: World Health Organization, deaths from natural disasters","per 100,000 population",0.21503
+2016,"Alternative source: World Health Organization, deaths from natural disasters","per 100,000 population",0.20415
+2017,"Alternative source: World Health Organization, deaths from natural disasters","per 100,000 population",1.1665
+2018,"Alternative source: World Health Organization, deaths from natural disasters","per 100,000 population",0.23243
+2019,"Alternative source: World Health Organization, deaths from natural disasters","per 100,000 population",0.1705
+2020,"Alternative source: World Health Organization, deaths from natural disasters","per 100,000 population",102.97908
+2015,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,698
+2016,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,668
+2017,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,3847
+2018,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,772
+2019,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,570
+2020,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,345950
+2021,UN SDG database: Number of deaths and missing persons attributed to disasters (number),Number,470644
+2015,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",0.214027381
+2016,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",0.202928842
+2017,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",1.158021083
+2018,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",0.230408903
+2019,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",0.168743861
+2020,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",101.919018
+2021,"UN SDG database: Number of deaths and missing persons attributed to disasters per 100,000 population (number)","Per 100,000 population",138.3590094
+2015,UN SDG database: Number of deaths due to disaster (number),Number,698
+2016,UN SDG database: Number of deaths due to disaster (number),Number,668
+2017,UN SDG database: Number of deaths due to disaster (number),Number,3847
+2018,UN SDG database: Number of deaths due to disaster (number),Number,772
+2019,UN SDG database: Number of deaths due to disaster (number),Number,570
+2020,UN SDG database: Number of deaths due to disaster (number),Number,345950
+2021,UN SDG database: Number of deaths due to disaster (number),Number,470644
+2015,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",79.56421891
+2016,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",175.4897034
+2017,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",632.4200871
+2018,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",158.9111104
+2019,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",40.66371792
+2020,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",5839.465088
+2021,"UN SDG database: Number of directly affected persons attributed to disasters per 100,000 population (number)","Per 100,000 population",10428.95453
+2015,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,2143
+2016,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,1276
+2017,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,1205
+2018,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,1378
+2019,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,1235
+2020,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,19514653
+2021,UN SDG database: Number of injured or ill people attributed to disasters (number),Number,34579675
+2015,UN SDG database: Number of people affected by disaster (number),Number,259480
+2016,UN SDG database: Number of people affected by disaster (number),Number,577676
+2017,UN SDG database: Number of people affected by disaster (number),Number,2100929
+2018,UN SDG database: Number of people affected by disaster (number),Number,532442
+2019,UN SDG database: Number of people affected by disaster (number),Number,137358
+2020,UN SDG database: Number of people affected by disaster (number),Number,19821256
+2021,UN SDG database: Number of people affected by disaster (number),Number,35475282
+2015,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,254494
+2016,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,575289
+2017,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,2086978
+2018,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,520740
+2019,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,135346
+2020,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,298991
+2021,UN SDG database: Number of people whose damaged dwellings were attributed to disasters (number),Number,886890
+2015,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,2843
+2016,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,1111
+2017,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,12746
+2018,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,10324
+2019,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,777
+2020,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,7612
+2021,UN SDG database: Number of people whose destroyed dwellings were attributed to disasters (number),Number,8717

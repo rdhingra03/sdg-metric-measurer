@@ -16,7 +16,7 @@ donor adaptations and should be retained only as historical context.
 
 SDG 8.a.1 measures Aid-for-Trade commitments and gross disbursements. The
 pipeline retrieves OECD Creditor Reporting System dataflow
-`OECD.DCD.FSD,DSD_CRS@DF_CRS`, version `1.6`, with:
+`OECD.DCD.FSD,DSD_CRS@DF_CRS`, version `1.8`, with:
 
 | Selection | OECD code |
 |---|---|

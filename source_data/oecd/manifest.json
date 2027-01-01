@@ -1,0 +1,17 @@
+{
+ "dac5_usa.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "9047426e18097780cc0ffc557177996bcdd9e82499654f92fbb98d4de51c69a0",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC1@DF_DAC5,/USA......?startPeriod=2000&format=csvfile"
+ },
+ "material_resources_usa.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "b1d394fb8e8d3c5d7f904574edd9988f7d433fdc604e73906a8dcb0c65a468dc",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EPI,DSD_MATERIAL_RESOURCES@DF_MATERIAL_RESOURCES,/USA.......?startPeriod=2000&format=csvfile"
+ },
+ "msti_usa.csv": {
+  "retrieved": "2026-12-31",
+  "sha256": "f2a0f0eadce22ce4d1433e121a2a89fc9218b7ce8eaa54963c04c8bcec3d5abc",
+  "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,/USA.A.G+T_RS......?startPeriod=2000&format=csvfile"
+ }
+}

@@ -2,46 +2,37 @@
 
 from __future__ import annotations
 
-import io
 import http.client
-import tarfile
 import tempfile
 import unittest
 import urllib.error
 import urllib.request
-import zipfile
 from pathlib import Path
 from unittest import mock
 
 from pipeline_test_utils import SRC_ROOT  # Also makes the src package importable.
-from sdg_pipeline.archive import read_nested_zip_member
+from sdg_pipeline.archive import BaselineReadError, read_baseline_csv
 from sdg_pipeline.errors import RetrievalError
 from sdg_pipeline.http import request_bytes
 
 
-class NestedArchiveTests(unittest.TestCase):
-    """Protect read-only access to a ZIP held inside a TAR."""
+class BaselineReaderTests(unittest.TestCase):
+    """Protect reading of the public baseline CSV files."""
 
-    def test_reads_requested_member_without_extracting_files(self) -> None:
-        inner_bytes = io.BytesIO()
-        with zipfile.ZipFile(inner_bytes, mode="w") as inner_archive:
-            inner_archive.writestr("fixture/data.csv", "Year,Value\n2022,1\n")
-
-        with tempfile.TemporaryDirectory() as temporary_directory:
-            temporary_path = Path(temporary_directory)
-            tar_path = temporary_path / "fixture.tar"
-            payload = inner_bytes.getvalue()
-            member = tarfile.TarInfo("SDGs/sdg-master.zip")
-            member.size = len(payload)
-            with tarfile.open(tar_path, mode="w") as outer_archive:
-                outer_archive.addfile(member, io.BytesIO(payload))
-
-            result = read_nested_zip_member(
-                tar_path, "SDGs/sdg-master.zip", "fixture/data.csv"
+    def test_reads_csv_and_strips_byte_order_mark(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            (Path(directory) / "data.csv").write_bytes(
+                b"\xef\xbb\xbfYear,Value\n2022,1\n"
             )
 
-            self.assertEqual(result, b"Year,Value\n2022,1\n")
-            self.assertEqual(list(temporary_path.iterdir()), [tar_path])
+            result = read_baseline_csv(Path(directory), "data.csv")
+
+        self.assertEqual(result, "Year,Value\n2022,1\n")
+
+    def test_missing_file_raises(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaises(BaselineReadError):
+                read_baseline_csv(Path(directory), "missing.csv")
 
 
 class HttpHelperTests(unittest.TestCase):

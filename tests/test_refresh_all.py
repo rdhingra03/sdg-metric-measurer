@@ -143,5 +143,25 @@ class PipelineFailureTests(unittest.TestCase):
             self.assertEqual("2026-08-31T12:00:00Z", persisted["overall_refresh_timestamp"])
 
 
+class StatusCheckTests(unittest.TestCase):
+    def check(self, status):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "refresh-status.json"
+            if status is not None:
+                path.write_text(json.dumps(status), encoding="utf-8")
+            return refresh.check_status(path)
+
+    def test_full_success_passes(self):
+        self.assertEqual(0, self.check({"overall_status": "success"}))
+
+    def test_partial_failure_or_missing_status_fails(self):
+        failed = {
+            "overall_status": "partial_failure",
+            "pipelines": [{"name": "source", "status": "failure", "error": "503"}],
+        }
+        self.assertEqual(1, self.check(failed))
+        self.assertEqual(1, self.check(None))
+
+
 if __name__ == "__main__":
     unittest.main()

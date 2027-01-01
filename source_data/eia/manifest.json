@@ -1,0 +1,7 @@
+{
+ "total_energy_annual.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "4e254f45bfa42a174611ed580bc094d3cd56015a9563c4c3396c5c8e2cf67ea5",
+  "url": "https://api.eia.gov/v2/total-energy/data/?frequency=annual&data%5B0%5D=value&length=5000&facets%5Bmsn%5D%5B%5D=REGBPUS&facets%5Bmsn%5D%5B%5D=RETCBUS&facets%5Bmsn%5D%5B%5D=TETCBUS&facets%5Bmsn%5D%5B%5D=TETCEUS"
+ }
+}

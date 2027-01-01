@@ -14,7 +14,7 @@ from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from typing import Dict, Mapping, Sequence
 
-from ..archive import ArchiveReadError, read_nested_zip_member
+from ..archive import BaselineReadError, read_baseline_csv
 from ..output import current_retrieval_date
 from ..standardized import (
     ARCHIVE_MATCHED,
@@ -42,8 +42,7 @@ REQUIRED_PERIOD = "M13"
 FIRST_SOURCE_YEAR = 1985
 ONE_DECIMAL = Decimal("0.1")
 
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
-CANONICAL_DATA_PATH = "sdg-master/data/indicator_8-6-1.csv"
+CANONICAL_DATA_PATH = "indicator_8-6-1.csv"
 
 LEGACY_US_INTERPRETATION = (
     "Percentage of people ages 16-24 who are not enrolled in school and are "
@@ -171,14 +170,12 @@ def parse_archived_values(csv_text: str) -> Dict[int, Decimal]:
     return archived
 
 
-def read_archived_values(archive_path: Path) -> Dict[int, Decimal]:
+def read_archived_values(baseline_dir: Path) -> Dict[int, Decimal]:
     """Read and parse this indicator's canonical CSV from the legacy archive."""
 
     try:
-        csv_text = read_nested_zip_member(
-            archive_path, CANONICAL_ZIP_MEMBER, CANONICAL_DATA_PATH
-        ).decode("utf-8-sig")
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+        csv_text = read_baseline_csv(baseline_dir, CANONICAL_DATA_PATH)
+    except BaselineReadError as error:
         raise RuntimeError(
             "Could not read the archived canonical SDG 8.6.1 CSV"
         ) from error

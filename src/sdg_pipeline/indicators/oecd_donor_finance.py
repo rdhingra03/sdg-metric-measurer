@@ -14,15 +14,14 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Mapping, Sequence
 
-from ..archive import ArchiveReadError, read_nested_zip_member
+from ..archive import BaselineReadError, read_baseline_csv
 from ..sources.oecd import OecdResult, SdmxObservation
 from ..standardized import CURRENT_METHODOLOGY_VERIFIED, StandardizedObservation
 
 
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
-ARCHIVE_8_A_1 = "sdg-master/data/indicator_8-a-1.csv"
-ARCHIVE_10_B_1 = "sdg-master/data/indicator_10-b-1.csv"
-ARCHIVE_17_2_1 = "sdg-master/data/indicator_17-2-1.csv"
+ARCHIVE_8_A_1 = "indicator_8-a-1.csv"
+ARCHIVE_10_B_1 = "indicator_10-b-1.csv"
+ARCHIVE_17_2_1 = "indicator_17-2-1.csv"
 
 GEOGRAPHY = "United States"
 
@@ -490,32 +489,30 @@ def parse_placeholder_archive(csv_text: str, indicator_id: str) -> PlaceholderAr
     return PlaceholderArchive(year, value)
 
 
-def _read_archive_text(archive_path: Path, member_path: str) -> str:
+def _read_archive_text(baseline_dir: Path, member_path: str) -> str:
     """Read one canonical archive CSV without extracting it."""
 
     try:
-        return read_nested_zip_member(
-            archive_path, CANONICAL_ZIP_MEMBER, member_path
-        ).decode("utf-8-sig")
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+        return read_baseline_csv(baseline_dir, member_path)
+    except BaselineReadError as error:
         raise RuntimeError(f"Could not read archived canonical file {member_path}") from error
 
 
-def read_aid_for_trade_archive(archive_path: Path) -> dict[tuple[int, str], Decimal]:
+def read_aid_for_trade_archive(baseline_dir: Path) -> dict[tuple[int, str], Decimal]:
     """Read the canonical archived 8.a.1 CSV in memory."""
 
-    return parse_aid_for_trade_archive(_read_archive_text(archive_path, ARCHIVE_8_A_1))
+    return parse_aid_for_trade_archive(_read_archive_text(baseline_dir, ARCHIVE_8_A_1))
 
 
 def read_placeholder_archives(
-    archive_path: Path,
+    baseline_dir: Path,
 ) -> tuple[PlaceholderArchive, PlaceholderArchive]:
     """Read and explicitly classify the 10.b.1 and 17.2.1 placeholders."""
 
     placeholder_10 = parse_placeholder_archive(
-        _read_archive_text(archive_path, ARCHIVE_10_B_1), RESOURCE_FLOWS_INDICATOR_ID
+        _read_archive_text(baseline_dir, ARCHIVE_10_B_1), RESOURCE_FLOWS_INDICATOR_ID
     )
     placeholder_17 = parse_placeholder_archive(
-        _read_archive_text(archive_path, ARCHIVE_17_2_1), ODA_GNI_INDICATOR_ID
+        _read_archive_text(baseline_dir, ARCHIVE_17_2_1), ODA_GNI_INDICATOR_ID
     )
     return placeholder_10, placeholder_17

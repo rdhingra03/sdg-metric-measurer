@@ -1,0 +1,97 @@
+{
+ "BM.TRF.PWKR.CD.DT.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "880c249f9109bd91ced8e297e804e1df5152baa1a740c3c22221ca88c37bd7df",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/BM.TRF.PWKR.CD.DT?format=json&per_page=200"
+ },
+ "EN.POP.SLUM.UR.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "fdd5e1a0fc10b41eb6e9e9eb6dafcaa0960ea217724476f8f63edcd41a215128",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/EN.POP.SLUM.UR.ZS?format=json&per_page=200"
+ },
+ "ER.GDP.FWTL.M3.KD.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "072a1a8552144d18944ad70ab30e61c1ba558cba26e2b4bb8b39032bc8226be5",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/ER.GDP.FWTL.M3.KD?format=json&per_page=200"
+ },
+ "ER.H2O.FWST.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "b2d9d8d049b5637632efb67d6af4d7796a80741ec088afdf65fd5d761c3ef45b",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/ER.H2O.FWST.ZS?format=json&per_page=200"
+ },
+ "ER.PTD.TOTL.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "bec6b0a79d2f5ec7159f26be2890bce543d38a8207957344eadd3577d384902b",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/ER.PTD.TOTL.ZS?format=json&per_page=200"
+ },
+ "GC.REV.XGRT.GD.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "b5c38edbabc5811c8e1740a54612fcc33d7a2d09f08b585ec60477892442e756",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/GC.REV.XGRT.GD.ZS?format=json&per_page=200"
+ },
+ "GC.TAX.TOTL.GD.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "029a0bdb1ad2ea017eed0a2ea66f74d98f43ced10733cf2bd8180bfcf65877e9",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/GC.TAX.TOTL.GD.ZS?format=json&per_page=200"
+ },
+ "IC.FRM.BRIB.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "a610fdc824506e8bd3f2dca4010a013bcfecdb3baeef9afdeed8c1b8add7cd62",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/IC.FRM.BRIB.ZS?format=json&per_page=200"
+ },
+ "IS.AIR.PSGR.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "233d0cc47329792469ad251b6b2c3bc33bf5f5bd45cd1888a95de8b99e47ebe0",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/IS.AIR.PSGR?format=json&per_page=200"
+ },
+ "SH.ANM.ALLW.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "5c7f6e59d53fe566499421891619c098c4ba9fe2da8c087e0aa8e2a66c36c254",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.ANM.ALLW.ZS?format=json&per_page=200"
+ },
+ "SH.MED.PHYS.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "6f5b34152f28f3dd91c3a0d9917f4482f136e3130ec768ffe8f80c7c881daadc",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.MED.PHYS.ZS?format=json&per_page=200"
+ },
+ "SH.PRV.SMOK.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "70e4026cfb3d21a84a4a42105c522b5ffe11862c98e41304ef8782baab7afb5d",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.PRV.SMOK?format=json&per_page=200"
+ },
+ "SH.STA.SMSS.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "cbeea227d27a211f060d93a65faa70f349a7e22552e0faf90693042d283ca1ed",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.SMSS.ZS?format=json&per_page=200"
+ },
+ "SH.STA.WAST.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "e7d8ca87435cec793129f33d9a8ef22a181f0bbc1cc926caebdcda76eef95cc2",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SH.STA.WAST.ZS?format=json&per_page=200"
+ },
+ "SI.POV.DDAY.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "723cb02c88d964c18b82e55b6f8c68049ce2c8b5a6cda63cb01b1269f4baca4c",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SI.POV.DDAY?format=json&per_page=200"
+ },
+ "SI.RMT.COST.OB.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "2830caf88080fe628728edfe83b8c6580805e0abc5b3f52e98de8f148eae723c",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SI.RMT.COST.OB.ZS?format=json&per_page=200"
+ },
+ "SN.ITK.DEFC.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "a29e7183d0f4288066511e1b6621f35138ccf7c4b4d089a7eb0c0bde627d4660",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SN.ITK.DEFC.ZS?format=json&per_page=200"
+ },
+ "SN.ITK.MSFI.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "7031b6b77b2913ca15caa739ba206f9a4a21954554db084a1ffbda6b42eb4472",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SN.ITK.MSFI.ZS?format=json&per_page=200"
+ },
+ "SP.REG.BRTH.ZS.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "6b3425c269da94e1ac3a58c8a5317176f358c2a4bf298b660d88e3d7e46415f3",
+  "url": "https://api.worldbank.org/v2/country/USA/indicator/SP.REG.BRTH.ZS?format=json&per_page=200"
+ }
+}

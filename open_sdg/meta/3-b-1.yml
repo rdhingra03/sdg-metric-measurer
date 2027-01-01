@@ -1,0 +1,19 @@
+{
+ "DATA_COMP": "Number of facilities with essential medicines in stock / Total number of health facilities\n\nMethod of measurement\n\nStock out data may also refer to specific time period (1 month, 3 months). Data on the availability of a specific list of medicines are collected from a survey of a sample of facilities. Availability is reported as the percentage of medicine outlets where a particular medicine was found on the day of the survey. Health facility reports may also include stockouts indicators but require regular independent verification.",
+ "indicator_number": "3.b.1",
+ "indicator_name": "Proportion of the target population covered by all vaccines included in their national programme",
+ "reporting_status": "complete",
+ "sdg_goal": "3",
+ "target_id": "3.b",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "World Health Organization, HPV vaccine coverage",
+ "source_url_1": "https://www.who.int/data/gho",
+ "source_url_text_1": "https://www.who.int/data/gho",
+ "source_title_1": "Alternative source",
+ "source_active_2": true,
+ "source_organisation_2": "United Nations SDG database (reference)",
+ "source_url_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_2": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_2": "UN SDG database"
+}

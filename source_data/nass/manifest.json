@@ -1,0 +1,7 @@
+{
+ "irrigation_water.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "f2c96b2c5ce74a19521c943ab7929236e0e6f353e6aeac9bb19097c551da80b4",
+  "url": "https://quickstats.nass.usda.gov/api/api_GET/?short_desc=AG+LAND%2C+IRRIGATED+-+WATER+APPLIED%2C+MEASURED+IN+ACRE+FEET&agg_level_desc=NATIONAL&domain_desc=TOTAL&format=JSON"
+ }
+}

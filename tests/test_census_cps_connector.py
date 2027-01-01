@@ -24,8 +24,8 @@ class CensusCpsConnectorTests(unittest.TestCase):
             self.assertIn("PRTAGE=5", request.full_url)
             payload = [
                 list(variables),
-                ["5", "1", "12340000"],
-                ["5", "2", "23450000"],
+                ["5", "1", "1234"],
+                ["5", "2", "2345.0001"],
             ]
             return json.dumps(payload).encode(), "application/json"
 
@@ -40,6 +40,7 @@ class CensusCpsConnectorTests(unittest.TestCase):
         self.assertEqual(2, len(observations))
         self.assertEqual(5, observations[0].value("PRTAGE"))
         self.assertEqual(12_340_000, observations[0].value("PWSUPWGT"))
+        self.assertEqual(23_450_001, observations[1].value("PWSUPWGT"))
 
     def test_api_failure_uses_download_fallback(self) -> None:
         fallback_observations = [census_cps.CpsObservation({"PRTAGE": 5})]

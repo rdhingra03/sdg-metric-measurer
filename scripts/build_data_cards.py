@@ -834,13 +834,23 @@ def render_card(card: Card) -> str:
       </article>"""
 
 
-def render_page(cards: Sequence[Card], refresh_timestamp: str | None = None) -> str:
+def render_page(
+    cards: Sequence[Card],
+    refresh_timestamp: str | None = None,
+    failed_sources: Sequence[str] = (),
+) -> str:
     cards_html = "\n".join(render_card(card) for card in cards)
     refresh_html = (
         f'<p class="refresh-status">Last automated refresh: {escape(refresh_timestamp)}</p>'
         if refresh_timestamp
         else ""
     )
+    if failed_sources:
+        refresh_html += (
+            '<p class="refresh-status" role="alert"><strong>Some sources did not '
+            "refresh, so their cards show the last saved values:</strong> "
+            f"{escape('; '.join(failed_sources))}</p>"
+        )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -1298,6 +1308,21 @@ def read_refresh_timestamp(path: Path = REFRESH_STATUS_PATH) -> str | None:
     return value if isinstance(value, str) and value else None
 
 
+def read_failed_sources(path: Path = REFRESH_STATUS_PATH) -> Tuple[str, ...]:
+    """Name the sources that failed in the refresh now being built."""
+
+    try:
+        status = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return ()
+    pipelines = status.get("pipelines", []) if isinstance(status, dict) else []
+    return tuple(
+        str(item.get("name"))
+        for item in pipelines
+        if isinstance(item, dict) and item.get("status") == "failure"
+    )
+
+
 def print_summary(cards: Sequence[Card]) -> None:
     print(f"Wrote {OUTPUT_PATH}")
     print(f"Indicator cards: {len(cards)}")
@@ -1328,7 +1353,9 @@ def main() -> None:
             indicator_id, COMPARISON_FILES[indicator_id]
         )
         cards.append(build_card(indicator_id, observations, comparisons))
-    write_atomically(render_page(cards, read_refresh_timestamp()))
+    write_atomically(
+        render_page(cards, read_refresh_timestamp(), read_failed_sources())
+    )
     print_summary(cards)
 
 

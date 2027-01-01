@@ -1,0 +1,83 @@
+Year,Series,Units,Ghecause,Sex,Value
+2010,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,19.7065
+2011,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,19.2059
+2012,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,18.4183
+2013,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,18.1211
+2014,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,17.6739
+2015,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,17.295
+2016,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,15.7271
+2017,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,16.311
+2018,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,16.4869
+2019,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,14.3938
+2020,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,15.8153
+2021,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,15.8625
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,,33.95
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,Female,28.299
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000000,Male,40.565
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000390,,1.609
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000390,Female,1.429
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000390,Male,1.836
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000680,,2.069
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000680,Female,1.883
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE000680,Male,2.301
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001130,,21.399
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001130,Female,16.202
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001130,Male,27.512
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001140,,4.522
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001140,Female,4.592
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001140,Male,4.346
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001180,,4.351
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001180,Female,4.192
+2023,"Alternative source: World Health Organization, deaths attributed to air pollution","per 100,000 population",GHE001180,Male,4.57
+2010,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,38
+2011,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,38
+2012,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,36
+2013,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,36
+2014,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,35
+2015,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,34
+2016,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,31
+2017,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,32
+2018,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,32
+2019,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,28
+2020,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,30
+2021,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,30
+2022,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,29
+2023,"UN SDG database: Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,31
+2000,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,5
+2001,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,4
+2002,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,4
+2003,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,3
+2004,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,3
+2005,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,3
+2006,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2007,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2008,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2009,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2010,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2011,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2012,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2013,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,2
+2014,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2015,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2016,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2017,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2018,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2019,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,0
+2020,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2021,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2022,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,1
+2023,"UN SDG database: Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)","Per 100,000 population",,,0
+2010,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,44
+2011,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,43
+2012,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,42
+2013,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,41
+2014,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,40
+2015,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,39
+2016,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,36
+2017,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,36
+2018,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,37
+2019,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,32
+2020,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,34
+2021,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,34
+2022,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,32
+2023,"UN SDG database: Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)","Per 100,000 population",,,34

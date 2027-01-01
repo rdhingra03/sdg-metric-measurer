@@ -17,7 +17,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Mapping, Sequence
 
-from ..archive import ArchiveReadError, read_nested_zip_member
+from ..archive import BaselineReadError, read_baseline_csv
 from ..standardized import (
     ARCHIVE_MATCHED,
     ARCHIVE_MISMATCH,
@@ -44,8 +44,7 @@ YEAR_2025_WARNING = (
     "they are not strictly comparable with full-year annual averages."
 )
 
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
-CANONICAL_DATA_PATH = "sdg-master/data/indicator_8-5-2.csv"
+CANONICAL_DATA_PATH = "indicator_8-5-2.csv"
 
 
 @dataclass(frozen=True)
@@ -230,14 +229,12 @@ def parse_archived_values(csv_text: str) -> ArchivedData:
     return ArchivedData(comparable, total_rows)
 
 
-def read_archived_values(archive_path: Path) -> ArchivedData:
+def read_archived_values(baseline_dir: Path) -> ArchivedData:
     """Read the canonical SDG 8.5.2 CSV without extracting the archive."""
 
     try:
-        csv_text = read_nested_zip_member(
-            archive_path, CANONICAL_ZIP_MEMBER, CANONICAL_DATA_PATH
-        ).decode("utf-8-sig")
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+        csv_text = read_baseline_csv(baseline_dir, CANONICAL_DATA_PATH)
+    except BaselineReadError as error:
         raise RuntimeError(
             "Could not read the archived canonical SDG 8.5.2 CSV"
         ) from error

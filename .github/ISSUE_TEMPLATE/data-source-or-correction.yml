@@ -1,0 +1,56 @@
+name: Data source or correction
+description: Suggest a data source, correct metadata, or report a wrong value.
+title: "[Indicator ] "
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Do not include personal information, passwords or API keys.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - New data source
+        - Newer data from a source already used
+        - Metadata correction
+        - Wrong or suspicious value
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: indicator
+    attributes:
+      label: Indicator number
+      description: For example 2.1.1. List several if the same source covers them.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change, and why?
+      description: For a correction, quote the current text or value and give the right one.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the data or evidence
+      placeholder: https://
+  - type: dropdown
+    id: format
+    attributes:
+      label: How is the data offered?
+      description: Raw records and data tables are preferred over reports.
+      options:
+        - Raw records
+        - Data table
+        - API
+        - Bulk download
+        - Web page or dashboard
+        - Report
+        - Not sure or not applicable
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else we should know?
+      description: Years covered, breakdowns available, whether an account or key is needed, reuse terms.

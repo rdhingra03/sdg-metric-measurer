@@ -15,7 +15,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Mapping, Sequence
 
-from ..archive import ArchiveReadError, read_nested_zip_member
+from ..archive import BaselineReadError, read_baseline_csv
 from ..sources.oecd import OecdResult, SdmxObservation
 from ..standardized import (
     CURRENT_METHODOLOGY_VERIFIED,
@@ -58,10 +58,9 @@ CURRENT_METHODOLOGY = (
     "bilateral-allocable commitments, principal + significant biodiversity "
     "Rio Marker flows, constant 2024 USD"
 )
-CANONICAL_ZIP_MEMBER = "SDGs/sdg-master.zip"
 ARCHIVE_DATA_PATHS = {
-    "15.a.1": "sdg-master/data/indicator_15-a-1.csv",
-    "15.b.1": "sdg-master/data/indicator_15-b-1.csv",
+    "15.a.1": "indicator_15-a-1.csv",
+    "15.b.1": "indicator_15-b-1.csv",
 }
 
 
@@ -204,17 +203,15 @@ def parse_archived_values(csv_text: str) -> dict[int, Decimal]:
     return values
 
 
-def read_archived_values(archive_path: Path) -> dict[int, Decimal]:
+def read_archived_values(baseline_dir: Path) -> dict[int, Decimal]:
     """Read both repeat-indicator files and require them to remain identical."""
 
     parsed: dict[str, dict[int, Decimal]] = {}
     try:
         for indicator_id, member_path in ARCHIVE_DATA_PATHS.items():
-            csv_text = read_nested_zip_member(
-                archive_path, CANONICAL_ZIP_MEMBER, member_path
-            ).decode("utf-8-sig")
+            csv_text = read_baseline_csv(baseline_dir, member_path)
             parsed[indicator_id] = parse_archived_values(csv_text)
-    except (ArchiveReadError, UnicodeDecodeError) as error:
+    except BaselineReadError as error:
         raise RuntimeError(
             "Could not read the archived canonical biodiversity ODA CSVs"
         ) from error

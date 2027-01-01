@@ -35,10 +35,10 @@ from ..output import current_retrieval_date
 
 
 WONDER_DATASET_CODE = "D158"
-WONDER_DATASET_LABEL = "Underlying Cause of Death, 2018-2024, Single Race"
-WONDER_DATASET_VINTAGE = "2024"
+WONDER_DATASET_LABEL = "Underlying Cause of Death, 2018-2025, Single Race"
+WONDER_DATASET_VINTAGE = "2025"
 WONDER_FIRST_YEAR = 2018
-WONDER_LAST_YEAR = 2024
+WONDER_LAST_YEAR = 2025
 WONDER_QUERY_URL = (
     "https://wonder.cdc.gov/controller/datarequest/" + WONDER_DATASET_CODE
 )
@@ -48,7 +48,7 @@ SOURCE_ORGANIZATION = (
     "National Center for Health Statistics"
 )
 SOURCE_DATASET = (
-    "National Vital Statistics System, Underlying Cause of Death, 2018-2024"
+    "National Vital Statistics System, Underlying Cause of Death, 2018-2025"
 )
 HTTP_TIMEOUT_SECONDS = DEFAULT_HTTP_TIMEOUT_SECONDS
 # CDC's web-application firewall rejects some otherwise valid custom user-agent

@@ -1,0 +1,14 @@
+{
+ "DATA_COMP": "Percentage of women and men with secure tenure rights to individually or communally held land, property and natural resources.\n\nMethod 1 : (The number of people ( women and men) with documented evidence of secure tenure rights to individually or communally held land, property and natural resources divided by the total number of adult population surveyed) x 100.\n\nMethod 2 : (The number of households or local communities with documented evidence of secure tenure rights to individually or communally held land, property and natural resources divided by the total number of households or communities surveyed) x 100.",
+ "indicator_number": "1.4.2",
+ "indicator_name": "Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",
+ "reporting_status": "complete",
+ "sdg_goal": "1",
+ "target_id": "1.4",
+ "published": true,
+ "source_active_1": true,
+ "source_organisation_1": "United Nations SDG database (reference)",
+ "source_url_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_url_text_1": "https://unstats.un.org/sdgs/dataportal",
+ "source_title_1": "UN SDG database"
+}

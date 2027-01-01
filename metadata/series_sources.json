@@ -1,0 +1,793 @@
+[
+ {
+  "indicator": "1.3.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0131_SEX_SOC_RT_A",
+  "label": "International Labour Organization, social protection coverage",
+  "unit": "percent"
+ },
+ {
+  "indicator": "5.5.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_T552_NOC_RT_A",
+  "label": "International Labour Organization, women in managerial positions",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.2.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0821_NOC_RT_A",
+  "label": "International Labour Organization, growth of output per worker (modelled)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.5.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0851_SEX_OCU_NB_A",
+  "label": "International Labour Organization, average hourly earnings by sex and occupation",
+  "unit": "U.S. dollars"
+ },
+ {
+  "indicator": "8.5.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0852_SEX_AGE_RT_A",
+  "label": "International Labour Organization, unemployment rate by sex and age",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.6.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0861_SEX_RT_A",
+  "label": "International Labour Organization, youth not in employment, education or training",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.7.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_A871_SEX_AGE_RT_A",
+  "label": "International Labour Organization, children in economic activity",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.8.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_F881_SEX_MIG_RT_A",
+  "label": "International Labour Organization, fatal occupational injuries",
+  "unit": "per 100,000 workers"
+ },
+ {
+  "indicator": "8.8.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_N881_SEX_MIG_RT_A",
+  "label": "International Labour Organization, non-fatal occupational injuries",
+  "unit": "per 100,000 workers"
+ },
+ {
+  "indicator": "8.8.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0882_NOC_RT_A",
+  "label": "International Labour Organization, national compliance with labour rights",
+  "unit": "score (0 is best, 10 is worst)"
+ },
+ {
+  "indicator": "8.b.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_08B1_NOC_NB_A",
+  "label": "International Labour Organization, youth employment strategy",
+  "unit": "score"
+ },
+ {
+  "indicator": "9.2.2",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_0922_NOC_RT_A",
+  "label": "International Labour Organization, manufacturing share of employment",
+  "unit": "percent"
+ },
+ {
+  "indicator": "10.4.1",
+  "role": "alternative",
+  "kind": "ilostat",
+  "code": "SDG_1041_NOC_RT_A",
+  "label": "International Labour Organization, labour income share of GDP",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "1.5.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGDISASTER",
+  "label": "World Health Organization, deaths from natural disasters",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "11.5.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGDISASTER",
+  "label": "World Health Organization, deaths from natural disasters",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "13.1.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGDISASTER",
+  "label": "World Health Organization, deaths from natural disasters",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.3.4",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGHEPHBSAGPRV",
+  "label": "World Health Organization, hepatitis B surface antigen prevalence",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.4.2",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGSUICIDE",
+  "label": "World Health Organization, crude suicide rate",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.7.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGFPALL",
+  "label": "World Health Organization, family planning need met by modern methods",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.9.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGAIRBODA",
+  "label": "World Health Organization, deaths attributed to air pollution",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.9.2",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGWSHBOD",
+  "label": "World Health Organization, deaths attributed to unsafe water and sanitation",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.9.3",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGPOISON",
+  "label": "World Health Organization, deaths from unintentional poisoning",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.b.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGHPVRECEIVED",
+  "label": "World Health Organization, HPV vaccine coverage",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.d.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGIHR2021",
+  "label": "World Health Organization, International Health Regulations capacity score",
+  "unit": "score (0-100)"
+ },
+ {
+  "indicator": "5.2.1",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGIPV12M",
+  "label": "World Health Organization, intimate partner violence in the last 12 months (modelled)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.6.2",
+  "role": "alternative",
+  "kind": "who",
+  "code": "SDGPM25",
+  "label": "World Health Organization, fine particulate matter concentration",
+  "unit": "micrograms per cubic metre"
+ },
+ {
+  "indicator": "1.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SI.POV.DDAY",
+  "label": "World Bank, population below the international poverty line",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SN.ITK.DEFC.ZS",
+  "label": "World Bank, prevalence of undernourishment (values of 2.5 mean below 2.5)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SN.ITK.MSFI.ZS",
+  "label": "World Bank, moderate or severe food insecurity",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.STA.STNT.ZS",
+  "label": "World Bank, stunting in children under 5",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.2.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.STA.WAST.ZS",
+  "label": "World Bank, wasting in children under 5",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.2.3",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.ANM.ALLW.ZS",
+  "label": "World Bank, anaemia in women aged 15-49",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.DYN.MORT",
+  "label": "World Bank, under-5 mortality rate",
+  "unit": "per 1,000 live births"
+ },
+ {
+  "indicator": "3.3.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.TBS.INCD",
+  "label": "World Bank, tuberculosis incidence",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "3.a.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.PRV.SMOK",
+  "label": "World Bank, tobacco use, age 15+",
+  "unit": "percent"
+ },
+ {
+  "indicator": "3.c.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.MED.PHYS.ZS",
+  "label": "World Bank, physicians",
+  "unit": "per 1,000 population"
+ },
+ {
+  "indicator": "5.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SG.GEN.PARL.ZS",
+  "label": "World Bank, seats held by women in national parliament",
+  "unit": "percent"
+ },
+ {
+  "indicator": "6.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.H2O.SMDW.ZS",
+  "label": "World Bank, safely managed drinking water",
+  "unit": "percent"
+ },
+ {
+  "indicator": "6.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SH.STA.SMSS.ZS",
+  "label": "World Bank, safely managed sanitation",
+  "unit": "percent"
+ },
+ {
+  "indicator": "6.4.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.GDP.FWTL.M3.KD",
+  "label": "World Bank, water productivity",
+  "unit": "constant 2015 U.S. dollars of GDP per cubic metre"
+ },
+ {
+  "indicator": "6.4.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.H2O.FWST.ZS",
+  "label": "World Bank, freshwater stress",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IS.AIR.PSGR",
+  "label": "World Bank, air passengers carried",
+  "unit": "passengers"
+ },
+ {
+  "indicator": "10.c.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SI.RMT.COST.OB.ZS",
+  "label": "World Bank, cost of sending remittances from the United States",
+  "unit": "percent"
+ },
+ {
+  "indicator": "14.5.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.MRN.PTMR.ZS",
+  "label": "World Bank, marine protected areas",
+  "unit": "percent of territorial waters"
+ },
+ {
+  "indicator": "15.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "AG.LND.FRST.ZS",
+  "label": "World Bank, forest area",
+  "unit": "percent of land area"
+ },
+ {
+  "indicator": "15.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "ER.PTD.TOTL.ZS",
+  "label": "World Bank, terrestrial and marine protected areas",
+  "unit": "percent of territory"
+ },
+ {
+  "indicator": "16.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "VC.IHR.PSRC.P5",
+  "label": "World Bank, intentional homicides",
+  "unit": "per 100,000 population"
+ },
+ {
+  "indicator": "16.5.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IC.FRM.BRIB.ZS",
+  "label": "World Bank, firms experiencing a bribery request",
+  "unit": "percent of firms"
+ },
+ {
+  "indicator": "16.9.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "SP.REG.BRTH.ZS",
+  "label": "World Bank, births registered, children under 5",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.2.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "NV.IND.MANF.ZS",
+  "label": "World Bank, manufacturing value added",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "11.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "EN.POP.SLUM.UR.ZS",
+  "label": "World Bank, urban population living in slums",
+  "unit": "percent"
+ },
+ {
+  "indicator": "17.1.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "GC.REV.XGRT.GD.ZS",
+  "label": "World Bank, government revenue excluding grants",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "17.1.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "GC.TAX.TOTL.GD.ZS",
+  "label": "World Bank, tax revenue",
+  "unit": "percent of GDP"
+ },
+ {
+  "indicator": "17.3.2",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "BM.TRF.PWKR.CD.DT",
+  "label": "World Bank, personal remittances paid",
+  "unit": "U.S. dollars"
+ },
+ {
+  "indicator": "17.6.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IT.NET.BBND.P2",
+  "label": "World Bank, fixed broadband subscriptions",
+  "unit": "per 100 people"
+ },
+ {
+  "indicator": "17.8.1",
+  "role": "alternative",
+  "kind": "worldbank",
+  "code": "IT.NET.USER.ZS",
+  "label": "World Bank, individuals using the Internet",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.1.2",
+  "role": "primary",
+  "kind": "bts",
+  "code": "Freight:Weight",
+  "label": "Bureau of Transportation Statistics, freight shipment weight by mode",
+  "unit": "millions of tons"
+ },
+ {
+  "indicator": "9.1.2",
+  "role": "primary",
+  "kind": "bts",
+  "code": "Passenger-Miles",
+  "label": "Bureau of Transportation Statistics, passenger travel by mode",
+  "unit": "millions of passenger-kilometres"
+ },
+ {
+  "indicator": "2.3.1",
+  "role": "primary",
+  "kind": "ers_farm",
+  "code": "vprodtot_per_farm",
+  "label": "USDA Economic Research Service, value of production per small farm (sales under $100,000)",
+  "unit": "dollars per farm"
+ },
+ {
+  "indicator": "2.3.2",
+  "role": "primary",
+  "kind": "ers_farm",
+  "code": "infi",
+  "label": "USDA Economic Research Service, average net farm income of small farms (sales under $100,000)",
+  "unit": "dollars per farm"
+ },
+ {
+  "indicator": "3.3.3",
+  "role": "primary",
+  "kind": "nndss_malaria",
+  "code": "malaria",
+  "label": "CDC, reported malaria cases, mostly acquired abroad (provisional)",
+  "unit": "per 1,000 residents"
+ },
+ {
+  "indicator": "5.3.1",
+  "role": "primary",
+  "kind": "acs_marriage",
+  "code": "female_15_17",
+  "label": "Census Bureau ACS, girls aged 15-17 who have ever married",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.9.2",
+  "role": "primary",
+  "kind": "bea_tourism",
+  "code": "direct",
+  "label": "Bureau of Economic Analysis, direct tourism employment",
+  "unit": "thousands of employees"
+ },
+ {
+  "indicator": "11.4.1",
+  "role": "primary",
+  "kind": "nipa_per_capita",
+  "code": "G16028",
+  "label": "Bureau of Economic Analysis, government current spending on recreation and culture per resident",
+  "unit": "dollars per person"
+ },
+ {
+  "indicator": "16.2.3",
+  "role": "primary",
+  "kind": "yrbs",
+  "code": "forced_sex",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever physically forced to have sex",
+  "unit": "percent"
+ },
+ {
+  "indicator": "8.4.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T",
+  "label": "OECD, material footprint",
+  "unit": "tonnes"
+ },
+ {
+  "indicator": "8.4.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T_PS",
+  "label": "OECD, material footprint per person",
+  "unit": "tonnes per person"
+ },
+ {
+  "indicator": "12.2.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T",
+  "label": "OECD, material footprint",
+  "unit": "tonnes"
+ },
+ {
+  "indicator": "12.2.1",
+  "role": "alternative",
+  "kind": "oecd_material",
+  "code": "MF:T_PS",
+  "label": "OECD, material footprint per person",
+  "unit": "tonnes per person"
+ },
+ {
+  "indicator": "6.a.1",
+  "role": "alternative",
+  "kind": "oecd_aid",
+  "code": "140",
+  "label": "OECD, U.S. bilateral aid committed for water supply and sanitation",
+  "unit": "current U.S. dollars"
+ },
+ {
+  "indicator": "7.a.1",
+  "role": "alternative",
+  "kind": "oecd_aid",
+  "code": "230",
+  "label": "OECD, U.S. bilateral aid committed for all energy (not only clean energy)",
+  "unit": "current U.S. dollars"
+ },
+ {
+  "indicator": "17.9.1",
+  "role": "alternative",
+  "kind": "oecd_aid",
+  "code": "1000",
+  "label": "OECD, U.S. bilateral official development assistance committed, all sectors",
+  "unit": "current U.S. dollars"
+ },
+ {
+  "indicator": "1.2.2",
+  "role": "alternative",
+  "kind": "census_spm",
+  "code": "all",
+  "label": "U.S. Census Bureau, Supplemental Poverty Measure",
+  "unit": "percent in poverty"
+ },
+ {
+  "indicator": "2.2.4",
+  "role": "alternative",
+  "kind": "brfss_diet",
+  "code": "fruit",
+  "label": "CDC BRFSS, women eating fruit less than once a day (not the UN dietary diversity measure)",
+  "unit": "percent of adult women"
+ },
+ {
+  "indicator": "2.2.4",
+  "role": "alternative",
+  "kind": "brfss_diet",
+  "code": "vegetables",
+  "label": "CDC BRFSS, women eating vegetables less than once a day (not the UN dietary diversity measure)",
+  "unit": "percent of adult women"
+ },
+ {
+  "indicator": "5.a.1",
+  "role": "alternative",
+  "kind": "nass_producers",
+  "code": "female_share",
+  "label": "USDA Census of Agriculture, women's share of all farm producers",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.7.2",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "assault",
+  "label": "Bureau of Justice Statistics NCVS, assault and sexual assault victimizations",
+  "unit": "per 1,000 people age 12 or older"
+ },
+ {
+  "indicator": "16.2.1",
+  "role": "alternative",
+  "kind": "yrbs_aces",
+  "code": "physical",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever physically hurt by a parent or adult at home",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.2.1",
+  "role": "alternative",
+  "kind": "yrbs_aces",
+  "code": "emotional",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever insulted or put down by a parent or adult at home",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.2.3",
+  "role": "alternative",
+  "kind": "yrbs_aces",
+  "code": "sexual",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever forced to do sexual things by an adult or someone 5+ years older",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.1",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "very_low:people",
+  "label": "USDA and Census food security survey (raw records), people in households with very low food security (a stand-in for undernourishment)",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "insecure:people",
+  "label": "USDA and Census food security survey (raw records), people in food-insecure households",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "very_low:people",
+  "label": "USDA and Census food security survey (raw records), people in households with very low food security",
+  "unit": "percent"
+ },
+ {
+  "indicator": "2.1.2",
+  "role": "primary",
+  "kind": "foodsec",
+  "code": "insecure:households",
+  "label": "USDA and Census food security survey (raw records), food-insecure households",
+  "unit": "percent"
+ },
+ {
+  "indicator": "1.2.2",
+  "role": "alternative",
+  "kind": "spm_micro",
+  "code": "poverty",
+  "label": "Census survey records, Supplemental Poverty Measure",
+  "unit": "percent in poverty"
+ },
+ {
+  "indicator": "8.10.1",
+  "role": "alternative",
+  "kind": "bank_offices",
+  "code": "per_100k",
+  "label": "Stand-in, FDIC bank offices per 100,000 people aged 15 or older (ATMs not included)",
+  "unit": "per 100,000",
+  "lead": true
+ },
+ {
+  "indicator": "8.10.2",
+  "role": "alternative",
+  "kind": "unbanked",
+  "code": "banked",
+  "label": "Stand-in, FDIC household survey (raw records), households with a bank account",
+  "unit": "percent",
+  "lead": true
+ },
+ {
+  "indicator": "17.8.1",
+  "role": "alternative",
+  "kind": "broadband",
+  "code": "people",
+  "label": "Stand-in, Census ACS, people in households with a broadband subscription (access, not use)",
+  "unit": "percent",
+  "lead": true
+ },
+ {
+  "indicator": "16.1.3",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "violent",
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, violent victimizations",
+  "unit": "per 1,000 people age 12 or older",
+  "lead": true
+ },
+ {
+  "indicator": "5.2.1",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "partner_violence",
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, violent victimizations of women by an intimate partner",
+  "unit": "per 1,000 women age 12 or older",
+  "lead": true
+ },
+ {
+  "indicator": "5.2.2",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "nonpartner_sexual",
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, rape and sexual assault of women by someone other than a partner",
+  "unit": "per 1,000 women age 12 or older",
+  "lead": true
+ },
+ {
+  "indicator": "16.3.1",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "reported",
+  "label": "Stand-in, Bureau of Justice Statistics NCVS, violent victimizations reported to police",
+  "unit": "percent",
+  "lead": true
+ },
+ {
+  "indicator": "7.1.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "electricity",
+  "label": "NASA SEDAC, 2023 release, people with access to electricity",
+  "unit": "percent"
+ },
+ {
+  "indicator": "9.1.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "rural_roads",
+  "label": "NASA SEDAC, 2023 release, rural people within 2 km of an all-season road",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.2.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "transit",
+  "label": "NASA SEDAC, 2023 release, urban-center residents with access to public transport",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.7.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "public_space",
+  "label": "NASA SEDAC, 2023 release, share of urban-center area that is public space",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.7.1",
+  "role": "alternative",
+  "kind": "sedac",
+  "code": "public_space_access",
+  "label": "NASA SEDAC, 2023 release, urban-center residents with access to public space",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.2.3",
+  "role": "primary",
+  "kind": "yrbs_aces",
+  "code": "forced",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever physically forced to have sex",
+  "unit": "percent"
+ }
+]

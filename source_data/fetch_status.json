@@ -1,0 +1,342 @@
+{
+ "checked": "2027-01-01",
+ "sources": {
+  "bea": {
+   "result": "ok"
+  },
+  "bls": {
+   "result": "ok"
+  },
+  "eia": {
+   "result": "ok"
+  },
+  "worldbank:SH.STA.STNT.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.STA.MMRT": {
+   "result": "ok"
+  },
+  "worldbank:SH.DYN.MORT": {
+   "result": "ok"
+  },
+  "worldbank:SH.DYN.NMRT": {
+   "result": "ok"
+  },
+  "worldbank:SH.TBS.INCD": {
+   "result": "ok"
+  },
+  "worldbank:SG.GEN.PARL.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.H2O.SMDW.ZS": {
+   "result": "ok"
+  },
+  "worldbank:EG.ELC.ACCS.ZS": {
+   "result": "ok"
+  },
+  "worldbank:EG.FEC.RNEW.ZS": {
+   "result": "ok"
+  },
+  "worldbank:EG.EGY.PRIM.PP.KD": {
+   "result": "ok"
+  },
+  "worldbank:NY.GDP.PCAP.KD.ZG": {
+   "result": "ok"
+  },
+  "worldbank:SL.GDP.PCAP.EM.KD": {
+   "result": "ok"
+  },
+  "worldbank:FB.CBK.BRCH.P5": {
+   "result": "ok"
+  },
+  "worldbank:FX.OWN.TOTL.ZS": {
+   "result": "ok"
+  },
+  "worldbank:NV.IND.MANF.ZS": {
+   "result": "ok"
+  },
+  "worldbank:EN.GHG.CO2.RT.GDP.PP.KD": {
+   "result": "ok"
+  },
+  "worldbank:GB.XPD.RSDV.GD.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SP.POP.SCIE.RD.P6": {
+   "result": "ok"
+  },
+  "worldbank:EN.ATM.PM25.MC.M3": {
+   "result": "ok"
+  },
+  "worldbank:ER.MRN.PTMR.ZS": {
+   "result": "ok"
+  },
+  "worldbank:AG.LND.FRST.ZS": {
+   "result": "ok"
+  },
+  "worldbank:VC.IHR.PSRC.P5": {
+   "result": "ok"
+  },
+  "worldbank:BX.TRF.PWKR.DT.GD.ZS": {
+   "result": "ok"
+  },
+  "worldbank:IT.NET.BBND.P2": {
+   "result": "ok"
+  },
+  "worldbank:IT.NET.USER.ZS": {
+   "result": "ok"
+  },
+  "fbi:summarized/national/HOM": {
+   "result": "ok"
+  },
+  "fbi:nibrs/national/64A": {
+   "result": "ok"
+  },
+  "fbi:nibrs/national/64B": {
+   "result": "ok"
+  },
+  "nass": {
+   "result": "ok"
+  },
+  "census_poverty:2": {
+   "result": "ok"
+  },
+  "census_poverty:3": {
+   "result": "ok"
+  },
+  "census_poverty:7": {
+   "result": "ok"
+  },
+  "naep:mathematics:4": {
+   "result": "ok"
+  },
+  "naep:mathematics:8": {
+   "result": "ok"
+  },
+  "naep:reading:4": {
+   "result": "ok"
+  },
+  "naep:reading:8": {
+   "result": "ok"
+  },
+  "bea_ita": {
+   "result": "failed",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  "bea_industry": {
+   "result": "ok"
+  },
+  "msti": {
+   "result": "ok"
+  },
+  "acs": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0131_SEX_SOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_T552_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0821_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0851_SEX_OCU_NB_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0852_SEX_AGE_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0861_SEX_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_A871_SEX_AGE_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_F881_SEX_MIG_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_N881_SEX_MIG_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0882_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_08B1_NOC_NB_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_0922_NOC_RT_A": {
+   "result": "ok"
+  },
+  "ilostat:SDG_1041_NOC_RT_A": {
+   "result": "ok"
+  },
+  "who:SDGDISASTER": {
+   "result": "ok"
+  },
+  "who:SDGHEPHBSAGPRV": {
+   "result": "ok"
+  },
+  "who:SDGSUICIDE": {
+   "result": "ok"
+  },
+  "who:SDGFPALL": {
+   "result": "ok"
+  },
+  "who:SDGAIRBODA": {
+   "result": "ok"
+  },
+  "who:SDGWSHBOD": {
+   "result": "ok"
+  },
+  "who:SDGPOISON": {
+   "result": "ok"
+  },
+  "who:SDGHPVRECEIVED": {
+   "result": "ok"
+  },
+  "who:SDGIHR2021": {
+   "result": "ok"
+  },
+  "who:SDGIPV12M": {
+   "result": "ok"
+  },
+  "who:SDGPM25": {
+   "result": "ok"
+  },
+  "worldbank:SI.POV.DDAY": {
+   "result": "ok"
+  },
+  "worldbank:SN.ITK.DEFC.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SN.ITK.MSFI.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.STA.WAST.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.ANM.ALLW.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.PRV.SMOK": {
+   "result": "ok"
+  },
+  "worldbank:SH.MED.PHYS.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SH.STA.SMSS.ZS": {
+   "result": "ok"
+  },
+  "worldbank:ER.GDP.FWTL.M3.KD": {
+   "result": "ok"
+  },
+  "worldbank:ER.H2O.FWST.ZS": {
+   "result": "ok"
+  },
+  "worldbank:IS.AIR.PSGR": {
+   "result": "ok"
+  },
+  "worldbank:SI.RMT.COST.OB.ZS": {
+   "result": "ok"
+  },
+  "worldbank:ER.PTD.TOTL.ZS": {
+   "result": "ok"
+  },
+  "worldbank:IC.FRM.BRIB.ZS": {
+   "result": "ok"
+  },
+  "worldbank:SP.REG.BRTH.ZS": {
+   "result": "ok"
+  },
+  "worldbank:EN.POP.SLUM.UR.ZS": {
+   "result": "ok"
+  },
+  "worldbank:GC.REV.XGRT.GD.ZS": {
+   "result": "ok"
+  },
+  "worldbank:GC.TAX.TOTL.GD.ZS": {
+   "result": "ok"
+  },
+  "worldbank:BM.TRF.PWKR.CD.DT": {
+   "result": "ok"
+  },
+  "bts:Freight:Weight": {
+   "result": "ok"
+  },
+  "bts:Passenger-Miles": {
+   "result": "ok"
+  },
+  "ers_farm": {
+   "result": "ok"
+  },
+  "nndss_malaria:malaria": {
+   "result": "ok"
+  },
+  "acs_marriage:female_15_17": {
+   "result": "ok"
+  },
+  "bea_tourism:direct": {
+   "result": "ok"
+  },
+  "nipa_per_capita": {
+   "result": "ok"
+  },
+  "yrbs:forced_sex": {
+   "result": "ok"
+  },
+  "oecd_material": {
+   "result": "ok"
+  },
+  "oecd_aid": {
+   "result": "ok"
+  },
+  "census_spm": {
+   "result": "ok"
+  },
+  "brfss_diet:fruit": {
+   "result": "ok"
+  },
+  "brfss_diet:vegetables": {
+   "result": "ok"
+  },
+  "nass_producers": {
+   "result": "ok"
+  },
+  "ncvs": {
+   "result": "ok"
+  },
+  "yrbs_aces": {
+   "result": "ok"
+  },
+  "foodsec": {
+   "result": "ok"
+  },
+  "spm_micro": {
+   "result": "ok"
+  },
+  "bank_offices": {
+   "result": "ok"
+  },
+  "unbanked": {
+   "result": "ok"
+  },
+  "broadband": {
+   "result": "ok"
+  },
+  "sedac:electricity": {
+   "result": "ok"
+  },
+  "sedac:rural_roads": {
+   "result": "ok"
+  },
+  "sedac:transit": {
+   "result": "ok"
+  },
+  "sedac:public_space": {
+   "result": "ok"
+  },
+  "sedac:public_space_access": {
+   "result": "ok"
+  }
+ }
+}

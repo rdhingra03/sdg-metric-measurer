@@ -10,6 +10,7 @@ import urllib.parse
 import urllib.request
 import zipfile
 from dataclasses import dataclass
+from decimal import Decimal, InvalidOperation
 from typing import Callable, Dict, Iterable, Iterator, Mapping, Sequence, Tuple
 
 from ..errors import RetrievalError, SourceValidationError
@@ -206,6 +207,25 @@ def observation_from_mapping(
     )
 
 
+def _scale_api_weights(row: dict[str, object], year: int) -> dict[str, object]:
+    """Convert API weights (persons, with decimals) to the file's integer scale."""
+
+    for variable in ("PWSUPWGT", "PWSSWGT"):
+        if variable not in row:
+            continue
+        text = str(row[variable]).strip()
+        try:
+            scaled = Decimal(text) * WEIGHT_SCALE
+            if scaled != scaled.to_integral_value():
+                raise InvalidOperation
+        except InvalidOperation as error:
+            raise SourceValidationError(
+                f"Invalid {variable} value in {year} CPS data: {text!r}"
+            ) from error
+        row[variable] = int(scaled)
+    return row
+
+
 def fetch_from_api(
     year: int,
     api_key: str,
@@ -272,7 +292,9 @@ def fetch_from_api(
             )
         observations.append(
             observation_from_mapping(
-                dict(zip(header, values)), year, required_variables
+                _scale_api_weights(dict(zip(header, values)), year),
+                year,
+                required_variables,
             )
         )
     return observations
