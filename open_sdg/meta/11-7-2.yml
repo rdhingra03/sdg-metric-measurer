@@ -10,12 +10,17 @@
  "national_geographical_coverage": "United States",
  "published": true,
  "rationale_interpretation": "Sexual harassment is a violation of women's human rights and a prohibited form of violence against women in many countries.[4] Sexually harassing conduct causes devastating physical and psychological injuries to a large percentage of women in workplaces around the world. In urban and rural areas, developed or developing countries, women and girls are constantly subjected to these forms of violence on streets, on public transport, in shopping centres and in public parks, in and around schools and workplaces, in public sanitation facilities and water and food distribution sites, or in their own neighborhoods. Such harassment reinforces the subordination of women to men in society, violates women's dignity and creates a health and safety hazard in public spaces. \nIf women and girls are to enjoy a life free from violence, policymakers need to ensure that public spaces are free from any form of violence, including sexual harassment.",
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "11",
  "target": "By 2030, provide universal access to safe, inclusive and accessible, green and public spaces, in particular for women and children, older persons and persons with disabilities.",
  "target_id": "11.7",
  "title": "Proportion of persons victim of physical or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",
  "un_custodial_agency": "UNOCD (Partnering Agencies: UN Women, UN Habitat)",
  "un_designated_tier": "3",
- "indicator_number": "11.7.2"
+ "indicator_number": "11.7.2",
+ "source_active_1": true,
+ "source_organisation_1": "Bureau of Justice Statistics NCVS, assault and sexual assault victimizations",
+ "source_url_1": "https://bjs.ojp.gov/national-crime-victimization-survey-ncvs-api",
+ "source_url_text_1": "https://bjs.ojp.gov/national-crime-victimization-survey-ncvs-api",
+ "source_title_1": "Alternative source"
 }

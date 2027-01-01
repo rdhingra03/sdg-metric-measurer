@@ -1,7 +1,8 @@
-"""Read a JSON web API through a headless browser.
+"""Read a web API or page through a headless browser.
 
 EIA's API refused this project's key from ordinary HTTP clients but answered it
-from headless Edge, so the request goes through an installed browser.
+from headless Edge, so the request goes through an installed browser. One CDC
+report page is read the same way.
 """
 
 from __future__ import annotations
@@ -47,7 +48,13 @@ def parse_page(page: str) -> dict:
 
 
 def get_json(url: str, timeout: int = 120) -> dict:
-    """Load ``url`` in a throwaway headless profile.
+    """Load a JSON reply in the browser."""
+
+    return parse_page(get_page(url, timeout))
+
+
+def get_page(url: str, timeout: int = 120) -> str:
+    """Load ``url`` in a throwaway headless profile and return the document.
 
     The URL can hold an API key, so errors raised here never repeat it.
     """
@@ -68,4 +75,4 @@ def get_json(url: str, timeout: int = 120) -> dict:
             raise ValueError("the browser request timed out") from None
         except OSError:
             raise ValueError("the browser could not be started") from None
-    return parse_page(run.stdout.decode("utf-8", "replace"))
+    return run.stdout.decode("utf-8", "replace")

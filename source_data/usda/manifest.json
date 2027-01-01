@@ -3,5 +3,10 @@
   "retrieved": "2026-12-31",
   "sha256": "870a65e8e646fe6ef6096ab855a8b8c2babe17535436fed73e1490b64791a11d",
   "url": "https://api.ers.usda.gov/data/arms/surveydata"
+ },
+ "producers_by_sex.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "686261391c598ea660744d4f74ea712844fa1bf09bf9d53d42d92d0f2623f357",
+  "url": "https://quickstats.nass.usda.gov/api/api_GET/?source_desc=CENSUS&agg_level_desc=NATIONAL&commodity_desc=PRODUCERS&domain_desc=TOTAL"
  }
 }

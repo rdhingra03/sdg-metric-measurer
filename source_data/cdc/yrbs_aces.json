@@ -1,0 +1,17 @@
+{
+"Female": {
+"emotional": 69.1,
+"physical": 34.1,
+"sexual": 11.8
+},
+"Male": {
+"emotional": 54.3,
+"physical": 29.7,
+"sexual": 2.7
+},
+"Total": {
+"emotional": 61.5,
+"physical": 31.8,
+"sexual": 7.1
+}
+}

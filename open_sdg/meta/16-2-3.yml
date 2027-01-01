@@ -22,5 +22,10 @@
  "source_organisation_1": "CDC Youth Risk Behavior Survey, high school students ever physically forced to have sex",
  "source_url_1": "https://data.cdc.gov/d/svam-8dhg",
  "source_url_text_1": "https://data.cdc.gov/d/svam-8dhg",
- "source_title_1": "U.S. federal"
+ "source_title_1": "U.S. federal",
+ "source_active_2": true,
+ "source_organisation_2": "CDC Youth Risk Behavior Survey, high school students ever forced to do sexual things by an adult or someone 5+ years older",
+ "source_url_2": "https://www.cdc.gov/mmwr/volumes/73/su/su7304a5.htm",
+ "source_url_text_2": "https://www.cdc.gov/mmwr/volumes/73/su/su7304a5.htm",
+ "source_title_2": "Alternative source"
 }

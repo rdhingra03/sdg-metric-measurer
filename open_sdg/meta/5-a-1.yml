@@ -11,12 +11,17 @@
  "method_of_computation": "We propose using the 'total agricultural population' as denominator of part (a), instead of the total population, because ownership or right-security over agricultural land is obviously relevant only for the people whose livelihood rely on agriculture. Part (a) ( People with ownership or secure rights over agricultural land / Total agricultural population ) * 100 Part (b) ( Women with ownership or rights over agricultural land / Total owners or rights bearers over agricultural land ) * 100",
  "national_geographical_coverage": "United States",
  "published": true,
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "5",
  "target": "Undertake reforms to give women equal rights to economic resources, as well as access to ownership and control over land and other forms of property, financial services, inheritance and natural resources, in accordance with national laws.",
  "target_id": "5.a",
  "title": "(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rightsbearers of agricultural land, type of tenure",
  "un_custodial_agency": "FAO, UN Women, UNSD (Partnering Agencies: UNEP, World Bank, UN Habitat)",
  "un_designated_tier": "2",
- "indicator_number": "5.a.1"
+ "indicator_number": "5.a.1",
+ "source_active_1": true,
+ "source_organisation_1": "USDA Census of Agriculture, women's share of all farm producers",
+ "source_url_1": "https://quickstats.nass.usda.gov/",
+ "source_url_text_1": "https://quickstats.nass.usda.gov/",
+ "source_title_1": "Alternative source"
 }

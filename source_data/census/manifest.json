@@ -23,5 +23,10 @@
   "retrieved": "2026-12-31",
   "sha256": "87175e46bc75634af6b45b9aa164ccfca8bcece19b0ee2bf3d51c08238be26ba",
   "url": "https://www2.census.gov/programs-surveys/cps/tables/time-series/historical-poverty-people/hstpov7.xlsx"
+ },
+ "spm_by_age.xlsx": {
+  "retrieved": "2026-12-31",
+  "sha256": "1f3b12e847896f09c4573b28769c256b330fee081e8f305385c873a6920f29c9",
+  "url": "https://www2.census.gov/programs-surveys/demo/tables/p60/290/table_8_spm_hist.xlsx"
  }
 }

@@ -61,7 +61,8 @@ def main() -> None:
     if codes("acs"):
         jobs["acs"] = lambda: tables.fetch_acs(target)
     for spec in json.loads((ROOT / "metadata" / "series_sources.json").read_text(encoding="utf-8")):
-        shared = ("ers_farm", "oecd_material", "oecd_aid", "nipa_per_capita")
+        shared = ("ers_farm", "oecd_material", "oecd_aid", "nipa_per_capita",
+                  "census_spm", "nass_producers", "ncvs", "yrbs_aces")
         name = spec["kind"] if spec["kind"] in shared else f"{spec['kind']}:{spec['code']}"
         jobs.setdefault(name, lambda s=spec: series.fetch(s, target))
     status = {}

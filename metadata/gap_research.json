@@ -1,24 +1,16 @@
 {
  "_about": "Indicators with no data yet. 'not yet searched' means exactly that.",
- "1.2.2": {
-  "status": "not yet searched",
-  "note": ""
- },
- "2.2.4": {
-  "status": "not yet searched",
-  "note": ""
- },
  "3.b.3": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "No U.S. values found in a web search. WHO replaced the measure in 2025."
  },
  "3.d.2": {
   "status": "searched, none found",
   "note": "Searched the CDC data catalog for bloodstream-infection resistance; found no national series."
  },
  "5.3.2": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found only a CDC estimate of women and girls at risk (up to 513,000, based on 2012). It is not prevalence and not a series."
  },
  "5.6.1": {
   "status": "searched, none found",
@@ -27,10 +19,6 @@
  "5.6.2": {
   "status": "defined as a count or share of countries",
   "note": "World Bank legal-rights codes returned no U.S. values."
- },
- "5.a.1": {
-  "status": "not yet searched",
-  "note": ""
  },
  "5.a.2": {
   "status": "defined as a count or share of countries",
@@ -41,36 +29,32 @@
   "note": "A single-country figure would be a yes/no or a score; none found yet."
  },
  "6.b.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "No U.S. values found. The UN source is the WHO/OECD GLAAS country survey."
  },
  "8.3.1": {
   "status": "searched, none found",
   "note": "ILO publishes no U.S. series. BLS contingent-worker supplements are irregular and do not measure informal employment."
  },
  "9.1.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "NASA SEDAC publishes a 2023 Rural Access Index with national values. Its download site did not answer; whether it needs an account is unchecked."
  },
  "10.7.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found no U.S. survey of recruitment costs paid by workers."
  },
  "10.7.2": {
   "status": "defined as a count or share of countries",
   "note": "A single-country figure would be a yes/no or a score; none found yet."
- },
- "11.7.2": {
-  "status": "not yet searched",
-  "note": ""
  },
  "11.c.1": {
   "status": "searched, none found",
   "note": "The OECD sector table has no urban-infrastructure breakdown; the detailed aid-activity table did not answer."
  },
  "12.8.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found no U.S. value. The measure is a UNESCO score from country reports."
  },
  "13.a.1": {
   "status": "searched, none found",
@@ -93,48 +77,44 @@
   "note": "A single-country figure would be a yes/no or a score; none found yet."
  },
  "15.3.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "USDA's National Resources Inventory has cropland erosion through 2017, which would be a partial stand-in. Its site refused both a script and a headless browser."
  },
  "16.1.2": {
-  "status": "not yet searched",
-  "note": ""
- },
- "16.2.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "UCDP records no organized violence on U.S. territory in 2025. The World Bank battle-deaths series has one U.S. value, for 2001; not used."
  },
  "16.3.3": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found no federal source. A 2020 IAALS/HiiL survey reports 49% of legal problems completely resolved; one-time, four-year window, not pulled."
  },
  "16.4.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found no official U.S. estimate of illicit financial flows."
  },
  "16.4.2": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "ATF publishes trace counts, but its site refused a script. The counts are not the share of seized arms traced."
  },
  "16.5.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found no federal bribery survey. Transparency International's 2013 barometer gave 7% for the U.S.; not pulled."
  },
  "16.6.1": {
   "status": "searched, none found",
   "note": "World Bank's budget-outturn series has no U.S. values. Treasury and OMB files not yet examined."
  },
  "16.7.2": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "The Census civic engagement survey measures participation, not whether people think decisions are inclusive; not used."
  },
  "17.14.1": {
   "status": "defined as a count or share of countries",
   "note": "A single-country figure would be a yes/no or a score; none found yet."
  },
  "17.17.1": {
-  "status": "not yet searched",
-  "note": ""
+  "status": "searched, none found",
+  "note": "Found no federal annual series. The World Bank's public-private partnership series returned no U.S. values."
  },
  "17.19.1": {
   "status": "searched, none found",

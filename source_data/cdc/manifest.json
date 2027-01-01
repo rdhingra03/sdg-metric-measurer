@@ -1,8 +1,23 @@
 {
+ "brfss_fruit.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "b359f5135dfe0c65ff63f5ba530a6fc08e8455d934ea945629c8421f91041ca8",
+  "url": "https://data.cdc.gov/resource/hn4x-zwk7.json?%24where=locationabbr%3D%27US%27+AND+stratification1%3D%27Female%27+AND+question+like+%27%25fruit+less+than+one+time+daily%25%27&%24limit=500"
+ },
+ "brfss_vegetables.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "eb2720c66eb81b2ae316c0f7b5fde924d533b5c558cb19cec57863e7cc7e177e",
+  "url": "https://data.cdc.gov/resource/hn4x-zwk7.json?%24where=locationabbr%3D%27US%27+AND+stratification1%3D%27Female%27+AND+question+like+%27%25vegetables+less+than+one+time+daily%25%27&%24limit=500"
+ },
  "nndss_malaria.json": {
   "retrieved": "2026-12-31",
   "sha256": "b6feb8965ebbd4b7ea4176db6c635180dcca1ad5a571dc9b250dd1bdb627475f",
   "url": "https://data.cdc.gov/resource/x9gk-5huc.json?%24where=label%3D%27Malaria%27+AND+states%3D%27US+RESIDENTS%27&%24limit=5000"
+ },
+ "yrbs_aces.json": {
+  "retrieved": "2026-12-31",
+  "sha256": "ab8e25861def0b07ab0ad7a977cb389de9dd576f11fccc22a0e167fa0b941eb1",
+  "url": "https://www.cdc.gov/mmwr/volumes/73/su/su7304a5.htm"
  },
  "yrbs_forced_sex.json": {
   "retrieved": "2026-12-31",

@@ -53,7 +53,11 @@ related, not the same thing. `metadata/data_gaps.csv`, rebuilt on each run,
 lists indicators with no data or none newer than three years ago.
 
 Series for formerly empty indicators are in `src/sdg_pipeline/federal.py`
-(USDA, CDC, Census, BEA and OECD). `GSA_API_KEY` is also used for USDA.
+(USDA, CDC, Census, BEA, BJS and OECD). `GSA_API_KEY` is also used for USDA.
+BJS's crime survey is downloaded a year at a time and only weighted totals are
+kept; that step takes several minutes. The child and sexual abuse figures come
+from one CDC report on the 2023 youth survey, read through the headless browser;
+a later survey year will not be picked up without a code change.
 `metadata/gap_research.json` records what was checked for the indicators still
 empty. It is written by hand and does not update itself.
 

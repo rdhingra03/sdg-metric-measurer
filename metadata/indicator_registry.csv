@@ -1,7 +1,7 @@
 indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_federal,latest_year_alternative,latest_year_un,latest_year_archive
 1.1.1,1,1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",C010101,,87,,2024,2024,
 1.2.1,1,1.2,"Proportion of population living below the national poverty line, by sex and age",C010201,,294,2025,,,2022
-1.2.2,1,1.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",C010202,,0,,,,
+1.2.2,1,1.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",C010202,,68,,2025,,
 1.3.1,1,1.3,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",C010301,,514,,2023,2023,2023
 1.4.1,1,1.4,Proportion of population living in households with access to basic services,C010401,,140,,,2024,
 1.4.2,1,1.4,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",C010402,,7,,,2021,
@@ -17,7 +17,7 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 2.2.1,2,2.2,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,C020201,,171,,2022,2024,2017
 2.2.2,2,2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",C020202,,193,,2022,2024,2017
 2.2.3,2,2.2,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",C020203,,96,,2023,2023,
-2.2.4,2,2.2,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",C020204,,0,,,,
+2.2.4,2,2.2,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",C020204,,8,,2025,,
 2.3.1,2,2.3,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,C020301,,26,2025,,,
 2.3.2,2,2.3,"Average income of small-scale food producers, by sex and indigenous status",C020302,,26,2025,,,
 2.4.1,2,2.4,Proportion of agricultural area under productive and sustainable agriculture,C020401,,20,,,2024,
@@ -77,7 +77,7 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 5.5.2,5,5.5,Proportion of women in managerial positions,C050502,,123,2025,2025,2025,2022
 5.6.1,5,5.6,"Proportion of women aged 15–49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",C050601,,0,,,,
 5.6.2,5,5.6,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",C050602,,0,,,,
-5.a.1,5,5.a,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",C050a01,,0,,,,
+5.a.1,5,5.a,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",C050a01,,2,,2022,,
 5.a.2,5,5.a,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,C050a02,,0,,,,
 5.b.1,5,5.b,"Proportion of individuals who own a mobile telephone, by sex",C050b01,,13,,,2024,2023
 5.c.1,5,5.c,Proportion of countries with systems to track and make public allocations for gender equality and women’s empowerment,C050c01,,0,,,,
@@ -152,7 +152,7 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 11.6.1,11,11.6,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",C110603,,3,,,2015,
 11.6.2,11,11.6,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),C110602,,188,,2023,2023,2023
 11.7.1,11,11.7,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",C110701,,139,,,2025,
-11.7.2,11,11.7,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",C110702,,0,,,,
+11.7.2,11,11.7,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",C110702,,225,,2024,,
 11.a.1,11,11.a,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,C110a02,,2,,,2023,
 11.b.1,11,11.b,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015–2030,C200304,1.5.3,14,,,2021,2017
 11.b.2,11,11.b,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,C200305,1.5.4,28,,,2021,2017
@@ -206,9 +206,9 @@ indicator_id,goal,target,name,unsd_code,same_as,observations,latest_year_us_fede
 16.1.2,16,16.1,"Conflict-related deaths per 100,000 population, by sex, age and cause",C160102,,0,,,,
 16.1.3,16,16.1,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",C160103,,96,,,2023,2022
 16.1.4,16,16.1,Proportion of population that feel safe walking alone around the area they live after dark,C160105,,58,,,2023,2023
-16.2.1,16,16.2,Proportion of children aged 1–17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,C160201,,0,,,,
+16.2.1,16,16.2,Proportion of children aged 1–17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,C160201,,6,,2023,,
 16.2.2,16,16.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",C160202,,699,2025,,2022,2022
-16.2.3,16,16.2,Proportion of young women and men aged 18–29 years who experienced sexual violence by age 18,C160203,,27,2017,,,
+16.2.3,16,16.2,Proportion of young women and men aged 18–29 years who experienced sexual violence by age 18,C160203,,30,2017,2023,,
 16.3.1,16,16.3,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",C160301,,142,,,2023,2022
 16.3.2,16,16.3,Unsentenced detainees as a proportion of overall prison population,C160302,,44,,,2023,2022
 16.3.3,16,16.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",C160303,,0,,,,

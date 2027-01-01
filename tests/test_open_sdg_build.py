@@ -190,5 +190,26 @@ class FederalSeriesTests(unittest.TestCase):
         self.assertEqual(rows[0]["value"], "1.0")
 
 
+    def test_spm_keeps_the_newest_method_and_stops_after_all_races(self):
+        table = [{"A": "ALL RACES"}, {"A": "20243", "E": "13", "J": "13.5"}, {"A": "2024", "E": "99"},
+                 {"A": "WHITE"}, {"A": "2023", "E": "5"}]
+        rows = federal.spm_rows(table)
+        self.assertEqual([(r["year"], r["value"]) for r in rows], [(2024, "13.0"), (2024, "13.5")])
+
+    def test_crime_rates_come_from_weighted_totals(self):
+        people = federal.weighted_totals(
+            [{"sex": "1", "ager": "1", "w": "600"}, {"sex": "2", "ager": "1", "w": "400"}], "w")
+        saved = {"2024": {"victimizations": {"1|1": 30.0}, "people": people}}
+        rows = {tuple(r["dimensions"].values()): r["value"] for r in federal.ncvs_rates(saved)}
+        self.assertEqual((rows[()], rows[("Male",)], rows[("Female",)]), ("30.0", "50.0", "0.0"))
+
+    def test_abuse_table_columns(self):
+        def line(*cells):
+            return "<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+        page = "<table>" + line("Characteristic", "Weighted %", "Emotional abuse", "Physical abuse", "Sexual abuse")
+        page += "".join(line(g, "50 (1-2)", "60 (1-2)", "30 (1-2) x", "7 (1-2)") for g in ("Female", "Male", "Total"))
+        self.assertEqual(federal.aces_table(page + "</table>")["Total"],
+                         {"emotional": 60.0, "physical": 30.0, "sexual": 7.0})
+
 if __name__ == "__main__":
     unittest.main()

@@ -574,5 +574,69 @@
   "code": "1000",
   "label": "OECD, U.S. bilateral official development assistance committed, all sectors",
   "unit": "current U.S. dollars"
+ },
+ {
+  "indicator": "1.2.2",
+  "role": "alternative",
+  "kind": "census_spm",
+  "code": "all",
+  "label": "U.S. Census Bureau, Supplemental Poverty Measure",
+  "unit": "percent in poverty"
+ },
+ {
+  "indicator": "2.2.4",
+  "role": "alternative",
+  "kind": "brfss_diet",
+  "code": "fruit",
+  "label": "CDC BRFSS, women eating fruit less than once a day (not the UN dietary diversity measure)",
+  "unit": "percent of adult women"
+ },
+ {
+  "indicator": "2.2.4",
+  "role": "alternative",
+  "kind": "brfss_diet",
+  "code": "vegetables",
+  "label": "CDC BRFSS, women eating vegetables less than once a day (not the UN dietary diversity measure)",
+  "unit": "percent of adult women"
+ },
+ {
+  "indicator": "5.a.1",
+  "role": "alternative",
+  "kind": "nass_producers",
+  "code": "female_share",
+  "label": "USDA Census of Agriculture, women's share of all farm producers",
+  "unit": "percent"
+ },
+ {
+  "indicator": "11.7.2",
+  "role": "alternative",
+  "kind": "ncvs",
+  "code": "assault",
+  "label": "Bureau of Justice Statistics NCVS, assault and sexual assault victimizations",
+  "unit": "per 1,000 people age 12 or older"
+ },
+ {
+  "indicator": "16.2.1",
+  "role": "alternative",
+  "kind": "yrbs_aces",
+  "code": "physical",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever physically hurt by a parent or adult at home",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.2.1",
+  "role": "alternative",
+  "kind": "yrbs_aces",
+  "code": "emotional",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever insulted or put down by a parent or adult at home",
+  "unit": "percent"
+ },
+ {
+  "indicator": "16.2.3",
+  "role": "alternative",
+  "kind": "yrbs_aces",
+  "code": "sexual",
+  "label": "CDC Youth Risk Behavior Survey, high school students ever forced to do sexual things by an adult or someone 5+ years older",
+  "unit": "percent"
  }
 ]

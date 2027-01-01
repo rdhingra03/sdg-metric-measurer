@@ -11,12 +11,17 @@
  "indicator_variable": "pct_below_poverty",
  "national_geographical_coverage": "United States",
  "published": true,
- "reporting_status": "notstarted",
+ "reporting_status": "complete",
  "sdg_goal": "1",
  "target": "By 2030, reduce at least by half the proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions.",
  "target_id": "1.2",
  "title": "Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",
  "un_custodial_agency": "National Governments (Partnering Agencies: UNICEF, World Bank, UNDP)",
  "un_designated_tier": "2",
- "indicator_number": "1.2.2"
+ "indicator_number": "1.2.2",
+ "source_active_1": true,
+ "source_organisation_1": "U.S. Census Bureau, Supplemental Poverty Measure",
+ "source_url_1": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure.html",
+ "source_url_text_1": "https://www.census.gov/topics/income-poverty/supplemental-poverty-measure.html",
+ "source_title_1": "Alternative source"
 }
